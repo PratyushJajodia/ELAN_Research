@@ -1,0 +1,41 @@
+{
+  "mode": "target",
+  "tiers": [
+    "PE",
+    "CK",
+    "Carrie Eli",
+    "PE-loanword",
+    "CK-loanword",
+    "CE-loanword"
+  ],
+  "gap_size": 0.01,
+  "min_annotation_duration": 0.2,
+  "crosstalk_handling_mode": "auto_detect_append",
+  "all_tier": [
+    "CE-crosstalk",
+    "CE-loanword",
+    "CE-notes",
+    "CK",
+    "CK-crosstalk",
+    "CK-loanword",
+    "CK-notes",
+    "Carrie Eli",
+    "PE",
+    "PE-crosstalk",
+    "PE-loanword",
+    "PE-notes"
+  ],
+  "to_be_processed_tier": [
+    "PE",
+    "CK",
+    "Carrie Eli",
+    "PE-loanword",
+    "CK-loanword",
+    "CE-loanword"
+  ],
+  "tiers_with_overlap_present": [
+    "CE-crosstalk",
+    "CK-crosstalk",
+    "PE-crosstalk"
+  ]
+}

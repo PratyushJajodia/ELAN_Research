@@ -1,0 +1,2329 @@
+{
+  "selection_file": "Input\\tier_selection.json",
+  "input_file": "Input\\CKC-PE-Pratyush.txt",
+  "selected_tiers": [
+    "PE",
+    "CK",
+    "Carrie Eli",
+    "PE-loanword",
+    "CK-loanword",
+    "CE-loanword"
+  ],
+  "overlaps": [
+    {
+      "tier_name": "CK",
+      "start_time": "00-03-21.910",
+      "end_time": "00-03-22.157"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-03-21.910",
+      "end_time": "00-03-22.157"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-04-10.617",
+      "end_time": "00-04-10.921"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-04-10.617",
+      "end_time": "00-04-10.921"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-04-12.746",
+      "end_time": "00-04-12.975"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-04-12.746",
+      "end_time": "00-04-12.975"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-04-32.644",
+      "end_time": "00-04-32.678"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-04-32.644",
+      "end_time": "00-04-32.678"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-05-31.231",
+      "end_time": "00-05-31.459"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-05-31.231",
+      "end_time": "00-05-31.459"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-05-34.966",
+      "end_time": "00-05-35.489"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-05-34.966",
+      "end_time": "00-05-35.489"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-05-35.693",
+      "end_time": "00-05-36.091"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-05-35.693",
+      "end_time": "00-05-36.091"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-05-54.409",
+      "end_time": "00-05-55.881"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-05-54.409",
+      "end_time": "00-05-55.881"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-06-00.852",
+      "end_time": "00-06-01.318"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-06-00.852",
+      "end_time": "00-06-01.318"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-06-41.076",
+      "end_time": "00-06-41.567"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-06-41.076",
+      "end_time": "00-06-41.567"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-06-49.122",
+      "end_time": "00-06-50.146"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-06-49.122",
+      "end_time": "00-06-50.146"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-06-55.188",
+      "end_time": "00-06-55.467"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-06-55.188",
+      "end_time": "00-06-55.467"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-08-13.310",
+      "end_time": "00-08-13.429"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-08-13.310",
+      "end_time": "00-08-13.429"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-08-15.866",
+      "end_time": "00-08-16.044"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-08-15.866",
+      "end_time": "00-08-16.044"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-08-49.817",
+      "end_time": "00-08-50.067"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-08-49.817",
+      "end_time": "00-08-50.067"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-10-10.308",
+      "end_time": "00-10-10.680"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-10-10.308",
+      "end_time": "00-10-10.680"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-10-55.201",
+      "end_time": "00-10-55.278"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-10-55.201",
+      "end_time": "00-10-55.278"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-10-55.855",
+      "end_time": "00-10-56.874"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-10-55.855",
+      "end_time": "00-10-56.874"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-12-34.713",
+      "end_time": "00-12-35.526"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-12-34.713",
+      "end_time": "00-12-35.526"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-12-41.442",
+      "end_time": "00-12-41.827"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-12-41.442",
+      "end_time": "00-12-41.827"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-13-20.423",
+      "end_time": "00-13-20.864"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-13-20.423",
+      "end_time": "00-13-20.864"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-13-49.778",
+      "end_time": "00-13-49.932"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-13-49.778",
+      "end_time": "00-13-49.932"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-23.894",
+      "end_time": "00-14-24.173"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-23.894",
+      "end_time": "00-14-24.173"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-24.922",
+      "end_time": "00-14-25.336"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-24.922",
+      "end_time": "00-14-25.336"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-31.048",
+      "end_time": "00-14-31.586"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-31.048",
+      "end_time": "00-14-31.586"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-31.798",
+      "end_time": "00-14-31.817"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-31.798",
+      "end_time": "00-14-31.817"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-32.962",
+      "end_time": "00-14-33.154"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-32.962",
+      "end_time": "00-14-33.154"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-40.961",
+      "end_time": "00-14-41.384"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-40.961",
+      "end_time": "00-14-41.384"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-48.336",
+      "end_time": "00-14-49.067"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-48.336",
+      "end_time": "00-14-49.067"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-49.750",
+      "end_time": "00-14-49.962"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-49.750",
+      "end_time": "00-14-49.962"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-51.009",
+      "end_time": "00-14-51.356"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-51.009",
+      "end_time": "00-14-51.356"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-51.668",
+      "end_time": "00-14-52.452"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-51.668",
+      "end_time": "00-14-52.452"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-14-52.816",
+      "end_time": "00-14-52.822"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-14-52.816",
+      "end_time": "00-14-52.822"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-15-09.240",
+      "end_time": "00-15-09.894"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-15-09.240",
+      "end_time": "00-15-09.894"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-15-10.711",
+      "end_time": "00-15-11.144"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-15-10.711",
+      "end_time": "00-15-11.144"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-15-21.924",
+      "end_time": "00-15-22.302"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-15-21.924",
+      "end_time": "00-15-22.302"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-11.019",
+      "end_time": "00-16-11.577"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-11.019",
+      "end_time": "00-16-11.577"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-18.432",
+      "end_time": "00-16-18.452"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-18.432",
+      "end_time": "00-16-18.452"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-45.625",
+      "end_time": "00-16-45.875"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-45.625",
+      "end_time": "00-16-45.875"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-47.124",
+      "end_time": "00-16-47.602"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-47.124",
+      "end_time": "00-16-47.602"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-50.011",
+      "end_time": "00-16-50.034"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-50.011",
+      "end_time": "00-16-50.034"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-50.704",
+      "end_time": "00-16-50.977"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-50.704",
+      "end_time": "00-16-50.977"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-52.932",
+      "end_time": "00-16-52.955"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-52.932",
+      "end_time": "00-16-52.955"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-55.284",
+      "end_time": "00-16-55.840"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-55.284",
+      "end_time": "00-16-55.840"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-16-57.307",
+      "end_time": "00-16-57.341"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-16-57.307",
+      "end_time": "00-16-57.341"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-17-05.011",
+      "end_time": "00-17-05.244"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-17-05.011",
+      "end_time": "00-17-05.244"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-17-13.841",
+      "end_time": "00-17-14.260"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-17-13.841",
+      "end_time": "00-17-14.260"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-17-15.290",
+      "end_time": "00-17-15.705"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-17-15.290",
+      "end_time": "00-17-15.705"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-17-19.080",
+      "end_time": "00-17-19.348"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-17-19.080",
+      "end_time": "00-17-19.348"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-17-25.965",
+      "end_time": "00-17-26.886"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-17-25.965",
+      "end_time": "00-17-26.886"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-17-48.976",
+      "end_time": "00-17-49.636"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-17-48.976",
+      "end_time": "00-17-49.636"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-17-49.703",
+      "end_time": "00-17-49.705"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-17-49.703",
+      "end_time": "00-17-49.705"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-18-14.613",
+      "end_time": "00-18-15.374"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-18-14.613",
+      "end_time": "00-18-15.374"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-18-17.284",
+      "end_time": "00-18-17.739"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-18-17.284",
+      "end_time": "00-18-17.739"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-18-19.249",
+      "end_time": "00-18-19.863"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-18-19.249",
+      "end_time": "00-18-19.863"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-18-35.557",
+      "end_time": "00-18-36.193"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-18-35.557",
+      "end_time": "00-18-36.193"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-18-38.091",
+      "end_time": "00-18-38.625"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-18-38.091",
+      "end_time": "00-18-38.625"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-18-40.864",
+      "end_time": "00-18-40.976"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-18-40.864",
+      "end_time": "00-18-40.976"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-18-52.136",
+      "end_time": "00-18-52.458"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-18-52.136",
+      "end_time": "00-18-52.458"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-18-59.386",
+      "end_time": "00-18-59.391"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-18-59.386",
+      "end_time": "00-18-59.391"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-19-10.841",
+      "end_time": "00-19-10.857"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-19-10.841",
+      "end_time": "00-19-10.857"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-19-11.150",
+      "end_time": "00-19-11.170"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-19-11.150",
+      "end_time": "00-19-11.170"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-19-12.431",
+      "end_time": "00-19-13.192"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-19-12.431",
+      "end_time": "00-19-13.192"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-19-13.375",
+      "end_time": "00-19-13.898"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-19-13.375",
+      "end_time": "00-19-13.898"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-19-15.693",
+      "end_time": "00-19-15.897"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-19-15.693",
+      "end_time": "00-19-15.897"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-19-16.499",
+      "end_time": "00-19-16.988"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-19-16.499",
+      "end_time": "00-19-16.988"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-20-36.293",
+      "end_time": "00-20-36.465"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-20-36.293",
+      "end_time": "00-20-36.465"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-20-40.057",
+      "end_time": "00-20-40.397"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-20-40.057",
+      "end_time": "00-20-40.397"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-21-48.705",
+      "end_time": "00-21-49.200"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-21-48.705",
+      "end_time": "00-21-49.200"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-21-54.162",
+      "end_time": "00-21-54.449"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-21-54.162",
+      "end_time": "00-21-54.449"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-22-50.110",
+      "end_time": "00-22-50.262"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-22-50.110",
+      "end_time": "00-22-50.262"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-22-50.271",
+      "end_time": "00-22-50.398"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-22-50.271",
+      "end_time": "00-22-50.398"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-22-50.822",
+      "end_time": "00-22-50.830"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-22-50.822",
+      "end_time": "00-22-50.830"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-23-17.556",
+      "end_time": "00-23-17.988"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-23-17.556",
+      "end_time": "00-23-17.988"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-23-52.307",
+      "end_time": "00-23-52.738"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-23-52.307",
+      "end_time": "00-23-52.738"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-23-55.954",
+      "end_time": "00-23-56.147"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-23-55.954",
+      "end_time": "00-23-56.147"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-24-02.136",
+      "end_time": "00-24-02.601"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-24-02.136",
+      "end_time": "00-24-02.601"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-24-18.239",
+      "end_time": "00-24-18.364"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-24-18.239",
+      "end_time": "00-24-18.364"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-24-20.670",
+      "end_time": "00-24-21.261"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-24-20.670",
+      "end_time": "00-24-21.261"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-24-21.500",
+      "end_time": "00-24-21.523"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-24-21.500",
+      "end_time": "00-24-21.523"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-25-09.186",
+      "end_time": "00-25-09.239"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-25-09.186",
+      "end_time": "00-25-09.239"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-25-31.420",
+      "end_time": "00-25-31.783"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-25-31.420",
+      "end_time": "00-25-31.783"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-25-39.551",
+      "end_time": "00-25-40.136"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-25-39.551",
+      "end_time": "00-25-40.136"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-25-40.237",
+      "end_time": "00-25-40.415"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-25-40.237",
+      "end_time": "00-25-40.415"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-25-43.568",
+      "end_time": "00-25-43.738"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-25-43.568",
+      "end_time": "00-25-43.738"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-04.625",
+      "end_time": "00-26-05.363"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-04.625",
+      "end_time": "00-26-05.363"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-12.091",
+      "end_time": "00-26-12.454"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-12.091",
+      "end_time": "00-26-12.454"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-15.625",
+      "end_time": "00-26-16.034"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-15.625",
+      "end_time": "00-26-16.034"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-31.579",
+      "end_time": "00-26-31.613"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-31.579",
+      "end_time": "00-26-31.613"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-32.636",
+      "end_time": "00-26-32.976"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-32.636",
+      "end_time": "00-26-32.976"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-33.806",
+      "end_time": "00-26-34.363"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-33.806",
+      "end_time": "00-26-34.363"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-34.760",
+      "end_time": "00-26-35.067"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-34.760",
+      "end_time": "00-26-35.067"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-26-37.386",
+      "end_time": "00-26-37.795"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-26-37.386",
+      "end_time": "00-26-37.795"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-08.695",
+      "end_time": "00-27-09.027"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-08.695",
+      "end_time": "00-27-09.027"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-09.392",
+      "end_time": "00-27-09.824"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-09.392",
+      "end_time": "00-27-09.824"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-10.511",
+      "end_time": "00-27-10.886"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-10.511",
+      "end_time": "00-27-10.886"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-12.229",
+      "end_time": "00-27-12.492"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-12.229",
+      "end_time": "00-27-12.492"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-33.099",
+      "end_time": "00-27-33.245"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-33.099",
+      "end_time": "00-27-33.245"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-27-34.579",
+      "end_time": "00-27-35.124"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-34.579",
+      "end_time": "00-27-35.124"
+    },
+    {
+      "tier_name": "CE-loanword",
+      "start_time": "00-27-35.920",
+      "end_time": "00-27-36.390"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-35.920",
+      "end_time": "00-27-36.390"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-27-38.749",
+      "end_time": "00-27-39.067"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-38.749",
+      "end_time": "00-27-39.067"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-39.920",
+      "end_time": "00-27-40.261"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-39.920",
+      "end_time": "00-27-40.261"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-41.704",
+      "end_time": "00-27-42.170"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-41.704",
+      "end_time": "00-27-42.170"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-27-43.511",
+      "end_time": "00-27-43.841"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-27-43.511",
+      "end_time": "00-27-43.841"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-28-28.238",
+      "end_time": "00-28-28.650"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-28-28.238",
+      "end_time": "00-28-28.650"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-29-00.166",
+      "end_time": "00-29-00.870"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-29-00.166",
+      "end_time": "00-29-00.870"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-30-31.990",
+      "end_time": "00-30-32.193"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-30-31.990",
+      "end_time": "00-30-32.193"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-09.318",
+      "end_time": "00-32-09.625"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-09.318",
+      "end_time": "00-32-09.625"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-11.011",
+      "end_time": "00-32-11.364"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-11.011",
+      "end_time": "00-32-11.364"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-32-11.568",
+      "end_time": "00-32-12.102"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-11.568",
+      "end_time": "00-32-12.102"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-21.386",
+      "end_time": "00-32-22.057"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-21.386",
+      "end_time": "00-32-22.057"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-26.284",
+      "end_time": "00-32-26.739"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-26.284",
+      "end_time": "00-32-26.739"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-30.851",
+      "end_time": "00-32-31.101"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-30.851",
+      "end_time": "00-32-31.101"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-34.159",
+      "end_time": "00-32-34.545"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-34.159",
+      "end_time": "00-32-34.545"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-35.142",
+      "end_time": "00-32-35.415"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-35.142",
+      "end_time": "00-32-35.415"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-36.023",
+      "end_time": "00-32-36.375"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-36.023",
+      "end_time": "00-32-36.375"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-32-36.636",
+      "end_time": "00-32-36.755"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-32-36.636",
+      "end_time": "00-32-36.755"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-12.761",
+      "end_time": "00-33-13.318"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-12.761",
+      "end_time": "00-33-13.318"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-16.942",
+      "end_time": "00-33-17.209"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-16.942",
+      "end_time": "00-33-17.209"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-17.761",
+      "end_time": "00-33-17.886"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-17.761",
+      "end_time": "00-33-17.886"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-28.423",
+      "end_time": "00-33-28.739"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-28.423",
+      "end_time": "00-33-28.739"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-31.674",
+      "end_time": "00-33-31.773"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-31.674",
+      "end_time": "00-33-31.773"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-32.278",
+      "end_time": "00-33-32.743"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-32.278",
+      "end_time": "00-33-32.743"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-38.658",
+      "end_time": "00-33-39.124"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-38.658",
+      "end_time": "00-33-39.124"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-40.375",
+      "end_time": "00-33-41.045"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-40.375",
+      "end_time": "00-33-41.045"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-33-42.363",
+      "end_time": "00-33-42.761"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-33-42.363",
+      "end_time": "00-33-42.761"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-34-00.259",
+      "end_time": "00-34-00.861"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-34-00.259",
+      "end_time": "00-34-00.861"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-34-11.091",
+      "end_time": "00-34-11.466"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-34-11.091",
+      "end_time": "00-34-11.466"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-34-34.227",
+      "end_time": "00-34-34.579"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-34-34.227",
+      "end_time": "00-34-34.579"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-34-35.780",
+      "end_time": "00-34-35.935"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-34-35.780",
+      "end_time": "00-34-35.935"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-34-37.127",
+      "end_time": "00-34-37.295"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-34-37.127",
+      "end_time": "00-34-37.295"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-34-40.374",
+      "end_time": "00-34-41.216"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-34-40.374",
+      "end_time": "00-34-41.216"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-35-09.454",
+      "end_time": "00-35-09.455"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-35-09.454",
+      "end_time": "00-35-09.455"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-35-16.466",
+      "end_time": "00-35-16.477"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-35-16.466",
+      "end_time": "00-35-16.477"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-35-18.200",
+      "end_time": "00-35-19.852"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-35-18.200",
+      "end_time": "00-35-19.852"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-35-19.886",
+      "end_time": "00-35-21.908"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-35-19.886",
+      "end_time": "00-35-21.908"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-35-35.045",
+      "end_time": "00-35-35.500"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-35-35.045",
+      "end_time": "00-35-35.500"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-35-43.810",
+      "end_time": "00-35-45.017"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-35-43.810",
+      "end_time": "00-35-45.017"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-35-45.125",
+      "end_time": "00-35-45.170"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-35-45.125",
+      "end_time": "00-35-45.170"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-03.068",
+      "end_time": "00-36-04.181"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-03.068",
+      "end_time": "00-36-04.181"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-34.693",
+      "end_time": "00-36-34.715"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-34.693",
+      "end_time": "00-36-34.715"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-36.386",
+      "end_time": "00-36-36.682"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-36.386",
+      "end_time": "00-36-36.682"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-42.102",
+      "end_time": "00-36-42.273"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-42.102",
+      "end_time": "00-36-42.273"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-44.147",
+      "end_time": "00-36-45.079"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-44.147",
+      "end_time": "00-36-45.079"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-45.522",
+      "end_time": "00-36-46.450"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-45.522",
+      "end_time": "00-36-46.450"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-52.784",
+      "end_time": "00-36-53.340"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-52.784",
+      "end_time": "00-36-53.340"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-53.890",
+      "end_time": "00-36-54.512"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-53.890",
+      "end_time": "00-36-54.512"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-55.807",
+      "end_time": "00-36-56.329"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-55.807",
+      "end_time": "00-36-56.329"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-36-57.329",
+      "end_time": "00-36-57.840"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-36-57.329",
+      "end_time": "00-36-57.840"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-23.761",
+      "end_time": "00-37-24.193"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-23.761",
+      "end_time": "00-37-24.193"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-25.318",
+      "end_time": "00-37-25.806"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-25.318",
+      "end_time": "00-37-25.806"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-26.420",
+      "end_time": "00-37-26.636"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-26.420",
+      "end_time": "00-37-26.636"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-26.795",
+      "end_time": "00-37-27.931"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-26.795",
+      "end_time": "00-37-27.931"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-28.180",
+      "end_time": "00-37-28.477"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-28.180",
+      "end_time": "00-37-28.477"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-29.180",
+      "end_time": "00-37-29.726"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-29.180",
+      "end_time": "00-37-29.726"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-30.146",
+      "end_time": "00-37-30.396"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-30.146",
+      "end_time": "00-37-30.396"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-30.442",
+      "end_time": "00-37-30.840"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-30.442",
+      "end_time": "00-37-30.840"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-31.703",
+      "end_time": "00-37-32.215"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-31.703",
+      "end_time": "00-37-32.215"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-33.227",
+      "end_time": "00-37-33.897"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-33.227",
+      "end_time": "00-37-33.897"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-35.451",
+      "end_time": "00-37-35.760"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-35.451",
+      "end_time": "00-37-35.760"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-50.159",
+      "end_time": "00-37-50.204"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-37-50.159",
+      "end_time": "00-37-50.204"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-37-55.318",
+      "end_time": "00-37-55.397"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-37-55.318",
+      "end_time": "00-37-55.397"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-38-02.248",
+      "end_time": "00-38-02.748"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-38-02.248",
+      "end_time": "00-38-02.748"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-38-06.454",
+      "end_time": "00-38-06.875"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-38-06.454",
+      "end_time": "00-38-06.875"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-38-07.600",
+      "end_time": "00-38-07.868"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-38-07.600",
+      "end_time": "00-38-07.868"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-38-38.187",
+      "end_time": "00-38-38.596"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-38-38.187",
+      "end_time": "00-38-38.596"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-38-58.601",
+      "end_time": "00-38-58.874"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-38-58.601",
+      "end_time": "00-38-58.874"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-39-19.462",
+      "end_time": "00-39-19.498"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-39-19.462",
+      "end_time": "00-39-19.498"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-39-56.760",
+      "end_time": "00-39-57.328"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-39-56.760",
+      "end_time": "00-39-57.328"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-11.659",
+      "end_time": "00-40-11.885"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-40-11.659",
+      "end_time": "00-40-11.885"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-19.351",
+      "end_time": "00-40-20.237"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-40-19.351",
+      "end_time": "00-40-20.237"
+    },
+    {
+      "tier_name": "CE-loanword",
+      "start_time": "00-40-32.681",
+      "end_time": "00-40-33.170"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-40-32.681",
+      "end_time": "00-40-33.170"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-40-33.681",
+      "end_time": "00-40-34.250"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-40-33.681",
+      "end_time": "00-40-34.250"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-40-34.629",
+      "end_time": "00-40-35.606"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-40-34.629",
+      "end_time": "00-40-35.606"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-36.022",
+      "end_time": "00-40-36.408"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-40-36.022",
+      "end_time": "00-40-36.408"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-36.720",
+      "end_time": "00-40-37.228"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-40-36.720",
+      "end_time": "00-40-37.228"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-40-45.567",
+      "end_time": "00-40-45.568"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-40-45.567",
+      "end_time": "00-40-45.568"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-40-45.582",
+      "end_time": "00-40-45.861"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-40-45.582",
+      "end_time": "00-40-45.861"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-53.102",
+      "end_time": "00-40-53.204"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-40-53.102",
+      "end_time": "00-40-53.204"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-57.687",
+      "end_time": "00-40-58.017"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-40-57.687",
+      "end_time": "00-40-58.017"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-40-58.026",
+      "end_time": "00-40-58.772"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-40-58.026",
+      "end_time": "00-40-58.772"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-41-02.500",
+      "end_time": "00-41-02.931"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-41-02.500",
+      "end_time": "00-41-02.931"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-42-17.636",
+      "end_time": "00-42-18.509"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-42-17.636",
+      "end_time": "00-42-18.509"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-42-35.924",
+      "end_time": "00-42-36.215"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-42-35.924",
+      "end_time": "00-42-36.215"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-43-06.602",
+      "end_time": "00-43-06.727"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-43-06.602",
+      "end_time": "00-43-06.727"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-06.735",
+      "end_time": "00-43-07.463"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-43-06.735",
+      "end_time": "00-43-07.463"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-09.036",
+      "end_time": "00-43-09.245"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-43-09.036",
+      "end_time": "00-43-09.245"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-43-09.520",
+      "end_time": "00-43-10.003"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-43-09.520",
+      "end_time": "00-43-10.003"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-13.146",
+      "end_time": "00-43-13.522"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-43-13.146",
+      "end_time": "00-43-13.522"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-16.158",
+      "end_time": "00-43-16.435"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-43-16.158",
+      "end_time": "00-43-16.435"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-28.499",
+      "end_time": "00-43-34.329"
+    },
+    {
+      "tier_name": "CK-loanword",
+      "start_time": "00-43-28.499",
+      "end_time": "00-43-34.329"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-43-33.135",
+      "end_time": "00-43-33.795"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-44.692",
+      "end_time": "00-43-45.317"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-43-44.692",
+      "end_time": "00-43-45.317"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-47.308",
+      "end_time": "00-43-47.368"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-43-47.308",
+      "end_time": "00-43-47.368"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-43-50.294",
+      "end_time": "00-43-50.748"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-43-50.294",
+      "end_time": "00-43-50.748"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-44-17.776",
+      "end_time": "00-44-18.173"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-44-17.776",
+      "end_time": "00-44-18.173"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-44-22.329",
+      "end_time": "00-44-22.601"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-44-22.329",
+      "end_time": "00-44-22.601"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-44-22.613",
+      "end_time": "00-44-22.625"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-44-22.613",
+      "end_time": "00-44-22.625"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-44-33.757",
+      "end_time": "00-44-34.246"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-44-33.757",
+      "end_time": "00-44-34.246"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-44-49.882",
+      "end_time": "00-44-49.970"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-44-49.882",
+      "end_time": "00-44-49.970"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-45-21.029",
+      "end_time": "00-45-21.661"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-45-21.029",
+      "end_time": "00-45-21.661"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-45-26.573",
+      "end_time": "00-45-26.933"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-45-26.573",
+      "end_time": "00-45-26.933"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-45-27.396",
+      "end_time": "00-45-27.449"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-45-27.396",
+      "end_time": "00-45-27.449"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-45-27.992",
+      "end_time": "00-45-28.095"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-45-27.992",
+      "end_time": "00-45-28.095"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-46-28.941",
+      "end_time": "00-46-29.257"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-46-28.941",
+      "end_time": "00-46-29.257"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-46-39.331",
+      "end_time": "00-46-39.639"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-46-39.331",
+      "end_time": "00-46-39.639"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-47-23.375",
+      "end_time": "00-47-23.662"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-47-23.375",
+      "end_time": "00-47-23.662"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-47-26.352",
+      "end_time": "00-47-26.654"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-47-26.352",
+      "end_time": "00-47-26.654"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-47-33.330",
+      "end_time": "00-47-33.904"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-47-33.330",
+      "end_time": "00-47-33.904"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-47-48.560",
+      "end_time": "00-47-48.787"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-47-48.560",
+      "end_time": "00-47-48.787"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-47-50.933",
+      "end_time": "00-47-50.992"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-47-50.933",
+      "end_time": "00-47-50.992"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-47-51.000",
+      "end_time": "00-47-51.249"
+    },
+    {
+      "tier_name": "PE-loanword",
+      "start_time": "00-47-51.000",
+      "end_time": "00-47-51.249"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-47-55.780",
+      "end_time": "00-47-56.102"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-47-55.780",
+      "end_time": "00-47-56.102"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-48-02.993",
+      "end_time": "00-48-03.044"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-48-02.993",
+      "end_time": "00-48-03.044"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-50-07.757",
+      "end_time": "00-50-07.978"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-50-07.757",
+      "end_time": "00-50-07.978"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-50-29.661",
+      "end_time": "00-50-29.933"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-50-29.661",
+      "end_time": "00-50-29.933"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-50-37.220",
+      "end_time": "00-50-37.309"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-50-37.220",
+      "end_time": "00-50-37.309"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-50-38.595",
+      "end_time": "00-50-38.889"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-50-38.595",
+      "end_time": "00-50-38.889"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-51-25.713",
+      "end_time": "00-51-25.793"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-51-25.713",
+      "end_time": "00-51-25.793"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-51-32.000",
+      "end_time": "00-51-32.147"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-51-32.000",
+      "end_time": "00-51-32.147"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-51-35.308",
+      "end_time": "00-51-35.617"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-51-35.308",
+      "end_time": "00-51-35.617"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-51-35.757",
+      "end_time": "00-51-36.375"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-51-35.757",
+      "end_time": "00-51-36.375"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-51-37.492",
+      "end_time": "00-51-37.882"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-51-37.492",
+      "end_time": "00-51-37.882"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-52-17.912",
+      "end_time": "00-52-18.331"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-52-17.912",
+      "end_time": "00-52-18.331"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-52-54.507",
+      "end_time": "00-52-56.161"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-52-54.507",
+      "end_time": "00-52-56.161"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-52-59.515",
+      "end_time": "00-52-59.764"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-52-59.515",
+      "end_time": "00-52-59.764"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-53-07.375",
+      "end_time": "00-53-07.809"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-53-07.375",
+      "end_time": "00-53-07.809"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-53-57.668",
+      "end_time": "00-53-57.775"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-53-57.668",
+      "end_time": "00-53-57.775"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-54-35.198",
+      "end_time": "00-54-35.463"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-54-35.198",
+      "end_time": "00-54-35.463"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-54-44.360",
+      "end_time": "00-54-44.999"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-54-44.360",
+      "end_time": "00-54-44.999"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-54-48.960",
+      "end_time": "00-54-49.754"
+    },
+    {
+      "tier_name": "Carrie Eli",
+      "start_time": "00-54-48.960",
+      "end_time": "00-54-49.754"
+    },
+    {
+      "tier_name": "CK",
+      "start_time": "00-54-53.595",
+      "end_time": "00-54-53.948"
+    },
+    {
+      "tier_name": "PE",
+      "start_time": "00-54-53.595",
+      "end_time": "00-54-53.948"
+    }
+  ]
+}

@@ -1,0 +1,1881 @@
+CK	CK	44.442	46.09	1.648	Ma hea ʻoe i hānau ai?
+CK	CK	54.37	55.47	1.1	Hoʻonui aʻe i kou leo.
+CK	CK	67.045	68.23	1.185	ʻO wai nā mākua?
+CK	CK	79.535	80.112	0.577	ʻOia.
+CK	CK	84.581	86.209	1.628	ʻEhia ou, ʻē... ʻē...
+CK	CK	88.256	88.744	0.488	ʻĒ...
+CK	CK	90.08	91.535	1.455	Kou wā ʻōpiopio,
+CK	CK	94.558	100.863	6.305	ma Keʻanae, noho ʻo... ʻoe e noho ai, a ulu aku, a nui aku, ma Keʻanae nō?
+CK	CK	104.534	104.65	0.116	ʻO ia?
+CK	CK	128.488	128.624	0.136	ʻOia?
+CK	CK	147.784	148.235	0.451	ʻAe.
+CK	CK	155.666	156.509	0.843	ʻOia nō.
+CK	CK	192.412	193.039	0.627	ʻOia.
+CK	CK	201.843	202.157	0.314	ʻAe.
+CK	CK	204.45	204.78	0.33	ʻOia.
+CK	CK	240.65	242.702	2.052	Kēia... kēia kūkū ʻo Wahapaʻa?
+CK	CK	243.45	244.2	0.75	Kawahapaʻa.
+CK	CK	246.4	250.921	4.521	I ka manawa i... i hele mai ʻo Keoki Pūkuniahi e haʻi ʻōle... e haʻi i ke ʻeuanalio iā lākou ma Pūlehu...
+CK	CK	251.771	252.975	1.204	ʻO ia nō ʻo... kekahi ma laila?
+CK	CK	256.96	257.513	0.553	ʻOia?
+CK	CK	258.05	270.45	12.4	A, wala... E haʻi mai ʻoe i kāna mea i ʻōlelo ʻia ai, a... pili ana i kēia m... mea... i kēia... malihini, e... e... e kaʻahele ana me... me Keoki Pūkuniahi, ma Pūlehu.
+CK	CK	272.644	275.552	2.908	Hele mai ʻo Keoki, a Punike... Pūkuniahi, mai kona hale mai?
+CK	CK	275.75	277.184	1.434	A, ʻike i kēia poʻe e... e... e...
+CK	CK	277.618	279.7	2.082	Kekahi mea e hele pū ana me ia.
+CK	CK	280.934	282.539	1.605	Kekahi mea i ka ʻaʻahu keʻokeʻo.
+CK	CK	292.663	293.045	0.382	ʻOia.
+CK	CK	297.236	297.568	0.332	ʻOia.
+CK	CK	325.9	326.371	0.471	ʻOia?
+CK	CK	329.65	331.459	1.809	Hele pū ana me Keoki Pūkuniahi.
+CK	CK	334.966	335.489	0.523	Unuhi...
+CK	CK	335.693	336.091	0.398	ʻOia.
+CK	CK	341.6	342.577	0.977	ʻO... ʻo Kawahapaʻa.
+CK	CK	346.15	347.25	1.1	Koʻu wā, a...
+CK	CK	349.057	352.0	2.943	kinohi loa o wau... koʻu komo ʻana i loko o ka ʻekalesia,
+CK	CK	352.25	356.052	3.802	ma Maui nō wau, a hui nō kāua i ka manawa e kūkulu ʻia ana ʻo ka hale pule o Wailuku.
+CK	CK	357.307	360.288	2.981	Ke ola ana kēlā manawa, a, kou... kēlā ʻe... kēlā tūtū ou.
+CK	CK	360.852	361.318	0.466	ʻŌ, ʻō.
+CK	CK	363.6	365.087	1.487	ʻŌ, ʻō, ua hala.
+CK	CK	368.577	369.057	0.48	ʻOia kā?
+CK	CK	370.76	372.387	1.627	ʻIke... ʻike ʻoe i kēia...
+CK	CK	372.949	374.231	1.282	kēia malihini ʻē e...
+CK	CK	375.576	375.932	0.356	mai me... 
+CK	CK	377.135	377.961	0.826	Keoki Pūkuniahi?
+CK	CK	384.605	384.942	0.337	ʻOia.
+CK	CK	387.25	390.26	3.01	A ma hope mai, a hōʻike mai ʻo Keoki Pūkuniahi, ʻo Iesū kēlā.
+CK	CK	390.99	391.798	0.808	ʻO ka haku nō kēlā?
+CK	CK	393.552	394.283	0.731	ʻAe.
+CK	CK	395.05	399.036	3.986	ʻO ia nō ka... ka mea a kona keiki,
+CK	CK	402.029	411.99	9.961	I ʻōlelo mai iaʻu, ka p... ko lā... ko lākou wā liʻiliʻi, haʻi ko lākou makua kāne iā lākou, ua hele pū ʻo ia me Iesū ma Pūlehu.
+CK	CK	413.202	414.702	1.5	Hele pū lāua, walaʻau pū lāua.
+CK	CK	415.188	416.034	0.846	Lāua me Iesū.
+CK	CK	427.452	427.98	0.528	ʻOia.
+CK	CK	429.788	430.201	0.413	ʻOia.
+CK	CK	464.499	465.076	0.577	ʻOia?
+CK	CK	473.75	474.356	0.606	ʻOia?
+CK	CK	491.98	493.442	1.462	ʻUmi kūmāwalu kanalima.
+CK	CK	495.836	496.048	0.212	ʻOia?
+CK	CK	527.394	527.817	0.423	ʻOia?
+CK	CK	529.663	530.067	0.404	ʻOia.
+CK	CK	531.682	532.105	0.423	ʻAe.
+CK	CK	580.036	580.4	0.364	ʻOia.
+CK	CK	597.451	597.98	0.529	ʻOia, ē.
+CK	CK	610.308	611.246	0.938	ʻO wai kēlā ʻelemakule,
+CK	CK	612.423	613.452	1.029	Āhā, ʻō.
+CK	CK	620.125	622.057	1.932	Haʻi mai ʻoe i ko lāua hele ʻana i Keʻanae.
+CK	CK	651.374	651.816	0.442	ʻOia.
+CK	CK	653.894	655.278	1.384	Ma kēlā pali ʻo... ʻo... ʻo...
+CK	CK	655.827	657.163	1.336	Keʻanae mā, ʻo... ʻo...
+CK	CK	657.209	657.488	0.279	ʻAe.
+CK	CK	686.548	687.135	0.587	ʻOia.
+CK	CK	713.028	713.355	0.327	ʻAe.
+CK	CK	720.45	721.163	0.713	ʻOia.
+CK	CK	753.35	755.529	2.179	ʻO... ʻo... ʻo Keoki Pūkuniahi me... me... me k...
+CK	CK	761.442	761.827	0.385	ʻOia.
+CK	CK	775.952	776.465	0.513	ʻOia, ē.
+CK	CK	794.933	796.202	1.269	Ua pōeko ka ʻōlelo?
+CK	CK	800.413	800.864	0.451	ʻOia.
+CK	CK	820.413	821.105	0.692	I luna o ka lewa?
+CK	CK	822.5	823.231	0.731	ʻOia nō.
+CK	CK	829.778	830.076	0.298	ʻOia?
+CK	CK	842.614	843.038	0.424	ʻOia.
+CK	CK	853.6	854.413	0.813	Ma Keʻanae?
+CK	CK	858.875	859.154	0.279	ʻOia.
+CK	CK	860.567	862.635	2.068	Pehea ʻo Honomanū? Hele lākou i Honomanū?
+CK	CK	863.894	865.336	1.442	Nui ka poʻe o Honomanu.
+CK	CK	870.807	871.586	0.779	Hō!
+CK	CK	871.798	873.154	1.356	Nui nā kānaka kēlā manawa?
+CK	CK	880.961	881.384	0.423	ʻĀ.
+CK	CK	883.98	884.423	0.443	ʻOia, ē.
+CK	CK	888.336	889.067	0.731	Hō!
+CK	CK	889.75	891.356	1.606	Mākena ke poʻe o... o... o...
+CK	CK	891.668	892.822	1.154	ma... ke owāwa?
+CK	CK	894.25	894.942	0.692	ʻOia nō.
+CK	CK	903.769	904.442	0.673	ʻŌ.
+CK	CK	906.3	906.885	0.585	ʻOia nō.
+CK	CK	909.24	909.894	0.654	ʻO ka...
+CK	CK	910.711	911.144	0.433	ʻAe.
+CK	CK	912.154	912.673	0.519	ʻAe.
+CK	CK	921.922	922.576	0.654	ʻOia nō.
+CK	CK	923.95	924.6	0.65	ʻOia nō.
+CK	CK	924.675	925.388	0.713	Kupanaha nō.
+CK	CK	927.538	927.767	0.229	ʻOia...
+CK	CK	936.7	937.048	0.348	ʻOia.
+CK	CK	944.201	944.538	0.337	ʻOia?
+CK	CK	953.427	954.907	1.48	Heluhelu wau i kēlā, ka puke o
+CK	CK	957.254	958.9	1.646	Hōʻike mai ʻo Keoki Pūkuniahi i
+CK	CK	959.75	961.875	2.125	ka... ka manaʻoʻiʻo o nā Hawaiʻi kēlā manawa.
+CK	CK	962.35	965.51	3.16	Hele lākou, kaulima i nā maʻi, ola wale nō ana nā maʻi.
+CK	CK	966.01	967.163	1.153	Ka poʻe make, hōʻola ʻia.
+CK	CK	968.635	971.577	2.942	Kēia poʻe e... ʻo luna kahiko Hawaiʻi, piha lākou me ka manaʻoʻiʻo.
+CK	CK	973.538	975.125	1.587	Hana lākou nā ʻano hana kupaianaha.
+CK	CK	977.7	978.452	0.752	ʻĀ, ʻo...
+CK	CK	993.349	993.86	0.511	ʻO wai hou...
+CK	CK	997.327	1000.1	2.773	I ka manawa i hele mai ʻo Keoki Pūkuniahi i ka makahiki
+CK	CK	1001.5	1002.981	1.481	ʻumi kūmāiwa haneli,
+CK	CK	1005.625	1005.875	0.25	kēia...
+CK	CK	1006.864	1007.602	0.738	I... i laila... i...
+CK	CK	1007.794	1010.034	2.24	Kamaʻāina nō ʻoe i kēlā manawa, ua hui ʻoe me ia?
+CK	CK	1010.704	1011.783	1.079	ʻŌ, ʻaʻole ʻoe i ʻike, ʻē.
+CK	CK	1011.795	1012.955	1.16	ʻŌpiopio loa ʻoe kēlā manawa.
+CK	CK	1015.284	1015.84	0.556	ʻOia.
+CK	CK	1017.023	1017.341	0.318	ʻOia.
+CK	CK	1024.721	1025.244	0.523	ʻŌ, ʻō.
+CK	CK	1027.0	1031.284	4.284	A, i ka manawa i kūkulu ʻia ai ka hale laʻa o... o Lāʻie, i laila nō ʻoe?
+CK	CK	1032.966	1034.26	1.294	ʻO ʻoe kekahi mea...
+CK	CK	1035.29	1035.705	0.415	Kēlā manawa?
+CK	CK	1038.87	1039.348	0.478	ʻOia.
+CK	CK	1044.659	1046.886	2.227	Hōʻike mai ʻoe nā inoa o... o...
+CK	CK	1054.34	1054.806	0.466	ʻOia.
+CK	CK	1057.375	1058.261	0.886	ʻĀ, ʻā.
+CK	CK	1064.205	1064.8	0.595	ʻO wai?
+CK	CK	1068.976	1069.636	0.66	ʻŌ, ʻō, ʻō.
+CK	CK	1078.34	1078.965	0.625	ʻĀ.
+CK	CK	1083.739	1086.4	2.661	ʻO wai nā... nā poʻe hīmeni mai Lāʻie mai?
+CK	CK	1089.477	1090.113	0.636	ʻO ia kekahi?
+CK	CK	1090.841	1091.693	0.852	A ʻo...
+CK	CK	1099.249	1099.863	0.614	ʻAe.
+CK	CK	1101.034	1102.17	1.136	ʻĀ, ʻekolu kēlā.
+CK	CK	1110.25	1111.511	1.261	ʻO Poʻi Kekauoha!
+CK	CK	1113.1	1114.477	1.377	Poʻi Kekauoha, ʻae.
+CK	CK	1116.258	1116.741	0.483	kekahi.
+CK	CK	1120.545	1120.976	0.431	ʻOia?
+CK	CK	1124.864	1128.886	4.022	I hea i mālama ʻia ka... kēia hālāwai... hoʻolaʻa?
+CK	CK	1130.398	1131.239	0.841	I luna i ka...
+CK	CK	1137.704	1138.159	0.455	ʻĀ, ʻō.
+CK	CK	1138.937	1139.391	0.454	ʻAe.
+CK	CK	1140.079	1140.545	0.466	ʻOia.
+CK	CK	1145.682	1146.022	0.34	ʻAe.
+CK	CK	1151.424	1152.023	0.599	ʻē, ʻē...
+CK	CK	1153.375	1155.897	2.522	ʻO ia ke... ʻo ia... ka pelekikena ʻo ia, hoa kūkā kēlā ʻo ia no...
+CK	CK	1156.499	1157.17	0.671	no... no... no
+CK	CK	1165.045	1165.238	0.193	ʻOia.
+CK	CK	1211.442	1211.976	0.534	ʻĀ ʻoia.
+CK	CK	1222.45	1223.102	0.652	ʻOia.
+CK	CK	1236.033	1236.465	0.432	ʻOia?
+CK	CK	1240.057	1240.397	0.34	ʻOia.
+CK	CK	1240.715	1241.17	0.455	ʻAe.
+CK	CK	1262.9	1263.352	0.452	ʻOia?
+CK	CK	1271.068	1271.511	0.443	ʻOia nō.
+CK	CK	1281.227	1281.579	0.352	ʻOia hoʻi.
+CK	CK	1284.35	1284.898	0.548	ʻĀ ʻoia.
+CK	CK	1308.705	1309.2	0.495	Kāhiko.
+CK	CK	1310.147	1310.613	0.466	ʻŌ.
+CK	CK	1314.162	1314.449	0.287	ʻAe.
+CK	CK	1348.8	1349.3	0.5	ʻOia?
+CK	CK	1370.11	1370.262	0.152	A,
+CK	CK	1370.271	1370.83	0.559	pehea ʻoe e
+CK	CK	1374.9	1376.4	1.5	I hea ʻoe i hānau ʻia ai?
+CK	CK	1380.4	1381.6	1.2	Wahi hea o Kauaʻi?
+CK	CK	1383.364	1384.102	0.738	ʻŌ.
+CK	CK	1384.148	1385.2	1.052	ʻO wai nā mākua?
+CK	CK	1391.477	1392.727	1.25	ʻŌ.
+CK	CK	1393.1	1397.045	3.945	I laila ʻoe i... i... i hele ai i ke kula?
+CK	CK	1397.556	1398.283	0.727	Haʻi aku.
+CK	CK	1406.42	1406.989	0.569	Pā.
+CK	CK	1407.3	1407.92	0.62	ʻOia?
+CK	CK	1408.95	1413.75	4.8	ʻĀ, a... I Kauaʻi ʻoe e noho ai ā male i ke kāne?
+CK	CK	1432.295	1432.738	0.443	Pā?
+CK	CK	1433.59	1434.431	0.841	Lanakila Pā, ā?
+CK	CK	1434.84	1436.147	1.307	ʻO ia kekahi luna o ka...
+CK	CK	1437.09	1438.522	1.432	I ia manawa, no ka ʻekalesia.
+CK	CK	1439.852	1440.739	0.887	ʻAe.
+CK	CK	1440.761	1441.116	0.355	Hoa hāu...
+CK	CK	1442.136	1443.3	1.164	Hoa aloha kēlā noʻu.
+CK	CK	1450.988	1451.705	0.717	ʻŌ.
+CK	CK	1457.943	1458.364	0.421	ʻOia kā?
+CK	CK	1462.432	1463.261	0.829	ʻOia hoʻi?
+CK	CK	1468.454	1469.545	1.091	ʻĀ ʻoia.
+CK	CK	1470.6	1471.15	0.55	ʻO wai hou?
+CK	CK	1478.113	1479.136	1.023	ʻĀ ʻoia nō.
+CK	CK	1482.85	1483.372	0.522	ʻĀ...
+CK	CK	1484.3	1488.85	4.55	I ka makahiki hea i hele mai ai ʻoe i... ʻoukou i kēia ʻāina ʻo Hoʻolehua nei?
+CK	CK	1508.511	1509.239	0.728	Kēia ʻāpana ʻāina?
+CK	CK	1512.85	1514.95	2.1	Makahiki hea kēlā? ʻIwakālua kūmāhiku?
+CK	CK	1517.0	1518.647	1.647	ʻŌ, iwakālua kūmāiwa, ʻae, ʻae.
+CK	CK	1519.95	1520.341	0.391	Pehea?
+CK	CK	1529.068	1532.477	3.409	A ma ha... mai hea mai ka wai o... o... o ʻoukou i kēlā mau lā?
+CK	CK	1539.551	1540.136	0.585	Pahu wai?
+CK	CK	1540.229	1540.661	0.432	ʻOia hoʻi?
+CK	CK	1543.125	1543.738	0.613	ʻŌ.
+CK	CK	1549.875	1550.409	0.534	Wai inu?
+CK	CK	1553.784	1554.568	0.784	ʻOia?
+CK	CK	1564.625	1565.363	0.738	I pahu wai?
+CK	CK	1568.45	1569.739	1.289	ʻO ia ka noho ʻana.
+CK	CK	1571.851	1572.454	0.603	Aha, na wai...
+CK	CK	1573.682	1575.17	1.488	Na wai i kūkulu i kēia hale?
+CK	CK	1575.556	1576.034	0.478	Nāu nō?
+CK	CK	1589.113	1590.59	1.477	Hana maikaʻi nō kāua i Honolulu.
+CK	CK	1591.579	1592.591	1.012	No ka mea, he kamanā koʻu...
+CK	CK	1592.613	1592.976	0.363	kou...
+CK	CK	1593.806	1595.443	1.637	A, mea kūkulu hale nō hoʻi.
+CK	CK	1597.386	1597.795	0.409	ʻĀ ʻoia.
+CK	CK	1606.9	1607.4	0.5	ʻOia?
+CK	CK	1624.7	1628.15	3.45	ʻO ka hapanui o ka poʻe, poʻe no ka ʻekalesia ia n...
+CK	CK	1628.695	1631.193	2.498	Iesū Kristo o nā hoa hānau... o nā hōʻano...
+CK	CK	1632.229	1632.909	0.68	O hope nei.
+CK	CK	1645.795	1646.136	0.341	ʻOia.
+CK	CK	1653.099	1653.245	0.146	ʻOia?
+CK	CK	1653.784	1654.157	0.373	ʻO wai,
+CK	CK	1659.647	1660.261	0.614	ʻO ia ka...
+CK	CK	1661.704	1662.17	0.466	ʻĀ ʻoia.
+CK	CK	1663.511	1664.432	0.921	ʻO ia nō, ʻae.
+CK	CK	1685.261	1685.636	0.375	ʻOia.
+CK	CK	1708.238	1708.727	0.489	ʻAe.
+CK	CK	1713.812	1714.253	0.441	ʻŌ, ʻae.
+CK	CK	1734.101	1734.624	0.523	ʻĀ ʻoia.
+CK	CK	1737.15	1738.5	1.35	ʻOia? Mahalo nō.
+CK	CK	1740.05	1741.35	1.3	Kuhihewa kēlā kanaka.
+CK	CK	1754.2	1757.5	3.3	A i... i papekiko ʻia ai, a na wai i papekiko iā ʻoe?
+CK	CK	1768.75	1769.5	0.75	ʻEwalu ʻoe.
+CK	CK	1770.85	1772.477	1.627	Aia i hea kēlā muliwai?
+CK	CK	1773.386	1773.829	0.443	ʻŌ.
+CK	CK	1786.751	1787.148	0.397	ʻAe.
+CK	CK	1801.95	1806.295	4.345	Hōʻike mai ʻoe i ke... e pili ana kona komo ʻana i loko o ka ʻekalesia.
+CK	CK	1816.85	1819.455	2.605	No hea mai kēia kanaka ʻo Kalama? No Kohala mai?
+CK	CK	1826.51	1826.954	0.444	ʻŌ.
+CK	CK	1831.818	1832.193	0.375	Aha.
+CK	CK	1849.955	1850.432	0.477	ʻŌ.
+CK	CK	1917.67	1917.893	0.223	ʻOia?
+CK	CK	1924.795	1925.055	0.26	ʻOia?
+CK	CK	1929.318	1931.42	2.102	ʻOia, he kanaka nui nō kēlā ʻo ia, ʻo Keoni.
+CK	CK	1933.284	1934.909	1.625	ʻIke wau nō kēlā k... ʻIke wau i kēlā kanaka.
+CK	CK	1940.726	1941.182	0.456	ʻAe.
+CK	CK	1941.386	1942.057	0.671	Kino nō hoʻi.
+CK	CK	1943.414	1943.97	0.556	Kanaka nui?
+CK	CK	1946.2	1947.591	1.391	Kona... kona lauoho, he ʻehu.
+CK	CK	1950.851	1951.101	0.25	ʻĒ.
+CK	CK	1954.159	1954.545	0.386	ʻAe.
+CK	CK	1954.693	1956.375	1.682	Inā ʻoe nānā, he keʻokeʻo aʻe ʻē.
+CK	CK	1956.636	1958.67	2.034	Ma mua paha kēlā manawa, he ʻehu kēlā kanaka.
+CK	CK	1968.7	1969.58	0.88	Pau kēlā pūhō?
+CK	CK	1976.318	1976.83	0.512	ʻOia?
+CK	CK	1982.85	1983.761	0.911	ʻOia.
+CK	CK	1992.67	1993.318	0.648	Ma ka...
+CK	CK	1993.863	1997.209	3.346	Lohe au iā ia e haʻiʻōlelo ana i kona wā e hele kaʻahele misiona.
+CK	CK	1997.761	2001.898	4.137	Nui ka poʻe maʻi. Kā lākou hana wale nō, kaulima, kāhea iā lākou, "E kū hele, kū hele!"
+CK	CK	2003.045	2004.3	1.255	Kū hele kēia poʻe a pau.
+CK	CK	2006.568	2008.739	2.171	Kanaka kaulana ʻo ia ma nā hana...
+CK	CK	2009.386	2010.307	0.921	hana...
+CK	CK	2011.674	2013.261	1.587	lawelawe! Lawelawe i nā maʻi.
+CK	CK	2017.17	2017.423	0.253	ʻOia?
+CK	CK	2018.648	2021.045	2.397	Ma ka haʻiʻōlelo, a pōeko.
+CK	CK	2022.0	2023.057	1.057	Pōeko ka ʻōlelo ʻana.
+CK	CK	2031.558	2032.023	0.465	ʻOia?
+CK	CK	2040.1	2041.35	1.25	No ko... ko...
+CK	CK	2041.6	2042.75	1.15	ʻO wai nā...
+CK	CK	2043.55	2048.216	4.666	ʻo wai nā... nā luna... kāhiko o kēlā mau lā?
+CK	CK	2049.967	2050.755	0.788	mā kekahi?
+CK	CK	2061.557	2062.057	0.5	ʻOia.
+CK	CK	2066.67	2068.295	1.625	A, ʻo kona wahine ʻo... ʻo...
+CK	CK	2069.953	2070.385	0.432	ʻO ia.
+CK	CK	2074.227	2075.121	0.894	Nā mākua kēlā o
+CK	CK	2077.127	2077.943	0.816	I kēia mau lā.
+CK	CK	2080.374	2081.272	0.898	Aia i kēia nō.
+CK	CK	2082.75	2085.034	2.284	Kēia, aia i loko ʻo ia i ke kanawalu makahiki i kēia manawa.
+CK	CK	2086.238	2086.772	0.534	ʻAe.
+CK	CK	2087.85	2092.45	4.6	ʻO wai hou nā... nā t... a, kamaʻāina, nā poʻe kāhiko o kēlā manawa i ka ʻekalesia?
+CK	CK	2101.2	2102.05	0.85	Kanē mā?
+CK	CK	2107.9	2108.659	0.759	ʻOia.
+CK	CK	2109.454	2110.204	0.75	Tauʻia mā.
+CK	CK	2116.466	2117.091	0.625	ʻAe.
+CK	CK	2118.2	2119.852	1.652	ʻO Keoki Mana mā? ʻEma?
+CK	CK	2123.0	2123.602	0.602	ʻOia?
+CK	CK	2126.834	2126.968	0.134	ʻOia?
+CK	CK	2130.05	2134.102	4.052	Kou nānā ʻana i lā... nā poʻe luna o kēlā manawa, ko... ko lākou ʻano,
+CK	CK	2134.95	2136.511	1.561	ma nā māhele...
+CK	CK	2137.3	2140.35	3.05	ma nā māhel... māhele lawelawe... ma nā māhele ʻuhane,
+CK	CK	2141.147	2145.17	4.023	he aha ka like ʻole o ko lākou ʻano manaʻoʻiʻo me ko kākou kēia manawa? Me ka...
+CK	CK	2158.42	2158.83	0.41	ʻOia.
+CK	CK	2159.362	2159.603	0.241	ʻOia.
+CK	CK	2163.052	2164.181	1.129	ʻIhiʻihi nā hana.
+CK	CK	2170.136	2170.693	0.557	ʻOia.
+CK	CK	2187.75	2191.099	3.349	Kekahi nō, ʻo... ʻo ka poʻe o kēlā manawa,
+CK	CK	2191.693	2194.715	3.022	piha nō ko lākou naʻau me ke aloha i... aloha no kū... kānaka.
+CK	CK	2196.386	2197.523	1.137	Kalā... kala.
+CK	CK	2197.773	2199.625	1.852	Kala wale lākou i ke kānaka.
+CK	CK	2199.932	2202.273	2.341	Ka lawehala o nā kānaka, ʻaʻole lākou e...
+CK	CK	2204.147	2205.079	0.932	e mālama.
+CK	CK	2205.522	2206.488	0.966	ʻĒ, kīk.. ʻAe.
+CK	CK	2212.784	2216.988	4.204	Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono.
+CK	CK	2217.107	2218.107	1.0	i ka hana a ke Akua.
+CK	CK	2236.023	2236.552	0.529	ʻOia.
+CK	CK	2243.749	2245.806	2.057	Ua ʻike wau i kēlā wahi i papekiko ʻia ai.
+CK	CK	2246.42	2248.477	2.057	He kiʻo wai ma laila. ʻAʻole wai i loko o kēlā...
+CK	CK	2249.18	2250.396	1.216	I... i kēia manawa, ʻaʻole wai.
+CK	CK	2250.442	2252.249	1.807	Aia nō... aia nō ka... ka lua ma laila.
+CK	CK	2253.227	2253.897	0.67	I ia manawa...
+CK	CK	2255.451	2255.76	0.309	ʻOia?
+CK	CK	2265.511	2266.079	0.568	ʻĀ ʻoia?
+CK	CK	2270.159	2272.852	2.693	Kamaʻāina ʻoe i kēia kanaka ʻo... ʻo Kealakaʻihonua?
+CK	CK	2275.147	2275.397	0.25	ʻOia?
+CK	CK	2279.2	2279.806	0.606	ʻOia?
+CK	CK	2282.2	2285.409	3.209	Lohe i kekahi mau... hana mana a lākou i kēlā manawa?
+CK	CK	2286.454	2287.193	0.739	Hōʻike mai ʻoe.
+CK	CK	2287.6	2289.159	1.559	Kealake...  Kea... Kealakaʻihonua mā?
+CK	CK	2293.647	2294.067	0.42	ʻOia?
+CK	CK	2317.3	2319.2	1.9	ʻOnomea a ʻo... ʻo... I kēlā mau wahi.
+CK	CK	2321.344	2321.621	0.277	ʻOia?
+CK	CK	2338.601	2338.874	0.273	ʻOia.
+CK	CK	2359.363	2359.498	0.135	ʻOia?
+CK	CK	2363.715	2364.965	1.25	Piha kēlā muliwa i ka wai.
+CK	CK	2374.59	2375.283	0.693	Piha me ka wai?
+CK	CK	2377.704	2378.181	0.477	ʻOia.
+CK	CK	2411.306	2411.885	0.579	ʻOia?
+CK	CK	2417.306	2419.203	1.897	Ua lohe akula nō au i kēlā moʻolelo,
+CK	CK	2419.351	2420.237	0.886	mai ka poʻe Hawaiʻi.
+CK	CK	2421.193	2424.75	3.557	Kēlā wahine o...o... o... ʻO ka wahine o... o Kealoha, i Lanakila.
+CK	CK	2425.35	2427.466	2.116	Poina aku, poina aʻela au i ke inoa o kēia wahine.
+CK	CK	2428.601	2429.458	0.857	ʻO... ʻo
+CK	CK	2429.771	2430.848	1.077	Kealoha o Lanakila.
+CK	CK	2436.022	2436.408	0.386	ʻĒ.
+CK	CK	2436.693	2437.852	1.159	A ʻōlelo mai ʻo ia,
+CK	CK	2438.25	2439.659	1.409	he poʻe ʻano ʻohana nō ʻo ia.
+CK	CK	2439.704	2441.102	1.398	Mākou, ka ʻohana o ia.
+CK	CK	2441.181	2442.784	1.603	Lohe ʻo ia mai ka poʻe kāhiko
+CK	CK	2443.362	2444.907	1.545	pili ana i kēia mea, i kēia moʻolelo.
+CK	CK	2452.851	2453.204	0.353	ʻOia.
+CK	CK	2457.687	2458.772	1.085	Nui nō nā kanaka.
+CK	CK	2459.814	2461.579	1.765	Māoli ka manaʻoʻiʻo o kēia poʻe.
+CK	CK	2467.75	2470.483	2.733	Lo... ʻōlelo mai ʻo... ʻo... ʻo... ʻo... ʻo
+CK	CK	2471.217	2471.565	0.348	iaʻu.
+CK	CK	2473.55	2474.625	1.075	ʻŌlelo mai ʻo ia iaʻu:
+CK	CK	2475.35	2478.102	2.752	Ma mua, hele wāwae lākou i Lāʻie,
+CK	CK	2478.556	2479.25	0.694	i ka Hui.
+CK	CK	2480.465	2481.078	0.613	A, ʻa...
+CK	CK	2481.35	2485.841	4.491	Lohe ʻoe i kēia moʻolelo, e hiki... hele mai ana kēia... kēia poʻe e... e... e... kamaliʻi wāhine.
+CK	CK	2486.318	2489.761	3.443	Kau ma ka lio, a holo, holo ma luna o ka ʻuapo o Kāneʻohe.
+CK	CK	2490.4	2491.738	1.338	A hopu ʻia lākou e ka mākaʻi.
+CK	CK	2492.6	2494.7	2.1	Hoʻopaʻa aʻe lākou i ka hale paʻahao i kēlā pō.
+CK	CK	2496.147	2498.136	1.989	Na ka mākaʻi nui i hoʻopaʻa aʻela iā lākou.
+CK	CK	2498.261	2501.966	3.705	Kekahi lā aʻe, e hiki mai ʻo... ʻo kēia kanaka ʻo Kealakaʻihonua me
+CK	CK	2503.483	2504.4	0.917	Hiki mai nā luna.
+CK	CK	2505.55	2511.579	6.029	A hele lākou i hale a paʻahao, uku ka... ka uku... hoʻopaʻi.
+CK	CK	2512.352	2514.181	1.829	A hoʻokuʻu maila i kēia poʻe wāhine.
+CK	CK	2514.397	2519.6	5.203	Nui ka nuku o... o kēia kanaka ʻo Kealakaʻihonua i ka mākaʻi nui no kona hana ʻana me kēlā.
+CK	CK	2520.125	2521.897	1.772	ʻŌlelo mai ʻo... ʻo Kealakaʻihonua:
+CK	CK	2522.056	2523.988	1.932	"I loko o kēia hola, kēia hola ʻānō,
+CK	CK	2525.5	2528.75	3.25	kēlā ʻuapo āu e ʻike nei ma... ma kai nei,
+CK	CK	2529.2	2532.602	3.402	pau ana kēlā... kēlā ʻuapo i ka... i... i ka... i ka kai.
+CK	CK	2532.7	2536.2	3.5	E lawe ʻia kēlā ʻuapo i wahi aia i loko o ke kai o... o... o Kāneʻohe.
+CK	CK	2536.55	2538.613	2.063	A ma laila ʻo ia, kēlā ʻuapo e... e noho ana.
+CK	CK	2539.15	2540.954	1.804	ʻAʻole hoʻokahi papa e koe ana ma laila."
+CK	CK	2542.897	2544.2	1.303	Ko lākou hele ʻana i Heʻeia,
+CK	CK	2545.704	2546.511	0.807	pule lākou.
+CK	CK	2547.0	2549.716	2.716	Pule kēia ʻelemakule, ʻē, kēia kanaka Kealakaʻihonua.
+CK	CK	2550.272	2550.774	0.502	ʻŌlelo mai
+CK	CK	2551.881	2552.271	0.39	pule.
+CK	CK	2553.55	2556.329	2.779	Noi iā ke Akua e hoʻokō kāna mea i ʻōlelo ai i ka mākaʻi nui.
+CK	CK	2557.6	2559.75	2.15	Pau ko lākou pule ʻana, ʻike lākou i kahi...
+CK	CK	2561.784	2562.613	0.829	ao e hele mai ana.
+CK	CK	2562.647	2563.681	1.034	ʻEleʻele kēlā ao.
+CK	CK	2564.15	2567.216	3.066	Hele mai kēlā mea, a hāʻule mai i loko o kēlā wahi o Keaupuka.
+CK	CK	2567.95	2570.509	2.559	Piha kēlā kahawai i ka wai, a hū i luna.
+CK	CK	2571.8	2573.738	1.938	Holo kēlā kahawai i lalo, lawe i kēlā ʻuapo.
+CK	CK	2573.806	2576.829	3.023	Hāpai i kēlā ʻuapo, a lawe i ka... i... i ka kai.
+CK	CK	2577.863	2581.341	3.478	Hoʻokō ʻia ka ʻōlelo i loko o kēlā. ʻAʻole ua, ʻaʻole lā... He lā mālie kēlā.
+CK	CK	2581.511	2583.204	1.693	Ma laila wale nō ka wahi ua.
+CK	CK	2583.8	2584.943	1.143	ʻO ia ka... ʻo ia ka...
+CK	CK	2585.545	2586.055	0.51	ka mea a
+CK	CK	2586.735	2587.463	0.728	i ʻōlelo mai iaʻu.
+CK	CK	2587.716	2589.245	1.529	No ka mea, ʻo ia ma laila. ʻIke maka ʻo ia.
+CK	CK	2592.681	2593.522	0.841	Nui nā manaʻoʻiʻo...
+CK	CK	2596.158	2596.435	0.277	ʻOia?
+CK	CK	2602.25	2603.322	1.072	ʻŌlelo mai ʻo... ʻo
+CK	CK	2606.2	2607.636	1.436	kēlā lā aku nei...
+CK	CK	2608.499	2614.329	5.83	ʻŌlelo mai ʻo ia, ka manawa a e... e kaua ana ʻo ka... kēia wōa, Wilikoki Wōa, kaua o kēia Wilikoki i Honolulu,
+CK	CK	2614.931	2618.591	3.66	e hele kēia poʻe Molamona e, a... Kēia poʻe, makaʻu lākou ma hope
+CK	CK	2618.681	2621.212	2.531	kī ʻia lākou pū, hele lākou iā Kealakaʻihonua me
+CK	CK	2622.613	2626.3	3.687	i hoʻopōmaikaʻi iā lākou i ʻole e... e kī ʻia ka... kiʻi i ia pū.
+CK	CK	2626.75	2627.368	0.618	{ʻakaʻaka}
+CK	CK	2628.0	2631.1	3.1	Hōʻakaʻaka nō ka ʻōlelo o kēlā ʻelema... kēlā luahine ma hope.
+CK	CK	2632.34	2633.215	0.875	ʻOia...
+CK	CK	2640.942	2641.34	0.398	ʻOia?
+CK	CK	2657.4	2658.3	0.9	Mālia paha.
+CK	CK	2659.9	2662.625	2.725	Iā lākou kēia mea o ka ʻoihana kahuna, he mea ʻihiʻihi loa.
+CK	CK	2663.7	2664.568	0.868	He lole
+CK	CK	2665.1	2666.556	1.456	ʻihiʻihi kēlā iā lākou iho.
+CK	CK	2667.25	2669.9	2.65	I noho... Me ka kuka wale nō o... a lākou e lawelawe ai
+CK	CK	2670.35	2672.954	2.604	i nā... nā hana lawelawe o ke ʻekalesia.
+CK	CK	2673.7	2675.6	1.9	ʻAʻole mea pāʻani kēlā iā lā... iā lākou.
+CK	CK	2677.5	2678.0	0.5	ʻOia...
+CK	CK	2679.978	2680.85	0.872	Ua ʻōlelo mai ʻia
+CK	CK	2681.5	2682.397	0.897	ma mua,
+CK	CK	2683.5	2685.096	1.596	ka poʻe o... o... o Molokaʻi, 
+CK	CK	2685.8	2688.971	3.171	hanohano lākou no ko lākou... pule.
+CK	CK	2689.882	2690.8	0.918	Ma... Pule oʻo.
+CK	CK	2691.7	2696.052	4.352	Pule lākou ma luna o ka maiʻa, he kumu maiʻa ʻōpiopio, a
+CK	CK	2696.9	2701.478	4.578	oli a lākou ā ulu kēia maiʻa, a nui, a puka mai ka maiʻa, a ʻai lākou.
+CK	CK	2702.0	2703.809	1.809	ʻO ia ka moʻolelo o Molokaʻi nei.
+CK	CK	2704.05	2706.45	2.4	Kapa ʻia kēia wahi, ʻāina pule oʻo.
+CK	CK	2720.992	2722.044	1.052	ʻO wai kēia wahine?
+CK	CK	2724.7	2725.993	1.293	No... i hea?
+CK	CK	2726.573	2726.933	0.36	I... i...
+CK	CK	2727.396	2728.095	0.699	I Molokaʻi nei.
+CK	CK	2736.25	2736.706	0.456	ʻOia.
+CK	CK	2747.036	2747.434	0.398	Kilohana.
+CK	CK	2775.1	2776.4	1.3	ʻŌlelo mai ʻo... ʻo...
+CK	CK	2777.2	2778.147	0.947	oʻu...
+CK	CK	2778.4	2780.9	2.5	Hele wau i Kauaʻi i kēlā mau māhina iho nei.
+CK	CK	2781.7	2782.627	0.927	ʻŌlelo mai ʻo
+CK	CK	2785.36	2786.746	1.386	ʻAʻole, ʻōlelo mai ʻo... ʻo
+CK	CK	2788.941	2789.257	0.316	ʻOia...
+CK	CK	2789.426	2789.904	0.478	Misiona).
+CK	CK	2790.8	2795.017	4.217	Lohe aku m... mai kona pepeiao mai, mai i ia makuakāne o... o...
+CK	CK	2797.55	2798.662	1.112	Pāpā ʻŌhai.
+CK	CK	2799.331	2799.639	0.308	Na wai...
+CK	CK	2800.653	2802.779	2.126	ʻŌlelo mai, a... ʻōlelo i kēia... ʻōlelo mai 
+CK	CK	2803.0	2806.0	3.0	ʻo ʻŌhai, ua ʻike maoli ʻo ia, me kona maka maoli,
+CK	CK	2806.353	2808.65	2.297	ke pule ʻana a kekahi kanaka o... o Kauaʻi.
+CK	CK	2809.787	2813.8	4.013	Oli ʻo ia ma luna o kēia m... maiʻa liʻiliʻi.
+CK	CK	2814.05	2816.382	2.332	A i ka nui ʻana a kēia maiʻa,
+CK	CK	2817.05	2820.05	3.0	piha me nā lau nui, a puka mai ka maiʻa, ka ʻāhui maiʻa.
+CK	CK	2820.4	2821.875	1.475	Pala ka maiʻa,  a ʻai lākou i ia maiʻa.
+CK	CK	2822.8	2825.291	2.491	A lohe au mai... mai
+CK	CK	2827.55	2831.066	3.516	ʻŌlelo mai ʻo ia i kahi ma... mai... kuku... mai Kona lākou.
+CK	CK	2831.154	2832.529	1.375	A i laila, ʻike lākou.
+CK	CK	2832.595	2833.912	1.317	Hana i kēlā hana ma Kona.
+CK	CK	2835.35	2839.8	4.45	No laila, ke ʻōlelo mai nei ʻoe e hana ana nā Kepanī i kēia hana kupaianaha.   
+CK	CK	2840.2	2841.375	1.175	ʻAʻole ka poʻe Hawaiʻi wale nō.
+CK	CK	2846.352	2846.654	0.302	ʻOia.
+CK	CK	2848.044	2848.411	0.367	ʻAe.
+CK	CK	2851.89	2852.956	1.066	Ma he... ma hea ia i...
+CK	CK	2853.33	2853.904	0.574	Ma hea?
+CK	CK	2863.379	2864.934	1.555	ʻŌ, ma ʻaneʻi nei i hana ʻia kēlā hana?
+CK	CK	2866.099	2866.309	0.21	ʻOia?
+CK	CK	2868.56	2869.17	0.61	Kēia haole ʻo
+CK	CK	2870.933	2871.249	0.316	ʻOia.
+CK	CK	2871.484	2871.904	0.42	ʻŌ.
+CK	CK	2873.257	2873.551	0.294	Pena?
+CK	CK	2873.588	2875.05	1.462	Pehea, a paʻi i ka hana kiʻi?
+CK	CK	2875.544	2876.102	0.558	Kēia, aia...
+CK	CK	2880.661	2881.293	0.632	ʻŌ.
+CK	CK	2882.765	2883.044	0.279	ʻOia.
+CK	CK	2947.728	2948.25	0.522	ʻOia nō.
+CK	CK	2984.721	2985.0	0.279	ʻOia.
+CK	CK	2986.45	2987.243	0.793	ʻOia?
+CK	CK	3002.6	3003.404	0.804	ʻOia?
+CK	CK	3007.1	3007.978	0.878	No Molokaʻi kēia?
+CK	CK	3009.007	3009.367	0.36	ʻOia?
+CK	CK	3029.661	3029.933	0.272	ʻOia.
+CK	CK	3036.985	3037.309	0.324	ʻŌ, ʻō.
+CK	CK	3038.595	3038.889	0.294	ʻOia.
+CK	CK	3072.36	3072.75	0.39	Pehea?
+CK	CK	3082.985	3084.794	1.809	ʻIke nō ka inoa o kēia ʻelemakule?
+CK	CK	3085.249	3085.793	0.544	'O wai ka inoa?
+CK	CK	3086.95	3087.493	0.543	Kahi?
+CK	CK	3088.514	3089.235	0.721	Kahimakaʻū.
+CK	CK	3089.478	3090.199	0.721	ʻŌ.
+CK	CK	3090.35	3092.147	1.797	No ʻO... Kaunakakai nei kēlā kanaka?
+CK	CK	3094.9	3096.375	1.475	ʻŌ, ma uka nei o... o...
+CK	CK	3097.492	3097.882	0.39	ʻOia...
+CK	CK	3109.11	3110.552	1.442	He aha ka inoa o kou kupuna kāne?
+CK	CK	3111.625	3112.691	1.066	A he aha kāna hana?
+CK	CK	3112.941	3113.051	0.11	ʻOia?
+CK	CK	3118.684	3118.963	0.279	ʻOia.
+CK	CK	3137.912	3138.331	0.419	ʻOia.
+CK	CK	3143.411	3143.911	0.5	ʻOia hoʻi.
+CK	CK	3154.2	3157.235	3.035	Pēlā me ka... Hōʻike mai ʻoe i kāna m... mau hana mana.
+CK	CK	3164.823	3165.132	0.309	ʻOia.
+CK	CK	3168.9	3169.588	0.688	Make kēlā puaʻa?
+CK	CK	3170.75	3171.978	1.228	Pule wale nō, make ka puaʻa.
+CK	CK	3173.485	3176.161	2.676	ʻAʻole hana ʻia ia pahi, a ha... hou ʻia me ka pahi?
+CK	CK	3179.345	3179.764	0.419	ʻOia nō?
+CK	CK	3183.9	3184.493	0.593	ʻOia.
+CK	CK	3186.574	3187.809	1.235	Pule wale nō, a make ka puaʻa.
+CK	CK	3189.5	3190.75	1.25	Nui nō ka manaʻoʻiʻo.
+CK	CK	3210.044	3210.352	0.308	ʻOia.
+CK	CK	3234.867	3235.257	0.39	ʻOia.
+CK	CK	3237.639	3237.775	0.136	ʻOia.
+CK	CK	3269.544	3270.125	0.581	Auē.
+CK	CK	3275.198	3275.463	0.265	ʻOia?
+CK	CK	3277.419	3277.971	0.552	ʻOia...
+CK	CK	3284.36	3285.632	1.272	ʻĒ, hele kākou i ka holoholo.
+CK	CK	3288.35	3292.4	4.05	Nē... nē... n... n... nē hele kēia poʻe i ka lawaiʻa, a kāhea ʻoe aku iā lākou,
+CK	CK	3292.992	3293.948	0.956	pau. Pau ka lawaiʻa ʻana.
+CK	CK	3294.625	3295.14	0.515	Hoʻi.
+CK	CK	3315.25	3315.65	0.4	ʻOia.
+CK	CK	3555.191	3555.6	0.409	Āhē.
+CK	CK	3566.7	3567.228	0.528	ʻOia paha.
+PE	PE	47.9	52.72	4.82	Hānau ʻia au i ka makahiki kūmāwalu kanawalu kumamāiwa.
+PE	PE	52.76	54.36	1.6	I ka mahina o Malaki.
+PE	PE	55.84	59.6	3.76	Ka mahina o Malaki, lā ʻumi kumamāwalu.
+PE	PE	61.42	63.15	1.73	Ma Keʻanae, i Maui. 
+PE	PE	63.49	65.56	2.07	"Nā pali hāuliuli o nā Koʻolau."
+PE	PE	68.27	78.72	10.45	ʻO nā mākua, ʻo Keamalu koʻu makuahine, a ʻo Eli Kaipo koʻu makua kāne.
+PE	PE	80.37	83.919	3.549	I hānau ʻia nō lākou i laila, i ka ʻa... i Keʻanae.
+PE	PE	100.902	103.647	2.745	A, i Keʻanae wau kahi i noho ai.
+PE	PE	104.651	112.431	7.78	I koʻu wā laha... ʻōpiopio loa, aia ma kahi o ka... a, ʻeiwa makahiki, ʻumi makahiki.
+PE	PE	112.646	118.685	6.039	A, i hoʻomaha ke kula...kula aupuni? A, hoʻihoʻi ʻia au i Hamakuapoko me kuʻu ʻankala.
+PE	PE	119.097	120.449	1.352	Hōʻea i ʻō, ʻo...
+PE	PE	122.137	124.097	1.96	ʻĀ... ʻā... {ʻuhū}
+PE	PE	125.686	128.176	2.49	ʻAʻole... Poina i ka inoa... Kaunahele!
+PE	PE	128.631	130.922	2.291	Hoʻopaʻi Kaunahele, i Hamakuapoko.
+PE	PE	131.255	132.714	1.459	ʻO ia e hana ana me kēlā
+PE	PE	133.202	133.898	0.696	i ia manawa.
+PE	PE	134.471	135.314	0.843	I ke au kahiko.
+PE	PE	137.078	138.412	1.334	Kēlā mau lā.
+PE	PE	138.647	142.275	3.628	A, ala kokoke nō hoʻi ke komo i ke kula, a hōʻea, komo mai i Keʻanae.
+PE	PE	142.666	147.332	4.666	A pēlā wau i mālama ʻia ai ā hiki koʻu nui ʻana...
+PE	PE	148.313	150.882	2.569	Hele i ke kula i Honolulu, i Kamehameha.
+PE	PE	150.989	154.989	4.0	I ka makahiki haneli ʻelima ʻehā koʻu hele ʻana i ke kula i Kamehameha.
+PE	PE	156.725	160.117	3.392	ʻĀ, haneli ʻelima ʻehā, haneli ʻelima ʻelima.
+PE	PE	160.225	161.951	1.726	A make kuʻu kūkū wahine.
+PE	PE	162.245	164.186	1.941	A, ʻaʻohe poʻe o ka hale.
+PE	PE	165.313	175.49	10.177	No laila, a... ʻōlelo ai koʻu... i... koʻu kaikuahine hoʻokama e hoʻi ʻo ia i Honolulu me... me... me Kuʻuana mā.
+PE	PE	175.735	184.039	8.304	Noho ʻo ia i laila, a ʻo wau, noho nō i ka ʻāina, ā hōʻea ʻana mai o ka makahiki ʻumi kūmāiwa me ʻeono.
+PE	PE	185.646	192.391	6.745	No laila, ʻo mākou... ʻEkolu mākou o Keʻanae i wae ʻia e kūkulu i ka hale pule o Pūlehu e kū nei i kēia lā.
+PE	PE	194.705	200.529	5.824	Ka makahiki ʻumi kūmāiwa me ʻeono ā kū ʻana o kēlā hale pule a hiki i kēia lā.
+PE	PE	200.901	201.77	0.869	Ma Pūlehu.
+PE	PE	201.91	203.79	1.88	Ka ʻāpana mua o... o ke ʻekalesia,
+PE	PE	204.83	206.91	2.08	i kūkulu ʻia ai ʻo Po... Keoki Pūkuniahi.
+PE	PE	209.19	211.5	2.31	A, ke kū nei kēlā hale pule a hiki i kēia lā.
+PE	PE	212.85	216.02	3.17	A i ka hoʻolaʻa ʻia ʻana o kēlā... kēlā kia pōhaku
+PE	PE	216.21	222.0	5.79	e hoʻomaʻam... e hoʻomanaʻo ana e... i ke kūkulu o... o ka ʻāpana mua aʻe o... o ke ʻekalesia, kūkulu ʻia ma laila.
+PE	PE	222.35	223.49	1.14	ʻĒ, ma Pūlehu.
+PE	PE	224.15	226.62	2.47	A, ʻo kēlā kia pōhaku, ke kū nei i kēia manawa.
+PE	PE	226.66	228.237	1.577	A, ʻo koʻu... kūkū
+PE	PE	228.627	231.607	2.98	e noho ana i Kula i ia manawa, ʻo ia ʻo Kawahapaʻa Kōhāwela.
+PE	PE	231.69	235.4	3.71	ʻO ia ka helu ʻumi kūmamākolu o ka papekiko a Mea... Keoki Pūkuniahi.
+PE	PE	236.6	240.143	3.543	A, aia iaʻu ke kiʻi i kēia manawa o kēia kūkū ʻante oʻu.
+PE	PE	242.809	243.369	0.56	Kawahapaʻa.
+PE	PE	250.617	251.354	0.737	Iā lā... Pūlehu.
+PE	PE	251.381	251.763	0.382	Ma Pūlehu.
+PE	PE	252.746	253.197	0.451	Ia helu...
+PE	PE	253.276	256.837	3.561	ʻO ia ka helu ʻumi kūmākolu i... papekiko ʻia ai e kēia Pūkuniahi.
+PE	PE	271.6	272.678	1.078	ʻŌ, ʻo ia... ʻumi...
+PE	PE	283.15	283.729	0.579	Āhā.
+PE	PE	284.666	288.092	3.426	A hō... hōʻike mai kēia kūkū ʻante,
+PE	PE	288.95	292.579	3.629	i ka manawa āna e unuhi ana i ka Puke a Molamona, i Pūlehu.
+PE	PE	293.092	294.45	1.358	A, aia i lalo o ka owāwa,
+PE	PE	294.6	296.947	2.347	he wahi nō ia a mākou e hele ai e ʻai piku.
+PE	PE	297.593	299.35	1.757	ʻĒ, he māla piku ko lalo ia wahi.
+PE	PE	299.6	301.05	1.45	A, i laila ʻo ia e unuhi ai.
+PE	PE	301.2	302.95	1.75	En, hōʻea ahiahi, a hoʻi maila.
+PE	PE	303.067	304.65	1.583	A ʻike akula i kēia kūkū.
+PE	PE	304.85	307.593	2.743	Kū ihola kēia kūkū e like pū me kēia.
+PE	PE	308.35	310.722	2.372	Hāmāmā aʻela ka... ka... ka mea, ka wāwae.
+PE	PE	311.15	312.95	1.8	A, hoʻomaka akula ia mea.
+PE	PE	313.35	315.45	2.1	ʻIke akula ʻelua o kēia mau mea e hoʻi mai nei.
+PE	PE	316.017	318.17	2.153	Paʻ, kokoke i ka hale, hoʻokahi wale nō.
+PE	PE	318.55	320.35	1.8	A nīnau akula ʻo... ʻo... ʻo ia iā ia lā:
+PE	PE	320.8	322.6	1.8	"ʻĒ, aia i hea aku nei kā i hea kāu hoa?"
+PE	PE	323.397	324.644	1.247	"A, i hoʻi aku nei."
+PE	PE	326.6	329.34	2.74	A, ʻo kēia hoa, ʻo ia nō ʻo ka haku ʻo Iesū.
+PE	PE	331.231	332.18	0.949	Keoki Pūkuniahi kēia.
+PE	PE	332.55	335.5	2.95	Ka manawa e unuhi ana ʻo ia i... i ka Puke Molamona ma ka ʻōlelo Hawaiʻi.
+PE	PE	335.561	336.293	0.732	ʻŌlelo makua.
+PE	PE	337.634	340.918	3.284	A, ʻo ia ka hōʻike a kēia... tūtū ʻante.
+PE	PE	342.68	343.427	0.747	ʻO Kawahapaʻa.
+PE	PE	343.45	344.6	1.15	Kawahapaʻa Kawahawela.
+PE	PE	354.409	355.881	1.472	ʻĀ ʻoia, yeah, yeah, yeah, ka...
+PE	PE	356.06	356.369	0.309	ʻAe.
+PE	PE	356.716	357.294	0.578	Pololei kēnā.
+PE	PE	360.298	363.288	2.99	No, make ʻo ia i ka makahiki ʻumi kūmāiwa me ʻeiwa.
+PE	PE	365.471	368.538	3.067	A, ʻo... ʻo ia moʻolelo, aia iaʻu kēlā moʻolelo i kēia manawa.
+PE	PE	369.28	369.788	0.508	He loaʻa...
+PE	PE	369.805	370.576	0.771	ʻO wai iho kēia...
+PE	PE	374.25	374.653	0.403	ʻĒ,
+PE	PE	376.569	377.12	0.551	mai me ʻo ia.
+PE	PE	378.087	380.115	2.028	A kokoke i ka hale, a nalowale.
+PE	PE	380.817	382.365	1.548	A ʻo ia kā lākou i ʻōlelo iho ai.
+PE	PE	382.481	383.961	1.48	"Aia i hea aku nei i hea ʻo kou hoa?"
+PE	PE	384.98	386.731	1.751	"Ua... ua hoʻi aku nei."
+PE	PE	390.278	390.929	0.651	ʻO Iesū nō,
+PE	PE	391.807	392.634	0.827	Ka haku nō kēlā.
+PE	PE	401.076	401.567	0.491	ʻĀ ʻoia.
+PE	PE	409.122	410.146	1.024	...i kēia mea.
+PE	PE	412.135	412.769	0.634	Ma Pūlehu.
+PE	PE	415.14	415.467	0.327	{ʻuhū}
+PE	PE	417.307	417.788	0.481	Āhā.
+PE	PE	418.15	419.333	1.183	Lawe au iā... n...
+PE	PE	422.559	423.898	1.339	ʻO ia kā ka mea, ka
+PE	PE	424.466	427.327	2.861	hoʻi o ko kākou ʻekalesia i Wi... Wailuku i ia manawa.
+PE	PE	428.019	429.346	1.327	ʻAʻole ʻo ia i ʻike i kēia wahi.
+PE	PE	430.231	432.423	2.192	A, i kēlā kakahiaka nui, pau nō hoʻi ka hui.
+PE	PE	432.6	434.587	1.987	A e hoʻi mai ana, hele mai ʻo ia a walaʻau iaʻu:
+PE	PE	434.673	435.115	0.442	"ʻĒ,
+PE	PE	435.45	437.45	2.0	hoʻolohe au i kāu haʻi ʻōlelo i nehinei.
+PE	PE	438.009	438.461	0.452	Ka w...
+PE	PE	439.0	442.029	3.029	kēlā wahi ʻo... ʻo... o Keoki Pūkuniahi i kū nō, ua kamaʻāina ʻoe?"
+PE	PE	442.154	444.836	2.682	A, "ʻAe, i laila wau kahi i noho ai i koʻu wā ʻōpiopio loa."
+PE	PE	445.85	447.667	1.817	"Inā pēlā, hele lawe ʻoe iaʻu i uka i laila."
+PE	PE	448.45	456.452	8.002	Lawe wau iā ia a hōʻea, e hōʻikeʻike ko mākou wahi e noho ana, kahi e noho ana ʻo kēia kūkū Kawahapaʻa me kāna keikimahine, a...
+PE	PE	456.798	458.038	1.24	nā ʻohana like ʻole.
+PE	PE	458.2	462.35	4.15	A, ka ʻike ʻana aʻe iā Keoki Pūkuniahi e hoʻi mai nei me kēia hoa.
+PE	PE	462.625	464.231	1.606	ʻO wai kona kōkoʻolua?
+PE	PE	465.125	465.762	0.637	A nīnau:
+PE	PE	465.81	467.488	1.678	Aia kā nā... i hea kou kōkoʻolua?
+PE	PE	467.512	469.875	2.363	Ua ʻike aku nei mākou e hōʻea mai ana nō ʻelua ʻolua.
+PE	PE	469.98	471.73	1.75	A, eia kā, hoʻokahi wale nō ʻoe.
+PE	PE	472.667	473.649	0.982	Hoʻi aku nei.
+PE	PE	474.962	479.423	4.461	Now, kēlā nā mea i... i hana ʻia i laila, i ʻike maka ʻia.
+PE	PE	480.067	485.261	5.194	A, ma Lahaina, i kona pae ʻana i Lahaina, mai Honolulu aku.
+PE	PE	485.693	488.178	2.485	I ka maha... i kēlā māhina o Nowe... o Mea,
+PE	PE	489.608	491.015	1.407	ko lākou pae ʻana mai.
+PE	PE	493.31	493.429	0.119	Ka...
+PE	PE	493.45	494.081	0.631	kanalima.
+PE	PE	495.866	496.044	0.178	A
+PE	PE	496.068	497.08	1.012	hōʻea mai lākou.
+PE	PE	498.05	500.827	2.777	A pae, a hoʻomaka lākou e kūkākūkā.
+PE	PE	501.15	502.846	1.696	I hea lākou e kūkākūkā ai?
+PE	PE	503.0	506.74	3.74	A ua heluhelu wau i kēlā moʻolelo i Loko Paʻakai.
+PE	PE	507.15	511.577	4.427	Ko lākou pae ʻana mai, hola ʻumi o kēlā kakahiaka nui, pae lākou i ka ʻāina.
+PE	PE	512.15	513.337	1.187	A hoʻomaka lākou e piʻi.
+PE	PE	513.432	517.976	4.544	Uhai lākou ma ka owāwa, o ka... e kahe mai nei ka wai i kēlā muliwai ʻo...
+PE	PE	519.65	523.731	4.081	A uhai lākou ā hōʻea mai nei lākou i kahi ʻauʻau o nā aliʻi.
+PE	PE	524.25	526.096	1.846	ʻO ke aliʻi, ʻAlekoki.
+PE	PE	526.45	527.1	0.65	ʻElua wahi.
+PE	PE	527.846	529.2	1.354	ʻO ʻAlekoki me Kāpena.
+PE	PE	529.817	531.673	1.856	ʻO ia nā wahi ʻauʻau o nā aliʻi i ia manawa.
+PE	PE	532.423	538.115	5.692	A, ʻauʻau lākou a pau, a hoʻomaka lākou e piʻi i luna o kekahi puʻu.
+PE	PE	538.837	542.4	3.563	A, ʻumi lākou. ʻUmi pōhaku, hoʻokahi pōhaku i ka mea hoʻokahi.
+PE	PE	543.26	546.375	3.115	A, hana ʻia i kuahu i luna o kēia puʻu.
+PE	PE	547.452	549.817	2.365	A hoʻomaka lākou e nonoi i ke Akua.
+PE	PE	550.76	555.962	5.202	Mahalo aku, a haʻi i kēia ʻeuanalio i nā kānaka o ko lākou misiona o ka hōʻea ʻana mai.
+PE	PE	557.51	572.346	14.836	Ka mea ʻāpiki, ma ka wae ʻana o ka pelekikena o... o kēia hui... a, mikionali o ka hoʻomana o Iesū o nā lā i hope nei...
+PE	PE	572.971	573.509	0.538	Āhā....
+PE	PE	575.136	579.6	4.464	wae aku nei iā Keoki Pūkuniahi, ʻo... ʻo ia ka... ke keiki ʻōpiopio loa o kēia ʻāuna.
+PE	PE	581.536	581.833	0.297	A,
+PE	PE	583.35	587.5	4.15	kekahi ʻelemakule i loko ona, o kēia hoʻāuna, hele ʻo ia ma kekahi kihi.
+PE	PE	588.106	588.7	0.594	A pule.
+PE	PE	589.65	597.423	7.773	Pule ʻo ia i ke Akua e koho mai i kēia keiki ʻōpiopio, ʻo ia ʻo kona kōkoʻolua, e hele ai i ka... i ia mikiona, ma kahi e wae ʻia ana, a ināhea lā.
+PE	PE	599.385	607.394	8.009	A i ka pau ʻana o ka hana pule, a koho ʻia kēia keiki ʻōpio e hele ʻo ia i Maui, kona mokuʻāina ia e haʻi ai i ke ʻeuanalio.
+PE	PE	607.8	610.131	2.331	A koho ʻo ia i kēia ʻelemakule i hele ʻia, a pule,
+PE	PE	610.157	610.68	0.523	puka mai nei.
+PE	PE	613.55	617.25	3.7	Pule ʻo ia i ke Akua, e... eia, wae mai nei ia keiki ʻōpio iā ia.
+PE	PE	617.8	620.087	2.287	ʻO ia kona kōkoʻolua e hele like ai lāua i ka mikiona.
+PE	PE	622.25	627.667	5.417	A, i ka manawa aʻe i... i kūkulu ʻia ai ke ʻekalesia i Pūlehu, i ia manawa,
+PE	PE	628.774	630.524	1.75	ʻumi kūmākolu lālā.
+PE	PE	631.15	631.702	0.552	ʻAe.
+PE	PE	632.2	634.167	1.967	A, hoʻouna aku nei...
+PE	PE	635.536	640.279	4.743	a, kekahi o... o nā ʻalele o nā Koʻolau i laila.
+PE	PE	640.93	642.625	1.695	Hoʻoun... hoʻouna ʻia aku nei i Koʻolau.
+PE	PE	642.702	645.942	3.24	"ʻĒ, hōʻea aku ʻoe, e hoʻi ʻoe, a haʻi aku
+PE	PE	646.346	648.8	2.454	aia i kekahi manawa e hōʻea aku ai nā mikiona,
+PE	PE	649.55	650.683	1.133	i... i... i Koʻolau,
+PE	PE	651.942	653.683	1.741	a hoʻomākaukau mai ʻoe... ʻo... ʻoukou."
+PE	PE	655.201	655.557	0.356	ʻOia.
+PE	PE	655.855	656.874	1.019	ʻO... ʻo... ʻo Keʻanae.
+PE	PE	657.558	658.75	1.192	I Keʻa... i lalo o Keʻanae.
+PE	PE	659.558	660.922	1.364	A, a... ʻa...
+PE	PE	661.721	664.413	2.692	ʻae mai nei kēia... kēia ʻalele.
+PE	PE	664.65	667.856	3.206	I ka hōʻea ʻana aku nei o kēia ʻalele, hahaʻi aku nei i... i ka poʻe o Keʻanae:
+PE	PE	668.1	669.904	1.804	A, eia ka ʻōlelo o ka poʻe i Keʻanae:
+PE	PE	669.952	672.131	2.179	"Inā pēlā, e kūkulu kākou i kuahu."
+PE	PE	673.596	676.225	2.629	ʻO kēia kuahu aʻu i ʻike maka maoli.... ʻike ai,
+PE	PE	676.25	677.5	1.25	ʻaʻole au i manaʻo ʻē
+PE	PE	678.2	682.952	4.752	ʻo kahi kēia i haʻiʻōlelo ai ʻo Keoki Pūkuniahi, in ʻen, na... na kēia poʻe kāhiko i walaʻau mai ma hope:
+PE	PE	683.106	685.0	1.894	"He... he wahi... a...
+PE	PE	685.25	686.394	1.144	kamahaʻo loa kēia wahi."
+PE	PE	688.3	690.904	2.604	ʻAʻole i ʻōlelo mai ai he aha lā nā mea kamahaʻo.
+PE	PE	691.144	692.9	1.756	A, eia nā mea i hana ʻia.
+PE	PE	694.15	698.24	4.09	Ka manawa i kuahu mai ai... e... kua... kuahau mai ai ka...
+PE	PE	699.202	701.85	2.648	ka konohiki o ka ʻāina, iā lākou:
+PE	PE	702.2	703.798	1.598	"He ʻeuanalio hou e hōʻea mai ana.
+PE	PE	704.25	706.01	1.76	Nā mikiona e hoʻo... hōʻea mai ana."
+PE	PE	706.202	707.5	1.298	A hoʻomaka lākou e kū.
+PE	PE	709.0	711.202	2.202	Pili, pili, pili ā, a hōʻea i kahawai,
+PE	PE	711.6	712.65	1.05	kahawai o Waiahaole.
+PE	PE	713.413	716.75	3.337	A mai laila mai ka pōhaku e ha... hali... halihali mai ai, a...
+PE	PE	716.95	720.423	3.473	kūkulu i kēia aku, ma kahi o ka ʻumi kapuaʻi kūea.
+PE	PE	722.15	724.308	2.158	ʻĀ, a... a kū.
+PE	PE	724.65	727.077	2.427	Lawe ʻia mai nei ka pōhaku ā, a paʻa aku.
+PE	PE	727.298	729.2	1.902	A aia ka ʻōlelo a... a kēia konohiki:
+PE	PE	729.75	732.35	2.6	"ʻĀ, aia a hoʻi a hōʻea mai nā misiona,
+PE	PE	733.05	734.7	1.65	hele mai ʻoukou me ko ʻoukou moena.
+PE	PE	734.942	736.51	1.568	A hāliʻi i luna o ka lepo.
+PE	PE	736.8	738.4	1.6	A nohonoho hoʻi kākou i lalo o ka honua.
+PE	PE	738.625	741.9	3.275	A hoʻihoʻi aku nā kauā a ke Akua i luna o kēia kahua,
+PE	PE	742.038	744.317	2.279	a haʻi mai i... i ke ʻeuanalio."
+PE	PE	745.346	748.067	2.721	A pēlā i haʻi ʻia ai iā lākou i nā kānaka.
+PE	PE	748.596	752.404	3.808	A hele a ahiahi, ʻōʻili mai nei ua misiona nei, nā misiona.
+PE	PE	754.713	755.526	0.813	Keoki Pūkuniahi me
+PE	PE	756.635	759.029	2.394	A ʻōʻili mai nā misiona a me kekahi...
+PE	PE	759.35	762.154	2.804	He... he... poʻe ukali i hele like me lākou mai Kula mai.
+PE	PE	763.077	765.269	2.192	A, i... Hoʻomaka lākou i kēia hālāwai.
+PE	PE	766.231	767.827	1.596	Ua ʻau i ka lā i kēlā manawa.
+PE	PE	768.5	770.15	1.65	Ka manawa i hoʻomaka ai kēia hālāwai,
+PE	PE	771.788	773.893	2.105	ʻaʻole pā ka wāwae o Keoki Pūkuniahi.
+PE	PE	773.933	775.913	1.98	Hoʻi aku nei hoʻi lāua i luna, a noho i luna!
+PE	PE	776.567	778.99	2.423	A kū hoʻi ʻo ia i luna a haʻiʻōlelo nai.
+PE	PE	779.413	789.096	9.683	A ua ʻōlelo ʻia ʻo Keoki Pūkuniahi, ʻelua wale nō pule ma Maui, ʻo ia ka mea i loaʻa nā ʻōlelo... nā ʻōuli kupanaha.
+PE	PE	789.827	794.644	4.817	ʻO ka haʻi ʻana i... i... i kā kākou ʻōlelo makuahine i nā kānaka o... o ka ʻāina.
+PE	PE	796.25	797.231	0.981	Pōeko.
+PE	PE	798.1	799.15	1.05	ʻElua pule wale nō.
+PE	PE	799.664	800.077	0.413	ʻAe.
+PE	PE	800.423	801.9	1.477	Loaʻa iā ia kēia haʻawina.
+PE	PE	802.558	805.856	3.298	o ka hōʻike ʻana aʻe i... i ke ʻeuanalio ma kā kākou ʻōlelo makuahine.
+PE	PE	806.567	807.385	0.818	A, noʻo...
+PE	PE	807.702	810.35	2.648	ʻĀ, eia ka mea a lākou i ʻike maka ai.
+PE	PE	811.45	813.35	1.9	Keo... I ka manawa e kū mai ai kēia...
+PE	PE	813.55	818.688	5.138	kauā a ke Akua e hōʻike ai... e haʻi ai i ke ʻeuanalio, ʻaʻohe pā ka wāwae.
+PE	PE	818.7	820.325	1.625	Aia aʻela nō ʻo ia i luna, kahi e kū ai.
+PE	PE	821.163	822.192	1.029	I luna o ka lewa!
+PE	PE	823.35	824.74	1.39	A ha... ʻōlelo nā kānaka:
+PE	PE	825.374	827.961	2.587	"Eia maoli ke kanaka o ke Akua, ʻaʻole hoʻi ʻo lākou ala!
+PE	PE	828.066	829.932	1.866	Kuhi aku nei i ke Kalawina, a i ke Kakōlika...
+PE	PE	830.419	831.394	0.975	ʻAʻole ʻo lākou.
+PE	PE	831.519	833.615	2.096	Kēia ke kala...kanaka o ke Akua!
+PE	PE	833.75	834.49	0.74	Aia i luna.
+PE	PE	834.518	836.23	1.712	He hōʻike kēia iā kākou, aia."
+PE	PE	837.0	839.288	2.288	I loko o kēlā mau māhina ʻelua me ka hapa,
+PE	PE	839.702	840.5	0.798	a ʻApelila,
+PE	PE	841.15	842.529	1.379	kēia ka māhina o Pepeluali.
+PE	PE	843.25	844.971	1.721	o ka makahiki kanalima kūmākahi.
+PE	PE	845.6	849.0	3.4	Mai Pepeluali ā ʻApelila, ʻelua māhina me ka ha
+PE	PE	850.05	852.481	2.431	ʻelua haneli poʻe i komo ai i ke ʻekalesia,
+PE	PE	852.8	853.567	0.767	kēlā mau māhina.
+PE	PE	854.448	855.093	0.645	Ma Keʻanae.
+PE	PE	855.6	858.85	3.25	Keʻanae, Waianu, Nāʻaʻailua, Honomanū.
+PE	PE	859.183	859.85	0.667	A Wailua.
+PE	PE	862.779	864.173	1.394	ʻO... ʻo ia mau wahi like ʻole...
+PE	PE	864.922	865.423	0.501	Nui loa.
+PE	PE	865.461	866.345	0.884	Ma hope mai,
+PE	PE	866.567	868.885	2.318	a ʻōlelo ʻia iho ka poʻe i... i... o Honomanū,
+PE	PE	869.009	870.701	1.692	ʻehe... ʻekolu haneli i komo ai i loko...
+PE	PE	871.048	871.817	0.769	o ke ʻekalesia!
+PE	PE	872.962	873.75	0.788	I ia manawa!
+PE	PE	873.951	876.124	2.173	Ēhē! Iā kākou e noho ana, auē!
+PE	PE	876.192	881.538	5.346	ʻEʻole... i... Ma kahi wale nō, no ka mea, e... he wahi ʻewalu paha? ʻohana, a, so... {ʻakaʻaka}
+PE	PE	881.613	883.907	2.294	ʻO... ʻo ia manawa, kēlā mau lā.
+PE	PE	884.452	885.682	1.23	ʻEwalu wale nō wahi ʻohana.
+PE	PE	885.846	886.7	0.854	Kēia... {ʻakaʻaka}
+PE	PE	887.364	889.962	2.598	ʻEkolu haneli ka poʻe i komo ai i ke ʻekalesia.
+PE	PE	891.009	892.452	1.443	Nui ka poʻe o ia, o ʻō.
+PE	PE	892.816	893.538	0.722	Kēlā owāwa!
+PE	PE	895.1	895.8	0.7	A...
+PE	PE	896.288	900.134	3.846	A kēlā ka moʻolelo o ka hoʻomaka ʻana o Keoki Pūkuniahi, a ʻike mālie...
+PE	PE	900.548	902.058	1.51	I uk... Aia aʻela ka wāwae i luna!
+PE	PE	902.125	903.394	1.269	Ua ʻike au i kēlā kahua.
+PE	PE	904.462	906.077	1.615	ʻIke wau i kēlā kahua pōhaku.
+PE	PE	907.4	911.856	4.456	Kēlā ʻiliʻili ʻo... ʻo Mea, ʻo Waiahole, a ua nemonemo kēlā eia o ka kahawai.
+PE	PE	914.4	917.85	3.45	Halihali ʻia maila a kū laina nā poʻe kānaka ā, a pili i ka kahawai.
+PE	PE	918.2	919.577	1.377	Aia ma kahi o ka...
+PE	PE	919.962	921.817	1.855	a... hapahā mile paha?
+PE	PE	921.924	922.302	0.378	Mālie.
+PE	PE	925.95	927.05	1.1	Kupanaha ia mau lā.
+PE	PE	927.788	932.115	4.327	ʻAe, a ʻo ia kā lākou: "ʻAe, ke kanaka kēia o ke Akua, nā kānaka kēia o ke Akua.
+PE	PE	932.24	934.327	2.087	e hōʻike mai nei iā kākou ke ʻeuanalio o ke Akua.
+PE	PE	934.413	935.451	1.038	ʻAʻole lākou ala.
+PE	PE	935.85	936.3	0.45	Aia."
+PE	PE	937.058	939.606	2.548	"ʻO wai kekahi kanaka i... i luna o ka lewa e kū aʻe ai ia
+PE	PE	939.634	940.509	0.875	ʻaʻole luhi.
+PE	PE	940.65	944.019	3.369	Hoʻoluhi iā kākou i ke hele, a hāpai mai i kēia pōhaku no kēia mau ka...
+PE	PE	944.558	945.3	0.742	e mea...
+PE	PE	945.6	948.125	2.525	e... e haʻi mai hoʻi i ke ʻeuanalio iā kākou.
+PE	PE	948.35	952.433	4.083	Eia naʻe, ʻō! {ʻakaʻaka} ʻAʻohe pā iho ka wāwae, aia aʻela ka wāwae i luna kahi kau ai,
+PE	PE	952.624	953.336	0.712	kahi e kū ai."
+PE	PE	956.519	957.212	0.693	Ia, ʻike paha.
+PE	PE	965.519	966.0	0.481	Ola aku ia.
+PE	PE	967.173	968.009	0.836	Hōʻola ʻia.
+PE	PE	971.019	972.394	1.375	Piha ka manaʻoʻiʻo.
+PE	PE	972.696	973.525	0.829	Pololei kēnā.
+PE	PE	975.173	975.625	0.452	Yeah.
+PE	PE	975.65	977.125	1.475	Hana kupanaha.
+PE	PE	978.432	978.884	0.452	{ʻuhū}
+PE	PE	978.923	986.942	8.019	ʻO kēia ihola kekahi o nā haʻawina a ia, i ia manawa, i hōʻike ʻia ma ka moʻolelo.
+PE	PE	988.1	989.404	1.304	A lohe nā kānaka,
+PE	PE	989.413	990.788	1.375	a ʻo ia koʻu i lohe ai
+PE	PE	991.077	992.712	1.635	i ko lākou moʻolelo o ia mau lā.
+PE	PE	995.2	997.308	2.108	Pili pū mai nō nā ʻōuli kupanaha me lākou.
+PE	PE	1005.173	1006.75	1.577	ʻĀ, ʻumi kūmāiwa haneli, yeah, yeah.
+PE	PE	1007.124	1007.784	0.66	Kanalima makahiki.
+PE	PE	1010.011	1010.977	0.966	ʻAʻole wau i hui me ia.
+PE	PE	1012.932	1016.35	3.418	A i Keʻanae nō wau, a aia i mea lākou, i... Honolulu.
+PE	PE	1017.307	1018.148	0.841	Ma ua wahi ala...
+PE	PE	1018.239	1019.636	1.397	A ʻo... kēia
+PE	PE	1021.102	1021.703	0.601	kahi i kū ai,
+PE	PE	1021.716	1023.898	2.182	ma ʻa... laila he mea... he, a...
+PE	PE	1025.011	1025.613	0.602	Ke au kahiko.
+PE	PE	1031.33	1032.5	1.17	ʻAe, i laila wau.
+PE	PE	1033.841	1036.011	2.17	ʻO wau kekahi i... ʻē... o kēlā...
+PE	PE	1036.35	1038.67	2.32	mix... a, mea... ka papa hīmeni
+PE	PE	1039.08	1039.9	0.82	i kēlā hoʻolaʻa.
+PE	PE	1041.3	1043.602	2.302	A, ʻekolu mākou o Waikīkī.
+PE	PE	1045.965	1046.92	0.955	ʻĀ, ʻo wau.
+PE	PE	1046.977	1047.227	0.25	{mū}
+PE	PE	1050.614	1054.33	3.716	He kaikamahine kēia a ma kahi o ka ʻumi kūmāwalu makahiki paha i ia manawa.
+PE	PE	1055.05	1056.415	1.365	A, ʻo Kamaile
+PE	PE	1059.3	1060.955	1.655	A, ʻekolu mākou o Waikīkī.
+PE	PE	1061.35	1063.55	2.2	A, ʻekolu nō hoʻi o Mea, o ʻAuwaiolimu.
+PE	PE	1065.05	1065.551	0.501	ʻO... ʻo...
+PE	PE	1066.398	1067.511	1.113	A Mea...
+PE	PE	1071.375	1072.534	1.159	A, ʻo ia,
+PE	PE	1074.85	1075.339	0.489	A me
+PE	PE	1076.35	1078.318	1.968	hoʻi o ko... ko ʻAuwaiolimu.
+PE	PE	1079.15	1083.705	4.555	A no laila, ʻeono mai i luna aku nei o Honolulu, a ʻeono nō hoʻi o Lāʻie.
+PE	PE	1086.55	1087.511	0.961	A ʻo ia, ʻo Mea mā.
+PE	PE	1090.17	1090.738	0.568	ʻO ia kekahi.
+PE	PE	1091.749	1092.59	0.841	ʻO... ʻo... ʻo...
+PE	PE	1092.852	1093.511	0.659	ʻO... ʻo...
+PE	PE	1102.227	1103.09	0.863	ʻEkolu.
+PE	PE	1103.15	1104.409	1.259	A, ʻo Mea aku.
+PE	PE	1104.795	1105.35	0.555	A...
+PE	PE	1107.25	1108.205	0.955	Kamauoha?
+PE	PE	1108.648	1109.852	1.204	Kekauoha?
+PE	PE	1111.552	1112.177	0.625	Poʻi!
+PE	PE	1112.25	1112.989	0.739	ʻO ia kekahi.
+PE	PE	1114.5	1115.148	0.648	ʻO ia kekahi.
+PE	PE	1115.489	1116.193	0.704	Lāʻie...
+PE	PE	1117.363	1118.017	0.654	ʻAʻole wau ʻike
+PE	PE	1119.273	1120.193	0.92	ʻAʻole.
+PE	PE	1120.864	1122.8	1.936	ʻAʻole lākou i hoʻi mai paha i kēlā manawa.
+PE	PE	1128.954	1130.397	1.443	A, i loko o ko... ka hale laʻa.
+PE	PE	1131.25	1132.042	0.792	I... i luna i kēlā
+PE	PE	1134.805	1135.864	1.059	ʻē, ke, a, komo aku ʻoe
+PE	PE	1137.17	1137.693	0.523	ka weil, aha.
+PE	PE	1138.181	1138.924	0.743	A, ʻo... ʻo ia
+PE	PE	1139.386	1139.979	0.593	lu,mi nui.
+PE	PE	1140.591	1141.147	0.556	ʻĀ,
+PE	PE	1141.2	1144.261	3.061	ma uka mai, ʻike aku... ʻo... ʻo... ʻo ke kaula.
+PE	PE	1146.455	1149.193	2.738	A, ʻo Lund kekahi.
+PE	PE	1155.693	1156.988	1.295	ʻĒa, hoa kūkā i noho...
+PE	PE	1159.795	1161.5	1.705	A, ʻo lākou, mai ma uka mai.
+PE	PE	1162.693	1164.284	1.591	ʻElima paha lākou.
+PE	PE	1165.261	1165.761	0.5	Ma uka.
+PE	PE	1166.284	1167.15	0.866	A, i kēlā lā,
+PE	PE	1167.35	1167.9	0.55	{ʻuhū}
+PE	PE	1169.102	1170.67	1.568	i ka pau ʻana o ka hoʻolaʻa,
+PE	PE	1171.9	1173.795	1.895	hīmeni nō hoʻi, a pau, a hoʻolaʻa ʻia.
+PE	PE	1174.0	1174.693	0.693	A pau,
+PE	PE	1175.239	1180.443	5.204	a ʻike aku nei au i kekahi ʻōuli kupanaha.
+PE	PE	1186.0	1189.949	3.949	Ke kū nei ʻo Mea, ʻo Pelekikena
+PE	PE	1193.489	1195.148	1.659	A hopu i ka pepa.
+PE	PE	1195.364	1197.216	1.852	He paila pepa i luna o ke pākaukau
+PE	PE	1197.227	1198.795	1.568	ke heleleʻi mai nei mai luna mai.
+PE	PE	1199.739	1201.159	1.42	A, eia kāna ʻōlelo ai:
+PE	PE	1201.45	1201.966	0.516	{ʻuhū}
+PE	PE	1202.5	1208.45	5.95	"ʻO kēia poʻe pepa, he palapala hoʻomaikaʻi kēia no ka poʻe misiona
+PE	PE	1208.8	1210.102	1.302	e hele nei i ka misiona,
+PE	PE	1212.08	1212.95	0.87	e hele nei i ka misiona.
+PE	PE	1213.511	1214.55	1.039	No lākou kēia."
+PE	PE	1214.704	1215.295	0.591	ʻĀ.
+PE	PE	1215.67	1216.35	0.68	A heluhelu.
+PE	PE	1216.466	1221.42	4.954	A ʻo Mea, a ʻo Mea, a ʻo Mea, ʻo Mea, a puka koʻu inoa.
+PE	PE	1224.65	1225.2	0.55	A, a...
+PE	PE	1226.05	1227.614	1.564	pau kēlā...
+PE	PE	1228.35	1229.159	0.809	kēlā hoʻolaʻa,
+PE	PE	1230.75	1233.761	3.011	Poʻakahi... kakahiaka nui o ka wanaʻao Poʻakahi, a hoʻi mai hoʻi au.
+PE	PE	1234.1	1234.735	0.635	Hoʻi au me
+PE	PE	1236.293	1238.455	2.162	A ʻo ia ka pelekikena o... o... o ka mea
+PE	PE	1239.261	1239.85	0.589	o Honolulu.
+PE	PE	1240.0	1240.625	0.625	I ia manawa.
+PE	PE	1241.7	1246.3	4.6	Ko māua hoʻi ʻana, hahaʻi aku nei au iā ia i kēia mea aʻu i ʻike ai, kēia ʻōuli kupanaha.
+PE	PE	1247.4	1248.2	0.8	Mea aku nei au:
+PE	PE	1248.237	1249.65	1.413	"Kāhea ʻia au e hele i ka misiona."
+PE	PE	1251.15	1252.102	0.952	"Na wai?"
+PE	PE	1252.75	1254.78	2.03	"Kēia pepa e heleleʻi mai nai mai luna, ke
+PE	PE	1255.254	1256.821	1.567	kēia e heleleʻi mai ana mai.
+PE	PE	1256.942	1258.726	1.784	He palapala hoʻo... hoʻomaikaʻi e...
+PE	PE	1258.807	1261.4	2.593	A ʻo lākou nei nā inoa o ka poʻe a pau e hele ana i ka misiona."
+PE	PE	1263.375	1263.761	0.386	ʻĒ.
+PE	PE	1263.83	1265.284	1.454	ʻAʻole ʻo ia i pane iki.
+PE	PE	1265.5	1266.625	1.125	A hoʻi aku nei māua.
+PE	PE	1266.852	1268.068	1.216	E hana ana au me
+PE	PE	1269.9	1270.338	0.438	A ʻo wau ka
+PE	PE	1272.2	1273.17	0.97	A lele au
+PE	PE	1274.992	1276.78	1.788	aia aku kaʻu, he hana i luna o
+PE	PE	1279.853	1281.213	1.36	He moku ʻāina liʻiliʻi
+PE	PE	1281.591	1282.466	0.875	ma waena o... o
+PE	PE	1286.35	1289.602	3.252	A i laila koʻu waʻapā kahi i kali ai iaʻu a hoʻi aku wau.
+PE	PE	1290.5	1291.25	0.75	{amū}
+PE	PE	1293.398	1295.477	2.079	ʻAʻohe ʻo ia pane iki i hoʻokahi huaʻōlelo.
+PE	PE	1295.85	1297.318	1.468	ʻElua pule ma hope mai,
+PE	PE	1302.625	1305.33	2.705	ʻo ia ke ʻa... ka... ka misiona...
+PE	PE	1307.193	1307.989	0.796	{amū}
+PE	PE	1308.593	1309.252	0.659	kāhiko.
+PE	PE	1310.7	1311.477	0.777	ʻĒ...
+PE	PE	1312.1	1314.485	2.385	A hoʻi aku ʻo ia i ia, pa... hoʻopau kona misiona, ā.
+PE	PE	1314.536	1314.993	0.457	A hoʻi iho.
+PE	PE	1315.003	1315.091	0.088	{kani}
+PE	PE	1315.33	1318.757	3.427	A hōʻea ana nō... hōʻea ana i kauhale, a mea mai nei:
+PE	PE	1318.757	1321.67	2.913	"ʻĒ! Mamake iā ʻoe e hele i ka misiona."
+PE	PE	1322.5	1323.8	1.3	ʻElua pule wale nō kēlā.
+PE	PE	1325.1	1326.08	0.98	"Na wai i ʻōlelo mai nei?"
+PE	PE	1326.909	1329.58	2.671	"Na Pāʻāina. Mamake iā ʻoe e hele i ka misiona."
+PE	PE	1330.3	1331.864	1.564	Mea aku nei au: "Hiki.
+PE	PE	1332.4	1338.102	5.702	Hele ana au e... e ʻōlelo i... i... i ka haku, a... inā hiki iaʻu ke haʻalele i ka hana, pe..."
+PE	PE	1339.2	1340.007	0.807	A ʻōlelo mai ka haku iaʻu:
+PE	PE	1340.096	1341.8	1.704	"Hiki. Hiki iā ʻoe ke hele.
+PE	PE	1342.397	1346.204	3.807	Hele ʻoe ā hoʻokahi lā i koe pau kēia makahiki, a hoʻi mai ʻoe."
+PE	PE	1349.95	1351.261	1.311	"Kēlā palapala, a...
+PE	PE	1351.818	1356.15	4.332	a hoʻōia ana iā ʻoe ʻo ʻoe kekahi mea limahana o kēia... o ke aupuni ʻAmelika.
+PE	PE	1356.5	1359.136	2.636	ʻAʻa... {kani} ʻaʻole ʻoe e kākau hou palapala hou.
+PE	PE	1359.33	1362.5	3.17	He palapala ka mua nō, maikaʻi nō ia palapala."
+PE	PE	1363.682	1366.932	3.25	A ʻo ia ihola ka ha... moʻolelo pōkole o kēlā hoʻolaʻa.
+PE	PE	1368.15	1370.398	2.248	ʻO ia mau lā ia i ia... i ia, i... iaʻu i ia manawa.
+PE	PE	1435.954	1437.08	1.126	ʻŌ, yeah, i ia manawa.
+PE	PE	1460.67	1461.523	0.853	ʻElua māmā.
+PE	PE	1489.05	1500.579	11.529	A, i ka makahiki... i... i ka māhina ʻo Iune ʻumi kumāmāhiku, hāʻawi mai ke komikina iaʻu n... i... i kēia ʻāina i Molokaʻi nei.
+PE	PE	1500.85	1508.476	7.626	A ua hōʻea mua... hoʻouna mua mai lākou iaʻu e hele wau e nānā i wahi noʻu e noho ai, kaʻu wahi e makemake ai, a koho wau i kēia...
+PE	PE	1509.186	1511.834	2.648	Kēia ʻāpana ʻāina, helu hāneli kanahā kūmāono.
+PE	PE	1515.011	1516.761	1.75	Iwakālua kūmāo... iwa.
+PE	PE	1518.675	1519.636	0.961	Kālua kūmāiwa.
+PE	PE	1520.375	1524.25	3.875	A, i kekahi lā aʻe nō, i ke lā ʻumi kūmāwalu, a hoʻi mai au i kēiā ʻāina.
+PE	PE	1524.55	1528.341	3.791	Loaʻa iaʻu ka ʻāina i ke lā ʻumi kūmāhiku, a lā ʻumi kūmāwalu, hoʻi mai au i kēia ʻāina.
+PE	PE	1531.42	1531.783	0.363	ʻĀ!
+PE	PE	1532.5	1535.761	3.261	ʻO ko mākou wai i ia manawa, aia i uka i ka hale kula.
+PE	PE	1536.408	1537.636	1.228	He... he... he
+PE	PE	1538.61	1539.534	0.924	{ʻakaʻaka}
+PE	PE	1539.545	1540.204	0.659	Kula wai, ku...
+PE	PE	1540.237	1540.415	0.178	Pui...
+PE	PE	1540.687	1543.045	2.358	He kula wai i... He paipu nō hoʻi mai kuahiwi mai.
+PE	PE	1543.568	1545.636	2.068	A he polo... paipu pa... he ʻelua ʻīniha.
+PE	PE	1545.9	1549.795	3.895	A hoʻopiha aku wau i kēlā kula wai, a e hele ana nā kānaka {ʻakaʻaka} a pau i uka i laila e kiʻi i wai,
+PE	PE	1550.442	1551.033	0.591	He wai inu.
+PE	PE	1551.25	1553.761	2.511	Wai inu, wai ʻauʻau, a ʻo ia mau ʻano.
+PE	PE	1555.15	1557.15	2.0	A hoʻi mai nō au ma... me ke lako.
+PE	PE	1557.273	1559.261	1.988	A, kūʻai wau ʻelua kaʻa kalaka.
+PE	PE	1559.602	1562.125	2.523	A ka... Hoʻopiha i... i... i nā {amū}
+PE	PE	1562.3	1565.85	3.55	palela, a haʻa... a hele i uka o laila, hoʻopiha i ka wai, a pau, a hoʻihoʻi mai.
+PE	PE	1566.739	1567.295	0.556	Pahu wai.
+PE	PE	1569.85	1571.25	1.4	ʻO ia ka noho ʻana o ia manawa.
+PE	PE	1572.091	1573.602	1.511	Kūpilikiʻi ia noho ʻana o ia manawa.
+PE	PE	1575.625	1577.67	2.045	Naʻu... Naʻu nō i kūkulu koʻu hale.
+PE	PE	1577.897	1580.909	3.012	A kūkulu nō hoʻi, a eia ke... eia kaʻu e noʻonoʻo ai:
+PE	PE	1581.1	1583.85	2.75	He aha lā ka mea a ke Akua i ʻae iaʻu e hoʻi mai?
+PE	PE	1584.0	1584.6	0.6	Kohu mea,
+PE	PE	1584.8	1586.852	2.052	ua hoʻolakolako nō ʻo ia iaʻu i Honolulu.
+PE	PE	1587.011	1588.5	1.489	A hoʻi maila au i kēia ʻāina.
+PE	PE	1590.613	1591.613	1.0	ʻOihana maikaʻi nō!
+PE	PE	1592.636	1594.363	1.727	ʻO ia, he kamanā nō, a...
+PE	PE	1594.76	1595.067	0.307	He...
+PE	PE	1595.466	1597.85	2.384	Hele nō i ka hana a ke Akua nō hoʻi, ā...
+PE	PE	1598.05	1600.523	2.473	A hana nō hoʻi me ke aupuni, a ʻo ia mau ʻano.
+PE	PE	1600.591	1604.148	3.557	A, maʻamau nō kē maila lākou nei e hoʻi mai au i kēia ʻāina.
+PE	PE	1604.182	1605.67	1.488	Na... na Pelekikena
+PE	PE	1609.05	1613.193	4.143	"Inā ʻo wau ʻo ʻoe, hoʻi au i kēlā ʻāina hoʻopulapula. Wahi maikaʻi kēlā."
+PE	PE	1613.432	1614.475	1.043	A ʻo ia kekahi
+PE	PE	1617.009	1621.602	4.593	a, i... i... i noi ʻia e ke komikina e hele like mai lākou i kēia ʻāina, a ʻike maka ʻo ia i kēia ʻāina.
+PE	PE	1621.705	1624.557	2.852	A i kona hoʻi ʻana aʻe, a walaʻau mai ʻo ia iā mākou.
+PE	PE	1628.22	1629.027	0.807	I... i ia n...
+PE	PE	1629.392	1629.824	0.432	ʻĒ.
+PE	PE	1630.511	1630.886	0.375	ʻO... ʻo...
+PE	PE	1631.212	1632.492	1.28	Nā hōʻano o nā hā... lā hope.
+PE	PE	1633.4	1635.716	2.316	ʻĀ, i... ʻōlelo mai ke komisina iaʻu:
+PE	PE	1636.92	1640.523	3.603	"Hele ʻoe e helu i nā poʻe ʻē a pau e makemake ana e hoʻi."
+PE	PE	1640.85	1645.2	4.35	A loaʻa iaʻu kanahā kumāmāwalu poʻe inoa ʻohana.
+PE	PE	1646.159	1647.409	1.25	Mamake e hoʻi mai i kēia ʻāina.
+PE	PE	1648.807	1651.216	2.409	A kākau wau i ko lākou poʻe inoa.
+PE	PE	1651.272	1653.738	2.466	A paʻa, hāʻawi au iā... i ka komikina.
+PE	PE	1654.579	1655.124	0.545	Iā haʻi...
+PE	PE	1655.4	1656.39	0.99	No, iā...
+PE	PE	1658.215	1659.625	1.41	ʻO ia ka p... mea...
+PE	PE	1659.92	1661.613	1.693	ka pahu leka i ia manawa, ē?
+PE	PE	1661.693	1663.841	2.148	Ka pahu o... poʻo o ka hale leka nui.
+PE	PE	1665.1	1668.341	3.241	A loaʻa iā ia kēlā... kēlā pepa...
+PE	PE	1669.477	1672.114	2.637	a... nā komikina.
+PE	PE	1674.2	1675.415	1.215	ʻŌlelo akula ka mea, ka
+PE	PE	1675.999	1679.75	3.751	"ʻĀ, poʻe inoa nō kā ʻoukou?" I nā komisina.
+PE	PE	1679.907	1680.789	0.882	A ʻo Lang ʻAkana,
+PE	PE	1680.797	1683.864	3.067	ʻo ia kekahi... ʻo Mea, Akaiko ʻAkana.
+PE	PE	1684.0	1685.216	1.216	Ke kahuna pule o Kawaiahaʻo.
+PE	PE	1685.642	1686.966	1.324	A ʻo ia kekahi komikina.
+PE	PE	1687.614	1689.136	1.522	ʻĀ, ʻaʻohe ona inoa.
+PE	PE	1689.886	1691.943	2.057	ʻĀ, a kahi aʻe, ʻaʻohe inoa.
+PE	PE	1692.05	1695.3	3.25	A hemo nō kahi nei pepa, a eia nō kaʻu poʻe inoa.
+PE	PE	1696.8	1697.5	0.7	ʻĒ, e...
+PE	PE	1698.15	1700.625	2.475	Ka manawa ʻo ia i heluhelu ai i ka inoa ʻĀpaka,
+PE	PE	1701.205	1702.591	1.386	kūʻē ke komokina
+PE	PE	1702.8	1704.648	1.848	ʻo... ʻo ʻAkana Akaiko.
+PE	PE	1706.3	1708.65	2.35	"Kēnā kanaka, he kanaka pālauʻōlelo," a...
+PE	PE	1709.5	1710.4	0.9	A ʻo ia kāna helu.
+PE	PE	1711.45	1713.75	2.3	Eia naʻe, ka hoʻi ʻana mai, a he kanaka hana nō.
+PE	PE	1714.257	1715.102	0.845	Hele nō i ka hana.
+PE	PE	1715.75	1720.227	4.477	ʻĀ, kākoʻo i loko o kaʻu pepa, ʻo ia kekahi.
+PE	PE	1720.864	1723.659	2.795	A kākoʻo ʻo Wule, kekahi komisina:
+PE	PE	1724.045	1725.182	1.137	"Kēlā kanaka
+PE	PE	1725.909	1728.659	2.75	ʻaʻohe inu lama kēlā kanaka, ʻaʻole puhi paka.
+PE	PE	1729.25	1732.705	3.455	ʻO ia ke... ke ʻano o kona... kāna kānaka e hoʻi ai i kēlā ʻāina.
+PE	PE	1732.795	1734.0	1.205	ʻAʻole poʻe inu lama."
+PE	PE	1735.05	1736.739	1.689	A puka ka inoa o ʻĀpaka.
+PE	PE	1738.6	1739.75	1.15	Mahalo au i ke Akua.
+PE	PE	1740.166	1740.87	0.704	^^^
+PE	PE	1758.67	1762.95	4.28	A papekiko ʻia au i... ma ka muliwai o Waiāhole.
+PE	PE	1766.15	1768.45	2.3	ʻEwalu aʻu makahiki a ʻoi i ia manawa.
+PE	PE	1772.613	1773.341	0.728	Aia i Keʻanae.
+PE	PE	1775.35	1775.9	0.55	Keʻanae.
+PE	PE	1776.136	1776.568	0.432	I...
+PE	PE	1777.35	1779.25	1.9	i nā pali hāuliuli o nā Koʻolau.,
+PE	PE	1780.15	1781.3	1.15	ʻĀ... {ʻuhū}
+PE	PE	1781.5	1786.2	4.7	Ka mea nāna i papekiko iaʻu, he mau misiona hou kēia i hōʻea mai, mau misiona Hawaiʻi.
+PE	PE	1787.35	1788.05	0.7	A ʻo...
+PE	PE	1788.8	1790.65	1.85	ʻO Jonah Wahinepeʻe.
+PE	PE	1791.466	1792.1	0.634	ʻO ia kahi...
+PE	PE	1792.5	1794.45	1.95	kekahi misiona kahiko.
+PE	PE	1795.4	1800.534	5.134	He kahuna pule Kalawina kēia i... i... i komo i loko o ka ʻekalesia
+PE	PE	1800.65	1801.6	0.95	i kēia mau lā.
+PE	PE	1806.364	1807.057	0.693	Ō, ō.
+PE	PE	1807.7	1812.35	4.65	Ma muli o ka ʻeha ʻana o kona wāwae. A na kekahi luna kaʻahele,
+PE	PE	1812.8	1814.25	1.45	ʻo ia ʻo Kalama,
+PE	PE	1815.4	1816.35	0.95	ma Mōʻiliʻili.
+PE	PE	1819.65	1821.0	1.35	A ʻo kēia Kalama,
+PE	PE	1821.65	1826.1	4.45	kona ʻāina e noho ana i ia manawa, aia i uka aku o... o... o Mea, o Mānoa.
+PE	PE	1826.966	1828.65	1.684	Mai hea mai lā ʻo ia i hele mai ai?
+PE	PE	1829.45	1831.15	1.7	A kona, a... wahi i noho ʻia,
+PE	PE	1831.99	1832.999	1.009	uka o Mānoa.
+PE	PE	1833.4	1833.8	0.4	ʻĀ,
+PE	PE	1834.55	1836.159	1.609	hele nō hoʻi ʻo ia i ke komo ʻāpana.
+PE	PE	1836.182	1841.75	5.568	A hōʻea mai nei i kahi... kauhale o kēia e kūō ana kēia kanaka i... i ka ʻeha o kona wāwae.
+PE	PE	1841.9	1844.65	2.75	A ʻo ia ʻo... ʻo Wahinepeʻe.
+PE	PE	1846.852	1849.909	3.057	ʻO... ʻo ia ke kahuna pule o ke Kalawina o Mōʻiliʻili i ia manawa.
+PE	PE	1850.8	1852.0	1.2	Ke ʻekalesia Kalawina.
+PE	PE	1853.25	1855.591	2.341	ʻĀ, a komo i loko. ʻĀ, aloha, aloha.
+PE	PE	1855.659	1858.1	2.441	A ke kūō nei kēia kanaka i ke ʻeha o ka wāwae.
+PE	PE	1858.75	1860.5	1.75	ʻĀ, a mea aku nei ʻo ia:
+PE	PE	1861.216	1864.05	2.834	"He mau luna māua o ka ʻekalesia o Nā Lā Hope Nei.
+PE	PE	1865.15	1866.15	1.0	Hoʻomana Molamona.
+PE	PE	1867.6	1872.1	4.5	A inā ʻoe manaʻoʻiʻo i ke Akua, ola wale nō kou wāwae."
+PE	PE	1873.9	1876.75	2.85	"Āhea aʻe nei ka mea e hiki iaʻu ke ʻalo aʻe?"
+PE	PE	1877.636	1883.05	5.414	ʻĒ? Inā paha au e... e hōʻole aku iā ʻolua a e make ana nō wau ʻē, ē?
+PE	PE	1883.65	1884.55	0.9	Me ka...
+PE	PE	1885.93	1889.591	3.661	No ka mea, ua hiki mai nō koʻu manawa paha e... e... e hele ai ma kēlā ʻaoʻao."
+PE	PE	1890.352	1891.58	1.228	"ʻĀ, ʻaʻole ʻoe e make."
+PE	PE	1891.67	1893.057	1.387	"A pehea au e hana ai?"
+PE	PE	1893.17	1896.954	3.784	"ʻĀ, inā pēlā, koʻu manaʻoʻiʻo inā ʻoe papekiko ʻia,
+PE	PE	1897.15	1900.159	3.009	i kēia lā, na ke Akua e hoʻōla iā ʻoe."
+PE	PE	1901.1	1907.7	6.6	"Inā kēlā, pehea e hiki ai iaʻu ke hele aku i... i... e papekiko iaʻu? Ua ʻeha koʻu wāwae. ʻAʻohe hiki iaʻu ke hele." A,
+PE	PE	1908.7	1910.284	1.584	"Kiʻi aku i nā kānaka e hāpai iā ʻoe."
+PE	PE	1910.34	1911.977	1.637	Halihali ʻia ʻo ia i ka muliwai.
+PE	PE	1913.159	1914.011	0.852	ʻĒ, ia mea...
+PE	PE	1914.386	1917.307	2.921	Ma kahi paha o ke ʻelua haneli kapuaʻi mai ka hale aku?
+PE	PE	1917.897	1920.35	2.453	I lalo o kahi owāwa ka... a... he muliwai.
+PE	PE	1920.95	1924.682	3.732	Mai i... Mānoa, a Mea, Pālolo mai ke kahe ʻana ko ia wai.
+PE	PE	1925.059	1925.375	0.316	ʻĀ.
+PE	PE	1926.75	1929.625	2.875	ʻEono kanaka i hāpai iā ia ā hōʻea i ke kahawai.
+PE	PE	1931.011	1931.364	0.353	Yes.
+PE	PE	1931.568	1933.25	1.682	Aia ʻo ia ma kahi o ka...
+PE	PE	1934.943	1935.409	0.466	Yeah.
+PE	PE	1935.55	1940.614	5.064	Aia ʻo ia ma kahi o kokoke paha e piha ʻeono kapuaʻi paha, ʻehiku ʻīniha.
+PE	PE	1941.373	1943.196	1.823	Aia ma kahi o ka ʻekolu haneli pauna.
+PE	PE	1943.988	1945.466	1.478	Kanaka nui, i ia manawa.
+PE	PE	1946.284	1946.739	0.455	ʻĀ...
+PE	PE	1947.602	1948.079	0.477	ʻĒ?
+PE	PE	1949.216	1952.352	3.136	He ʻano keʻokeʻo nō, e like pū me kē... ko kāua keʻokeʻo nō.
+PE	PE	1953.136	1954.602	1.466	He ʻano ʻehuʻehu kēia mea.
+PE	PE	1955.142	1955.415	0.273	ʻĒ.
+PE	PE	1956.023	1956.375	0.352	ʻĒ.
+PE	PE	1956.494	1956.755	0.261	ʻĒ.
+PE	PE	1959.182	1959.75	0.568	Aha.
+PE	PE	1962.0	1967.75	5.75	I ka manawa i kaʻikaʻi ʻia ai kēia kanaka, kūkulu i loko o ka wai, a papekiko ʻia. Ka pau ʻana o ka papekiko ʻana,
+PE	PE	1969.681	1970.943	1.262	Pau kēlā ʻeha!
+PE	PE	1971.25	1972.45	1.2	ʻAʻole huʻi hou ka wāwae.
+PE	PE	1972.65	1974.773	2.123	A nāna nō i hoʻi hou i tau... i kauhale.
+PE	PE	1974.795	1976.114	1.319	ʻAʻole hāpai kanaka ʻia.
+PE	PE	1976.875	1977.943	1.068	A ʻo ia kona moʻolelo.
+PE	PE	1978.011	1979.738	1.727	A hahaʻi mai ʻo ia i kona moʻolelo iaʻu
+PE	PE	1979.851	1982.351	2.5	i ka makahiki ʻumi kūmāiwa ʻumi kūmākolu.
+PE	PE	1983.989	1986.4	2.411	A ua nui au, e noho ana au i Kaimukī i ia manawa.
+PE	PE	1987.25	1988.83	1.58	A ua komo ʻia i ka ʻekalesia
+PE	PE	1989.6	1992.477	2.877	i koʻu wā liʻiliʻi, a nāna i hele mai iaʻu a papekiko.
+PE	PE	1992.761	1993.843	1.082	ʻO wau a me koʻu kupuna wahine.
+PE	PE	1996.942	1997.295	0.353	Yeah.
+PE	PE	1997.591	1997.886	0.295	Kaʻi...
+PE	PE	2001.943	2002.931	0.988	Kanaka ʻoia...
+PE	PE	2008.423	2008.989	0.566	Kuleana...
+PE	PE	2010.489	2011.773	1.284	La... Nā hana lawelawe.
+PE	PE	2012.278	2012.743	0.465	ʻĒ, ʻē.
+PE	PE	2013.363	2014.352	0.989	I nā maʻi, ʻae.
+PE	PE	2015.65	2016.966	1.316	Loaʻa iā ia kēlā haʻawina.
+PE	PE	2017.431	2018.2	0.769	Haʻawina hoʻōla.
+PE	PE	2018.658	2019.124	0.466	{mū}
+PE	PE	2020.375	2021.079	0.704	Poeko.
+PE	PE	2021.125	2021.784	0.659	Poeko.
+PE	PE	2022.363	2022.761	0.398	ʻOia.
+PE	PE	2023.35	2027.409	4.059	Kamaʻāina nō i ka palapala hemolele. Ia, he kanaka naʻauao.
+PE	PE	2029.3	2031.488	2.188	A nāna wau i papekiko. Na kēia kanaka.
+PE	PE	2032.432	2034.9	2.468	A, i kona... hāʻule ʻana,
+PE	PE	2035.7	2037.3	1.6	ʻinoʻino nō hoʻi kona hāʻule ʻana.
+PE	PE	2040.259	2040.861	0.602	Ma kēia...
+PE	PE	2051.045	2051.466	0.421	ʻĀ...
+PE	PE	2051.943	2052.295	0.352	A...
+PE	PE	2052.341	2053.161	0.82	ʻI... ʻike au iā
+PE	PE	2054.204	2055.45	1.246	i ka makahiki...
+PE	PE	2057.08	2059.091	2.011	ʻumi kūmāiwa...
+PE	PE	2060.75	2061.25	0.5	ʻumi!
+PE	PE	2062.35	2064.15	1.8	Koʻu hoʻi loa ʻana i Honolulu e noho,
+PE	PE	2064.409	2066.0	1.591	a hele i ka hana i Honolulu, i ka
+PE	PE	2068.386	2068.841	0.455	ʻO Mea.
+PE	PE	2070.432	2073.3	2.868	A ʻike iā lākou ka hele nō hoʻi i ka pule i ʻAuwaiolimu.
+PE	PE	2073.909	2074.579	0.67	ʻOia...
+PE	PE	2076.568	2077.295	0.727	hoʻi, kēia mau lā.
+PE	PE	2077.977	2078.568	0.591	Āhā.
+PE	PE	2079.15	2080.305	1.155	Aia i hea lā ua keiki nei?
+PE	PE	2080.322	2081.216	0.894	 ʻAʻole nō... ʻaʻole nō...
+PE	PE	2081.307	2081.943	0.636	ʻOia nō.
+PE	PE	2085.068	2086.124	1.056	ʻOia? Aia aku ma luna.
+PE	PE	2086.977	2087.784	0.807	Mau nō.
+PE	PE	2092.7	2096.023	3.323	ʻĀ, ʻo ia ʻo Mea mā, Makanani mā, ā?
+PE	PE	2096.95	2099.909	2.959	ʻO ʻAuwaiolimu, a ʻo Mea... ʻo...
+PE	PE	2102.3	2103.05	0.75	Kanē mā.
+PE	PE	2103.557	2104.136	0.579	Pololei.
+PE	PE	2104.9	2107.4	2.5	Naʻu i kōkua iā lāua, hoʻokomo iā lāua i ka hale laʻa.
+PE	PE	2108.75	2109.455	0.705	Paipai iā lāua.
+PE	PE	2110.5	2115.4	4.9	Kauliʻa mā, a koʻu hoʻokūkā ʻekahi kēlā a mākou nā pap... papa pelekikena o Mea, o Keʻalae.
+PE	PE	2115.55	2116.477	0.927	Ka ʻāpana o Waiʻalae.
+PE	PE	2119.886	2121.908	2.022	Yeah, ʻo ʻEma mā nō hoʻi.
+PE	PE	2125.35	2126.25	0.9	ʻO ia ʻo Kauliʻa.
+PE	PE	2126.972	2128.8	1.828	A ʻo Kawai, Joseph Kawai.
+PE	PE	2135.045	2135.5	0.455	ʻĒ.
+PE	PE	2143.81	2145.017	1.207	Auē, auē.
+PE	PE	2145.125	2151.455	6.33	A, i ke nānā ʻaku, a... i ke... ko kākou o kēia mau lā, {mūhā} ʻano maʻalahi.
+PE	PE	2151.8	2154.6	2.8	ʻAno, a... kamaliʻi nō.
+PE	PE	2155.05	2158.364	3.314	ʻAʻole koʻikoʻi i ka hana a ke Akua e like pū me ko lākou mau lā.
+PE	PE	2159.672	2163.052	3.38	Koʻikoʻi ka hana a ke Akua iā lākou. A hoʻokēʻai, pule...
+PE	PE	2163.068	2165.016	1.948	ʻIhiʻihi nā hana a pau loa.
+PE	PE	2165.3	2167.739	2.439	ʻO... ʻo ka Lāpule, ʻo ia aku ka lā ʻihiʻihi loa.
+PE	PE	2167.897	2170.011	2.114	ʻAʻole lākou e kuke i ka Lāpule.
+PE	PE	2170.9	2171.6	0.7	Kapu loa!
+PE	PE	2172.7	2174.95	2.25	Hoʻomākaukau ka mea ʻai o ka Lāpule i ke Pōʻaono!
+PE	PE	2177.15	2178.682	1.532	He ʻai wale nō ko ka Lāpule.
+PE	PE	2178.9	2180.466	1.566	ʻAʻole kuke, ʻaʻole ʻā ke ahi.
+PE	PE	2181.15	2182.931	1.781	ʻO ia manawa, e hele i waho ai e kuke. {ʻakaʻaka}
+PE	PE	2182.954	2186.762	3.808	I kēia hana.... A ahiahi, e kuke, me ka wahie e kuke ai i waho.
+PE	PE	2194.693	2195.852	1.159	Yeah, piha.
+PE	PE	2195.977	2196.682	0.705	Piha nō i ka wā kahiko.
+PE	PE	2202.102	2202.909	0.807	ʻĒ.
+PE	PE	2203.125	2204.068	0.943	ʻAe, pololei.
+PE	PE	2204.136	2206.45	2.314	He kī... kīkoʻolā kēnā ʻōlelo o... o...
+PE	PE	2208.2	2211.864	3.664	Hoʻo... hoʻopaʻi ʻia ana i ke ʻano o nā... o ka noho ʻana no nā kānaka.
+PE	PE	2212.374	2213.34	0.966	ʻAʻole lākou...
+PE	PE	2213.89	2214.512	0.622	ʻĀ ʻoia.
+PE	PE	2215.807	2216.329	0.522	Pololei.
+PE	PE	2217.329	2217.84	0.511	Pololei.
+PE	PE	2218.114	2219.272	1.158	Ka hana a ke Akua.
+PE	PE	2220.25	2224.727	4.477	Kēia poʻe kāhiko o... o Kula i ia manawa aʻu i noho aku ai,
+PE	PE	2225.5	2226.6	1.1	ʻo ia ʻo Mākau mā,
+PE	PE	2227.05	2228.0	0.95	Kamakau mā,
+PE	PE	2228.421	2229.761	1.34	nā poʻe kāhiko.
+PE	PE	2230.35	2231.841	1.491	ʻĀ, a... ko...
+PE	PE	2232.818	2235.477	2.659	ʻO... Manokalā.
+PE	PE	2236.602	2237.67	1.068	ʻO kēia Kalā,
+PE	PE	2237.9	2239.6	1.7	kona kupuna kāne, ʻo Palē.
+PE	PE	2239.95	2243.25	3.3	A ʻo ia ke kanaka mua i papekiko ʻia i loko o ke ʻekalesia ma Kula.
+PE	PE	2243.761	2244.193	0.432	Yes...
+PE	PE	2245.318	2246.636	1.318	Yeah, i... i... i hea i...
+PE	PE	2246.795	2247.931	1.136	He kiʻo wai ma laila.
+PE	PE	2248.18	2249.726	1.546	ʻAʻohe wai i ia manawa, ʻē.
+PE	PE	2250.146	2250.84	0.694	ʻAʻole...
+PE	PE	2251.703	2252.215	0.512	I ia...
+PE	PE	2252.65	2254.272	1.622	ʻĀ ʻoia. Ua ʻike like kāua.
+PE	PE	2254.355	2256.135	1.78	Ua hele like kāua i laila e ʻike ai.
+PE	PE	2257.15	2257.806	0.656	Aha...
+PE	PE	2258.05	2258.909	0.859	ʻO lākou.
+PE	PE	2258.977	2260.399	1.422	A ka makuahine o... o... o Pia
+PE	PE	2261.75	2263.772	2.022	ʻO lākou akula ka poʻe kahiko e ola ana i ia manawa.
+PE	PE	2263.818	2265.249	1.431	A pau nō hoʻi ia i ke make.
+PE	PE	2266.125	2268.585	2.46	ʻO wau kekahi i kōkua ai e kanu i... i ka māmā o
+PE	PE	2273.101	2273.704	0.603	Kealakaʻihonua!
+PE	PE	2273.726	2274.896	1.17	ʻAe, ua ʻike au iā ia.
+PE	PE	2275.318	2278.75	3.432	ʻĀ, ua ʻōlelo ʻia, Kealakaʻihonua, no... no Molokaʻi nei kēia kanaka.
+PE	PE	2280.15	2281.022	0.872	Kealakaʻihonua.
+PE	PE	2282.248	2282.748	0.5	ʻO ia...
+PE	PE	2285.42	2286.875	1.455	A... ʻo ia ko...
+PE	PE	2287.459	2287.868	0.409	ʻO ke...
+PE	PE	2289.192	2290.351	1.159	ʻO Kealakaʻihonua,
+PE	PE	2290.7	2293.25	2.55	ʻo ia kekahi misiona e kaʻahele ana ma Hawaiʻi.
+PE	PE	2294.159	2295.0	0.841	Nā pali kū.
+PE	PE	2295.4	2297.4	2.0	E hele ana lākou i... no ia Hamakua.
+PE	PE	2298.25	2300.795	2.545	A, hōʻea aku nei lākou i kekahi owāwa.
+PE	PE	2300.931	2303.85	2.919	Aia ia i ia... Poina ihola iaʻu ke inoa.
+PE	PE	2304.8	2305.534	0.734	A...
+PE	PE	2307.1	2308.545	1.445	ma ʻō aku nō ʻo Mea....
+PE	PE	2310.579	2311.625	1.046	a, ʻo Hilo.
+PE	PE	2312.9	2313.636	0.736	Hilo kaona.
+PE	PE	2313.772	2315.443	1.671	A ma ʻō iki aku nō.
+PE	PE	2318.187	2318.596	0.409	ʻĀ ʻoia.
+PE	PE	2319.67	2321.15	1.48	ʻĒ, kokoke paha i ia mau mea.
+PE	PE	2322.099	2322.556	0.457	Āhā.
+PE	PE	2323.25	2328.55	5.3	A kēia owāwa, a aia i lalo nō hoʻi o nā kānaka, a mālama lākou i ka hālāwai i ka... ma kēia owāwa.
+PE	PE	2328.636	2330.3	1.664	A, kekahi owāwa aku,
+PE	PE	2330.65	2334.034	3.384	a, aia hoʻi a pau kēia hālāwai i... i... i ka hola ʻumi kūmālua
+PE	PE	2334.102	2336.341	2.239	A ʻauinalā, a hōʻea lākou ma kēlā.
+PE	PE	2336.466	2338.477	2.011	Hele aku nō i... i... ma kēlā ʻaoʻao.
+PE	PE	2338.526	2341.117	2.591	A m... mālama i ka hālāwai mai i ka ʻauinalā.
+PE	PE	2341.4	2344.9	3.5	A ma kahi o hola ʻehā paha, hola ʻekolu, a hōʻea lākou i laila.
+PE	PE	2345.4	2346.4	1.0	A noho lākou.
+PE	PE	2346.55	2348.45	1.9	Ke hoʻomaka nei lākou i kēia...
+PE	PE	2349.25	2350.55	1.3	kēia owāwa e noho.
+PE	PE	2351.0	2351.738	0.738	Mālama i ka hālāwai.
+PE	PE	2351.783	2352.033	0.25	{kani}
+PE	PE	2352.35	2354.2	1.85	Iā lākou nei e hālāwai nei,
+PE	PE	2354.55	2356.261	1.711	hoʻomaka mai nei e ua i kuahiwi,
+PE	PE	2357.045	2358.101	1.056	ʻaʻole ua o lākou!
+PE	PE	2358.249	2359.294	1.045	Aia i kuahiwi ka ua.
+PE	PE	2359.462	2361.95	2.488	Kahe mai nei ka kahawai, a hiki ʻole e...
+PE	PE	2363.204	2363.658	0.454	ʻā...
+PE	PE	2365.125	2366.829	1.704	Ke kakahe nei ka wai, a lele i ka pali.
+PE	PE	2367.602	2368.647	1.045	Ke kahe nei e lele i ka pali.
+PE	PE	2368.954	2371.966	3.012	A pau kā lākou nei pule hoʻi, a hoʻomaka nei lākou e hele.
+PE	PE	2372.147	2373.942	1.795	A hōʻea mai nei i kahawai, ʻaʻohe hiki ke hele.
+PE	PE	2375.363	2377.693	2.33	Piha! Ke kahe nei ka wai, ʻaʻohe hiki ke hele ma kahi ʻaoʻao.
+PE	PE	2378.45	2380.9	2.45	A ua hele maila kēlā poʻe ma kēlā ʻaoʻao mai.
+PE	PE	2381.45	2384.1	2.65	Ka poʻe o ka... o... o kēlā owāwa, e kali ana iā lākou nei
+PE	PE	2384.3	2386.897	2.597	ke hele mai iā... ma kēlā ʻaoʻao o... o... o ka kahawai, a noho.
+PE	PE	2387.1	2389.6	2.5	A hele aku nei lākou nei ma kēia ʻaoʻao, a kū.
+PE	PE	2389.764	2389.935	0.171	{kani}
+PE	PE	2390.079	2392.284	2.205	Aia ka hana o kēia kanaka o... o Keʻalakaʻihonua.
+PE	PE	2392.352	2396.193	3.841	A kau ka lima i luna, a: "Ma ka inoa o... o... o ke Keiki,
+PE	PE	2396.76	2397.328	0.568	o Iēhowa,
+PE	PE	2397.397	2398.795	1.398	o Iesū Kaliko, a
+PE	PE	2399.3	2400.409	1.109	paʻa aku ʻoe i kēia wai!
+PE	PE	2401.25	2402.5	1.25	A kau hoʻi mākou ma ʻō.
+PE	PE	2403.931	2405.76	1.829	ʻŌlelo mai kānaka, ʻike maka lākou.
+PE	PE	2405.919	2407.647	1.728	Kohu mea, ua pāpōhaku ʻia ka wai.
+PE	PE	2407.693	2409.85	2.157	ʻĀ, a hoʻomaka ka wai e paila, paila.
+PE	PE	2410.05	2411.011	0.961	Maloʻo kēia wahi.
+PE	PE	2411.659	2412.65	0.991	A kau lākou ma ʻō.
+PE	PE	2412.9	2414.409	1.509	ʻIke kēlā poʻe o kēlā ʻaoʻao ʻō.
+PE	PE	2414.465	2417.295	2.83	ʻIke kēia poʻe o kēia ʻaoʻao i nā hana mana i... i hana ʻia i kēlā wahi.
+PE	PE	2419.351	2420.237	0.886	Hu-ui!
+PE	PE	2420.317	2421.135	0.818	Ka poʻe Hawaiʻi.
+PE	PE	2427.487	2428.101	0.614	ʻO Kealoha.
+PE	PE	2442.829	2443.295	0.466	ʻO ia.
+PE	PE	2445.567	2446.363	0.796	Auē!
+PE	PE	2446.488	2449.238	2.75	Kēia ʻike ʻana i nā... nā ʻaoʻao elua, ʻike maka lāua.
+PE	PE	2449.279	2452.408	3.129	Kohu mea, ua pākū ʻia kēia wai. Ke paila nei kēia wai i luna
+PE	PE	2453.102	2453.75	0.648	o ka muliwai.
+PE	PE	2454.067	2455.865	1.798	A hele lākou a kau ma kēlā ʻaoʻao.
+PE	PE	2456.027	2456.23	0.203	A.
+PE	PE	2456.749	2457.237	0.488	Ka...
+PE	PE	2458.026	2458.777	0.751	ʻĀ, na kēia kanaka,
+PE	PE	2458.806	2459.795	0.989	ʻo... ʻo Kealakaʻihonua.
+PE	PE	2461.636	2462.284	0.648	ʻIke maoli ʻoe.
+PE	PE	2462.5	2465.409	2.909	"Pili pū noʻu naʻau e like pū nō me ka poʻe a pau e manaʻoʻiʻo mai nei iaʻu.
+PE	PE	2465.522	2467.602	2.08	A ma koʻu inoa a lākou nō e hiki aku ai."
+PE	PE	2472.674	2473.225	0.551	ʻo ia kekahi.
+PE	PE	2479.551	2480.126	0.575	Pololei.
+PE	PE	2502.84	2503.226	0.386	ʻOia nō.
+PE	PE	2537.636	2538.509	0.873	ʻĒ, ʻo ia nō.
+PE	PE	2585.022	2585.408	0.386	Hip...
+PE	PE	2589.036	2590.09	1.054	ʻĒ, ʻike maka kēlā.
+PE	PE	2593.146	2597.419	4.273	Nui kēlā kanaka, ʻaʻole ʻo ia walaʻau wale e... i... i... i ia mau mea.
+PE	PE	2598.35	2599.591	1.241	Nui ma laila nō.
+PE	PE	2613.135	2613.795	0.66	Yeah, yeah.
+PE	PE	2614.352	2614.919	0.567	Kalani Wili...
+PE	PE	2633.431	2634.09	0.659	ʻOia, ē.
+PE	PE	2634.4	2635.466	1.066	ʻO ia i loko o nā mea...
+PE	PE	2662.613	2663.011	0.398	ʻO ia nō.
+PE	PE	2689.595	2689.97	0.375	Pule oʻo.
+PE	PE	2842.3	2844.526	2.226	ʻO... Iaʻu i hoʻi mai nō hoʻi ai i kēia ʻāina, a ʻo
+PE	PE	2844.941	2846.085	1.144	ke... ke keiki hoʻi o kēia waha...
+PE	PE	2846.162	2847.919	1.757	Kahuna pule ʻo... ʻo Mea, ʻo Kaluaʻaha.
+PE	PE	2848.75	2850.647	1.897	A hahaʻi mai ʻo ia i ka moʻolelo, ʻike maka ʻo ia.
+PE	PE	2852.956	2855.088	2.132	I hana ʻia mai i neʻi nei i... i... i Mea.
+PE	PE	2855.184	2856.309	1.125	Ma kahi o... o... o...
+PE	PE	2857.1	2857.978	0.878	Ma Pūlehu.
+PE	PE	2858.2	2859.735	1.535	E noho ana kekahi kanaka i laila.
+PE	PE	2860.919	2863.221	2.302	ʻO ia... ʻo ia ke kahuna poʻo o... o Molokaʻi nei.
+PE	PE	2865.007	2865.625	0.618	Ma ʻaneʻi nei.
+PE	PE	2866.324	2868.787	2.463	A hele ʻo ia e... e... e walaʻau i... i kēia kahuna.
+PE	PE	2869.794	2870.992	1.198	Yeah. Ke keiki a kēia
+PE	PE	2872.397	2873.25	0.853	ʻO ke kahuna pule.
+PE	PE	2875.78	2876.103	0.323	ʻAʻole.
+PE	PE	2876.235	2877.8	1.565	ʻO ia, i ia manawa, he, a...
+PE	PE	2878.3	2880.45	2.15	he ilāmuku no... no Honolulu.
+PE	PE	2881.331	2882.45	1.119	He mākaʻi nui no Honolulu.
+PE	PE	2882.993	2884.05	1.057	ʻO ia kāna hana i ia manawa.
+PE	PE	2884.8	2887.647	2.847	A, hoʻopukapuka nā kānaka o Oʻahu
+PE	PE	2887.647	2888.45	0.803	i ke kahuna.
+PE	PE	2888.65	2890.647	1.997	A noʻonoʻo ʻo ia i kēia i Molokaʻi nei.
+PE	PE	2890.757	2891.978	1.221	Aia ka kahuna poʻo.
+PE	PE	2892.0	2893.854	1.854	A hoʻomaka ʻo ia e hoʻi mai i... i Molokaʻi nei, ē?
+PE	PE	2893.868	2897.1	3.232	ʻAʻole ʻo ia i ʻikeʻike. Ua ʻike nō ʻo ia i kēlā kanaka, paʻ, ʻaʻole ʻo ia i ʻike i ka hana mana.
+PE	PE	2898.199	2899.971	1.772	A hoʻi mai ʻo ia, hele ʻo ia i laila.
+PE	PE	2900.0	2901.107	1.107	A nīnau aku iā iā:
+PE	PE	2901.266	2901.742	0.476	"ʻĀ,
+PE	PE	2903.0	2904.2	1.2	ua lohe nō hoʻi au, a
+PE	PE	2904.35	2907.15	2.8	ʻo ʻoe ke kahuna poʻo o Molokaʻi nei, kēia manawa."
+PE	PE	2908.5	2909.73	1.23	"A he aha kāu mea e makemake ai?"
+PE	PE	2909.737	2911.246	1.509	"Mamake au e ʻike i kāu mana."
+PE	PE	2912.95	2915.191	2.241	A lawe akula me ʻo ia i kekahi poʻe haole, me ia.
+PE	PE	2915.85	2918.787	2.937	ʻĀ, a ka hōʻea ʻana, a mea mai nei ʻo ia kahuna nei:
+PE	PE	2918.844	2921.463	2.619	"A hoʻi ʻoe. Kiʻi ʻoe he pōhuli maiʻa.
+PE	PE	2921.836	2922.616	0.78	{mūʻū}
+PE	PE	2923.581	2924.625	1.044	Lawe mai ʻoe he keiki,
+PE	PE	2925.1	2925.89	0.79	a i...
+PE	PE	2926.05	2927.324	1.274	a i ʻole he ʻīlio paha.
+PE	PE	2927.897	2929.706	1.809	Ka mea e loaʻa ana iā ʻoe."
+PE	PE	2930.25	2934.772	4.522	A loaʻa iā ia he ʻīlio. Hopu ihola ʻo ia i ia ʻīlio o kekahi poʻe ma ke alanui, a lawe mai ʻo ia, ā.
+PE	PE	2935.272	2935.603	0.331	{amū}
+PE	PE	2935.779	2936.235	0.456	{mūhū}
+PE	PE	2936.272	2936.8	0.528	ʻŌlelo mai.
+PE	PE	2937.0	2939.0	2.0	ʻŌlelo maila ka mea... ka...
+PE	PE	2939.35	2940.838	1.488	ke kahuna: "Hoʻokuʻu, hoʻokuʻu ka ʻīlio."
+PE	PE	2941.036	2942.543	1.507	A mea aku nei, "Ma hope, holo."
+PE	PE	2942.85	2943.831	0.981	"ʻAʻole holo."
+PE	PE	2943.9	2947.669	3.769	A kū nō ka ʻīlio ma laila. Pule maila ke kahuna, a hāʻule i lalo, make.
+PE	PE	2949.3	2950.831	1.531	A hoʻomaka ʻo ia e hoʻi.
+PE	PE	2951.2	2953.5	2.3	Hele ʻo ia e huli i pōhuli maiʻa, a loaʻa ka maiʻa.
+PE	PE	2953.8	2957.64	3.84	Lawe mai ʻo ia i kekahi lā me kekahi poʻe haole i hele mai e ʻike maka lākou.
+PE	PE	2958.45	2961.3	2.85	A hoʻomaka kēia kanaka e... e pule.
+PE	PE	2962.0	2971.4	9.4	Kona pule ʻana, a ka hoʻomaka e ulu ā, a lau ā, a puka mai ka ʻōkaʻi hua ā, a lewalewa mai nā hua, a oʻo ā palahe, heleleʻi.
+PE	PE	2972.05	2973.25	1.2	A eia ka ʻōlelo o kēia kahuna:
+PE	PE	2973.286	2975.477	2.191	"ʻĀ, e ola ʻoe, a ʻai maiʻa ana kākou i kēia lā."
+PE	PE	2977.22	2978.852	1.632	A nīnau aku nei kēia haole:
+PE	PE	2978.949	2984.25	5.301	"He aha ka lōʻihi o kou kali ʻana ā, a hoʻomaka kēia poʻe niu... maiʻa āu hua ā hua, a pala, a ʻai ʻoukou i kēia maiʻa?"
+PE	PE	2985.082	2986.05	0.968	"Mau hola wale nō."
+PE	PE	2987.7	2992.05	4.35	No laila, ʻōlelo ʻia e kānaka o Hawaiʻi nei, ʻaʻole lākou make i ke pōloli.
+PE	PE	2992.6	2994.904	2.304	Poʻe palaualelo wale nō ka poʻe make i ka pōloli.
+PE	PE	2994.948	2996.485	1.537	ʻĀ, e like pū ihola nō ma kēia.
+PE	PE	2996.95	2999.103	2.153	ʻO kēia kanaka hoʻokahi nō, kāhea i kēia iʻa.
+PE	PE	2999.221	3001.816	2.595	A piʻi ka iʻa a kapalili i ke one.
+PE	PE	3004.05	3006.1	2.05	A ua ʻike maka ke kānaka i ka iʻa.
+PE	PE	3007.757	3008.647	0.89	No Molokaʻi nei.
+PE	PE	3009.375	3012.7	3.325	Ua kaʻapuni au a puni i nā ʻāina o... o... o Mo... o Hawaiʻi nei.
+PE	PE	3013.065	3015.293	2.228	ʻAʻole wau i lohe i kekahi moʻolelo e like pū me kēia.
+PE	PE	3015.463	3017.5	2.037	Hele nō ka iʻa a pae, a pae i uka o ka maloʻo.
+PE	PE	3017.75	3021.6	3.85	A ʻo nā keiki, ʻo ia ka mea, a, i ke... makemake o kēia ʻelemakule.
+PE	PE	3021.85	3022.772	0.922	I nā kamaliʻi.
+PE	PE	3023.1	3027.088	3.988	ʻO lākou ka mea e hiki ʻole ke hele i ka... i ka lawaiʻa, a ʻo lākou ke hele maila e noi:
+PE	PE	3027.257	3029.271	2.014	"E tūtū, e tūtū, iʻa na kākou."
+PE	PE	3029.661	3031.64	1.979	A nā mākua e hōʻuna i nā keiki.
+PE	PE	3031.706	3036.853	5.147	ke ʻike i ke hele i kahakai i ke kai a maloʻo, i loko o nā lālā o kauna mahina, ē?
+PE	PE	3037.22	3038.573	1.353	ʻO... ʻoi aku o nā Kū,
+PE	PE	3038.588	3041.492	2.904	a ʻo ia mau ʻano, a maloʻo ke kaha...maloʻo ke kai i ke kakahiaka nui.
+PE	PE	3041.537	3043.55	2.013	A hele kēia ʻelemakule i kēia... i kahakai,
+PE	PE	3044.4	3046.199	1.799	nānā iʻa nō hoʻi, a...
+PE	PE	3046.478	3050.206	3.728	A, hoʻouna akula nā mākua i keiki, e ōlelo ʻia: "Kūkū, i iʻa na kākou."
+PE	PE	3050.95	3054.647	3.697	Aʻoʻao nā... nā mākua i nā keiki. Ke hopu i ka iʻa,
+PE	PE	3054.684	3056.589	1.905	ke piha nō kou lima i ka iʻa, pau.
+PE	PE	3057.0	3059.11	2.11	Hōʻoio i ko ʻoukou mea, ʻo ia wale ihola nō kau.
+PE	PE	3059.198	3060.669	1.471	A hoʻopaʻa i ka hiʻu ma ʻaneʻi nei.
+PE	PE	3060.713	3062.963	2.25	A ma ʻaneʻi nei, a ma ʻaneʻi nei, a ma ʻaneʻi nei, ā.
+PE	PE	3063.162	3066.0	2.838	ʻEhia āu iʻa? A, ʻehā ma ʻaneʻi nei, ʻehā ma ʻaneʻi.
+PE	PE	3066.279	3066.75	0.471	A pau.
+PE	PE	3067.7	3072.1	4.4	A inā nunui ka iʻa, well, hoʻokahi nō iʻa nunui, a ʻo ia ʻōʻio nunui, a ʻo ia mau ʻano.
+PE	PE	3073.1	3074.14	1.04	ʻO nā iʻa kū,
+PE	PE	3074.4	3075.7	1.3	a ʻo ia ka hana a kēia ʻelemakule.
+PE	PE	3076.1	3079.743	3.643	Kāhea nō i ka iʻa, a ʻo ia kāna ʻōlelo kaulana i... i kēia poʻe kamaliʻi.
+PE	PE	3079.765	3082.831	3.066	"ʻAe, he ʻai iʻa ana kahi kākou iā ʻoe, iā ʻoukou."
+PE	PE	3084.824	3085.191	0.367	Pehea?
+PE	PE	3085.713	3086.36	0.647	Kahimakaʻū.
+PE	PE	3087.563	3088.35	0.787	Kahimakaʻū.
+PE	PE	3092.0	3092.397	0.397	ʻAʻole.
+PE	PE	3092.422	3093.312	0.89	No... ʻo... ʻo... ʻo Mea...
+PE	PE	3093.95	3094.647	0.697	No Pūlehu.
+PE	PE	3095.308	3095.617	0.309	ʻOia.
+PE	PE	3095.757	3096.713	0.956	Ma uka o ia wahi.
+PE	PE	3097.25	3099.213	1.963	Kokoke aku i Mea, i...
+PE	PE	3100.515	3101.55	1.035	kahi puʻu...
+PE	PE	3104.7	3106.35	1.65	ʻO ia ʻano hāʻawi hoʻokahi nō.
+PE	PE	3106.86	3109.014	2.154	ʻO koʻu kupuna kāne, e like pū ihola me ia.
+PE	PE	3110.573	3111.551	0.978	ʻO... ʻo Malailua.
+PE	PE	3113.059	3113.492	0.433	ʻĀ...
+PE	PE	3113.65	3115.05	1.4	He maʻauʻauwā kāna hana.
+PE	PE	3115.7	3118.507	2.807	Hele nō hoʻi i kona ʻāina hānau i Kona.
+PE	PE	3118.963	3120.05	1.087	ʻO ia kona ʻāina hānau.
+PE	PE	3120.45	3124.55	4.1	A ma muli aku o ka hoʻomaka ʻana e kaua o Kamehameha me...
+PE	PE	3125.05	3126.05	1.0	me Keōua mā,
+PE	PE	3126.456	3127.15	0.694	ʻo Kona,
+PE	PE	3127.235	3128.55	1.315	a hoʻomaka ʻano ʻē.
+PE	PE	3128.802	3134.434	5.632	A kīpoku nā mākua iā lākou e hele, i... i... i loaʻa ke ola i nā keiki.
+PE	PE	3134.443	3137.353	2.91	A ka poʻe i noho i ka ʻāina, pau aku ana lākou i ka make.
+PE	PE	3137.8	3140.816	3.016	A ʻo ia ko lākou hele ʻana mai, mai Kona mai ā iā Kōhala, ā.
+PE	PE	3140.875	3142.919	2.044	A hōʻea i... i... i kahi, i Koʻolau.
+PE	PE	3144.007	3146.022	2.015	A loaʻa ana... a male i nā wāhine o Koʻolau.
+PE	PE	3146.059	3148.066	2.007	A puka mai nā mākua.
+PE	PE	3148.272	3149.2	0.928	A pēlā ihola.
+PE	PE	3149.35	3153.074	3.724	A aia iā lākou i kēia, a, haʻawina hoʻokahi nō.
+PE	PE	3157.286	3157.94	0.654	Ō.
+PE	PE	3158.15	3161.7	3.55	Nā hana mana āna i hana ai, a ʻo ia nō kēia, ʻo ka mea...
+PE	PE	3163.162	3164.1	0.938	kālua puaʻa.
+PE	PE	3165.154	3165.95	0.796	ʻAʻohe pahu o pahi.
+PE	PE	3166.4	3167.971	1.571	Ka mea nō, pule ihola nō.
+PE	PE	3169.617	3170.345	0.728	Make ka puaʻa.
+PE	PE	3172.0	3173.382	1.382	Pule wale nō, make ka puaʻa.
+PE	PE	3174.507	3177.15	2.643	ʻAʻole, ʻaʻole, ʻē... ʻē... ʻē... me ka pahi, ʻaʻole.
+PE	PE	3179.515	3182.75	3.235	A kaʻu wahine mua, a kona... kona makua kāne, a pēlā ihola.
+PE	PE	3185.3	3186.478	1.178	Nā kānaka o ia manawa.
+PE	PE	3187.375	3188.647	1.272	Pule wale nō, a make ka puaʻa.
+PE	PE	3191.95	3193.4	1.45	Aia iā lākou kēlā haʻawina.
+PE	PE	3194.348	3194.588	0.24	Pe...
+PE	PE	3195.45	3199.1	3.65	Nā loina lawaiʻa, aʻu i kamaʻāina ai, i lohe ai mai nā kūpuna mai.
+PE	PE	3199.55	3202.25	2.7	A inā ʻoe hele i kahakai, he ʻāina kai malihini,
+PE	PE	3203.0	3206.05	3.05	āhā, kuʻi paha ʻo ia i ka ʻōpihi,
+PE	PE	3206.441	3207.632	1.191	a ʻohi i ka limu,
+PE	PE	3207.74	3208.372	0.632	ʻaʻole ʻai!
+PE	PE	3210.375	3211.05	0.675	Mai ʻai ʻoe!
+PE	PE	3211.9	3213.522	1.622	A, ʻo ka...
+PE	PE	3213.735	3217.7	3.965	ka pōlima e loaʻa ana iā ʻoe, e... e kai... kuʻi nei ʻoe i ka ʻōpihi, a piha ka pōlima,
+PE	PE	3217.993	3218.9	0.907	a hoʻolei i kahakai.
+PE	PE	3219.618	3220.706	1.088	A kāhea aku ʻoe i ke kai.
+PE	PE	3220.772	3222.75	1.978	"I ke kai ē, a ʻai aku nō hoʻi i kāu.
+PE	PE	3223.154	3224.75	1.596	Ke kai ʻino, lawe i ka ʻino o ke kai.
+PE	PE	3225.096	3228.2	3.104	A kai, a, kala, a kala ana, i nā hemahema.
+PE	PE	3228.728	3232.2	3.472	A kai hoʻopōmaikaʻi, a ʻo ia kāu e hoʻopōmaikaʻi mai iaʻu i kēia lā."
+PE	PE	3232.8	3234.677	1.877	A pēlā ʻoe e kaukau ai i ke kai.
+PE	PE	3235.434	3237.25	1.816	ʻAʻole ʻoe ʻai kekahi mea.
+PE	PE	3237.668	3239.6	1.932	Aia a pau kāu lawaiʻa ʻana,
+PE	PE	3239.662	3243.228	3.566	a... a laila ʻoe ʻai, a hoʻi mai ʻoe a ʻai.
+PE	PE	3244.45	3245.55	1.1	A ua ʻike au i kēlā.
+PE	PE	3246.35	3247.544	1.194	Hele... hele wau me...
+PE	PE	3247.7	3249.05	1.35	me Helela.
+PE	PE	3249.89	3250.9	1.01	Kēia hele ʻana,
+PE	PE	3251.493	3254.05	2.557	ke ʻano nō hoʻi o kānaka, a ʻakahi nō e hele i kahakai,
+PE	PE	3254.573	3254.963	0.39	{ʻuhū}
+PE	PE	3255.022	3256.772	1.75	kuʻi ka ʻōpihi, ka hāʻukeʻuke.
+PE	PE	3257.022	3259.047	2.025	A kōhi nō, a ke ʻai nei. 
+PE	PE	3259.07	3260.046	0.976	Mālie ke kai.
+PE	PE	3260.8	3266.956	6.156	Ka mea ʻāpiki, piʻi mai ke kai, a luhiluhi ua wahi kanaka nei i loko o kai. ʻAkahi heʻe nalu, a ʻalua nalu, ʻakolu nō.
+PE	PE	3267.021	3268.823	1.802	Kokoke ia a make pēia ua kanaka nei.
+PE	PE	3270.125	3271.566	1.441	A pae i uka o ke kula.
+PE	PE	3272.3	3274.831	2.531	Aia ka mālie o ke kai, ma muli o kēlā ʻai,
+PE	PE	3275.05	3277.294	2.244	a ʻo ia ihola ke kanawai o ka poʻe hele lawaiʻa.
+PE	PE	3278.05	3280.1	2.05	ʻAʻole ʻōlelo aʻe, "E... e hele kākou i kahakai."
+PE	PE	3281.9	3283.884	1.984	"Hele kākou i ka ʻauana." A ʻo ia ka ʻōlelo o...
+PE	PE	3284.0	3284.999	0.999	o ke kāhiko nei.
+PE	PE	3285.639	3286.581	0.942	A holoholo.
+PE	PE	3287.0	3287.985	0.985	A hele i ka ʻauana.
+PE	PE	3293.595	3294.455	0.86	ʻĀ...
+PE	PE	3295.191	3295.713	0.522	ʻAe.
+PE	PE	3296.15	3297.434	1.284	Pakalaki. {ʻakaʻaka}
+PE	PE	3298.191	3299.985	1.794	Pēia aku, pēia lākou e ʻōlelo...
+PE	PE	3301.2	3302.794	1.594	ʻAe, no ia mau lā ia.
+PE	PE	3312.25	3313.081	0.831	Kaʻuakea.
+Carrie Eli	CE	1377.295	1379.2	1.905	ʻO wau, hānau ʻia wau i Kauaʻi.
+Carrie Eli	CE	1381.92	1383.091	1.171	I Kalihiwai.
+Carrie Eli	CE	1386.05	1387.6	1.55	Koʻu māmā ʻo Kalipo.
+Carrie Eli	CE	1388.65	1390.466	1.816	Koʻu pāpā ʻo Kila Pā.
+Carrie Eli	CE	1397.431	1397.988	0.557	Hele wau i ka...
+Carrie Eli	CE	1398.75	1400.602	1.852	Hele wau i ke kula i Hāʻena.
+Carrie Eli	CE	1400.864	1403.35	2.486	Hoʻi au no... Hānai ʻia wau e koʻu kupuna wahine.
+Carrie Eli	CE	1404.4	1405.795	1.395	Wahinekeʻōuli Pā.
+Carrie Eli	CE	1414.45	1419.068	4.618	Noho wau i Kauaʻi. Hoʻonaʻauao ʻia wau i laila. ʻAʻole wau i puka i ke kula mai laila.
+Carrie Eli	CE	1419.079	1424.3	5.221	Hoʻi mai wau i Honolulu nei, i Honolulu i ka kula o Kaʻiulani.
+Carrie Eli	CE	1424.45	1426.15	1.7	I laila wau i hoʻonaʻauao ʻia ai.
+Carrie Eli	CE	1426.85	1428.432	1.582	Noho wau me koʻu, a...
+Carrie Eli	CE	1429.424	1431.3	1.876	me... Lanakila.
+Carrie Eli	CE	1432.307	1433.375	1.068	Waiʻiula Pā.
+Carrie Eli	CE	1434.465	1434.807	0.342	ʻOia.
+Carrie Eli	CE	1438.545	1439.795	1.25	Koʻu hoa hānau kēlā.
+Carrie Eli	CE	1441.851	1442.601	0.75	I kona...
+Carrie Eli	CE	1443.864	1444.534	0.67	ʻOia?
+Carrie Eli	CE	1445.0	1446.45	1.45	Koʻu... kona pāpā,
+Carrie Eli	CE	1447.8	1450.773	2.973	kei... kaikuaʻana no koʻu pāpā.
+Carrie Eli	CE	1451.75	1454.966	3.216	Ma ka makuahine lāua i ʻike ai i ia ka ʻokoʻa, o ka... 
+Carrie Eli	CE	1455.114	1457.841	2.727	ma ka Pāpā. Ma ka Pāpā e... e like ai iā lāua.
+Carrie Eli	CE	1458.239	1459.233	0.994	Hoʻokahi pāpā.
+Carrie Eli	CE	1459.852	1461.261	1.409	Ka māmā, ʻelua.
+Carrie Eli	CE	1461.5	1462.386	0.886	ʻElua māmā.
+Carrie Eli	CE	1463.4	1465.75	2.35	Na ka mama mua, ʻo ia ʻo Waileiʻula.
+Carrie Eli	CE	1466.489	1468.419	1.93	Ka pāpā, ʻo Lanakila Pā.
+Carrie Eli	CE	1471.763	1473.0	1.237	i ka māmā ʻē aʻe e...
+Carrie Eli	CE	1473.5	1477.841	4.341	Ka māmā ʻelua, ʻo ia koʻu kupuna wahine ʻo Wahinekeʻōuli Pā.
+Carrie Eli	CE	1658.749	1659.067	0.318	ʻO ia.
+Carrie Eli	CE	2434.629	2435.606	0.977	O Lanakila.
+Carrie Eli	CE	2444.919	2445.568	0.649	ʻO ia nō hoʻi
+Carrie Eli	CE	2445.582	2445.861	0.279	kā.
+Carrie Eli	CE	2456.261	2456.726	0.465	ʻOia?
+Carrie Eli	CE	2457.261	2458.017	0.756	Ma luna o k...
+Carrie Eli	CE	2462.374	2462.931	0.557	ʻOia nō.
+Carrie Eli	CE	2555.924	2556.215	0.291	ʻOia.
+Carrie Eli	CE	2586.602	2587.465	0.863	{ʻuhū}
+Carrie Eli	CE	2589.52	2590.003	0.483	{ʻuhū}
+Carrie Eli	CE	2624.692	2625.317	0.625	{ʻakaʻaka}
+Carrie Eli	CE	2627.308	2627.639	0.331	{ʻakaʻaka}
+Carrie Eli	CE	2630.294	2630.748	0.454	{ʻakaʻaka}
+Carrie Eli	CE	2636.483	2640.488	4.005	Kekahi mea ʻihiʻihi loa iā lākou, ʻo nā luna ma mua. ʻO ia hoʻi, ko mākou kuka.
+Carrie Eli	CE	2641.431	2644.613	3.182	ʻAʻole lākou, a... kau wale nō ma nā mea a pau.
+Carrie Eli	CE	2645.924	2649.227	3.303	ʻaʻole nō ʻae ʻia e hele ka wahine e kiʻi i ko lākou kuka.
+Carrie Eli	CE	2649.95	2656.545	6.595	Manaʻo lākou, i loko o kēlā kuka, kēlā ʻaʻahu o lākou, aia i laila ka mana o ka ʻoihana kahuna o ko lākou hele ʻana aʻe.
+Carrie Eli	CE	2657.776	2658.173	0.397	A...
+Carrie Eli	CE	2662.329	2662.601	0.272	Yeah.
+Carrie Eli	CE	2663.045	2663.5	0.455	ʻAe.
+Carrie Eli	CE	2666.59	2666.931	0.341	ʻAe.
+Carrie Eli	CE	2673.757	2674.246	0.489	ʻAʻole.
+Carrie Eli	CE	2708.15	2708.6	0.45	ʻAe.
+Carrie Eli	CE	2709.052	2711.662	2.61	A hoʻomaopopo au wau i kēia moʻolelo, he ʻoiaʻiʻo.
+Carrie Eli	CE	2711.89	2715.05	3.16	No ka mea, ʻōlelo mai kēia makuahine iaʻu.
+Carrie Eli	CE	2715.95	2720.831	4.881	ʻO ia kekahi, ma laila i ʻike ʻai ʻo ia i ka... kēia maiʻa i hana mana ʻia ā ulu a ʻai.
+Carrie Eli	CE	2721.029	2721.661	0.632	{ʻakaʻaka}
+Carrie Eli	CE	2722.191	2722.687	0.496	ʻO ia ʻo
+Carrie Eli	CE	2723.263	2724.184	0.921	Puaʻilihau.
+Carrie Eli	CE	2726.35	2727.449	1.099	No Molokaʻi nei.
+Carrie Eli	CE	2727.992	2728.412	0.42	ʻAe.
+Carrie Eli	CE	2729.1	2730.434	1.334	And, a...
+Carrie Eli	CE	2730.65	2731.684	1.034	ʻŌlelo mai ʻo ia,
+Carrie Eli	CE	2732.404	2735.904	3.5	ʻaʻole na ka Hawaiʻi i hana, he Kepanī ka mea nāna i hana i kēia hana.
+Carrie Eli	CE	2737.45	2741.1	3.65	Mai Iāpana mai kēia Kepanī. Hele mai ʻo ia ā puni Hawaiʻi nei.
+Carrie Eli	CE	2741.647	2744.985	3.338	A hōʻea ʻo ia i neʻi nei, i... i... i Molokaʻi.
+Carrie Eli	CE	2745.2	2746.963	1.763	Aia ka hale kula o...
+Carrie Eli	CE	2747.441	2748.11	0.669	Kilohana!
+Carrie Eli	CE	2748.55	2750.287	1.737	A i laila i hana ʻia kēia hana.
+Carrie Eli	CE	2751.05	2753.162	2.112	Kiʻi ʻia he maiʻa, he kumu maiʻa.
+Carrie Eli	CE	2753.382	2754.1	0.718	Kanu ʻia.
+Carrie Eli	CE	2754.6	2755.2	0.6	Ulu!
+Carrie Eli	CE	2755.427	2763.235	7.808	Pule kēia Kepanī, ulu kēia maiʻa ā, a hiki i kona nui ʻana, ā puka mai ka pua, ā puka ka ʻōkaʻi hua.
+Carrie Eli	CE	2763.55	2768.15	4.6	A hoʻomaka e hua kēia p... maiʻa ā hiki i kona oʻo ʻana, ā pala.
+Carrie Eli	CE	2768.65	2769.85	1.2	A heleleʻi.
+Carrie Eli	CE	2770.25	2773.125	2.875	A ʻo ka poʻe, ua nui a lehulehu ma laila e ʻike ai.
+Carrie Eli	CE	2773.4	2774.3	0.9	ʻAi i kēia maiʻa.
+Carrie Eli	CE	2841.411	2841.904	0.493	ʻAe.
+Carrie Eli	CE	2843.375	2843.662	0.287	ʻOia.
+Carrie Eli	CE	3288.96	3289.754	0.794	E hele ana ʻoe i...
+Carrie Eli	CE	3300.382	3300.735	0.353	{ʻakaʻaka}
+Carrie Eli	CE	3307.5	3309.6	2.1	Eia ka moʻolelo o koʻu kupuna wahine.
+Carrie Eli	CE	3310.3	3312.132	1.832	Kona inoa ʻo Kaulaokeahi.
+Carrie Eli	CE	3313.125	3314.9	1.775	No Kauaʻi, Waimea.
+Carrie Eli	CE	3316.7	3319.85	3.15	A me koʻu kupuna wahine, me Wahinekeʻōuli Pā.
+Carrie Eli	CE	3320.75	3322.35	1.6	He mau hoa hānau lāua.
+Carrie Eli	CE	3323.338	3325.772	2.434	Kēia mau wāhine, hele i ke kuʻi ʻōpihi.
+Carrie Eli	CE	3326.6	3329.838	3.238	Ko lāua hele ʻana i kahakai, ma Hāʻena,
+Carrie Eli	CE	3331.353	3333.05	1.697	ka pali e nānā ana i Kalalau.
+Carrie Eli	CE	3334.75	3336.25	1.5	Hele ʻana o kēia mau wāhine,
+Carrie Eli	CE	3336.85	3338.75	1.9	koʻu kupuna wahine ʻo Wahinekeʻōuli,
+Carrie Eli	CE	3339.65	3340.6	0.95	ʻau mua ʻo ia.
+Carrie Eli	CE	3341.6	3345.65	4.05	ʻAu a kau ma kahi ʻaoʻao o ka pali, aia ma laila kahi i hele ai e kuʻi ʻōpihi.
+Carrie Eli	CE	3346.3	3349.963	3.663	ʻO kēia makuahine, ʻo... ʻo... hoa hānau o Kaulaokeahi,
+Carrie Eli	CE	3350.029	3352.287	2.258	ʻaʻole ʻo ia i hele pū me kēia hoa hānau.
+Carrie Eli	CE	3352.65	3354.007	1.357	Noho ʻo ia ma hope.
+Carrie Eli	CE	3354.95	3357.3	2.35	Hele ʻana o Wahinekeʻōuli ma kahi ʻaoʻao,
+Carrie Eli	CE	3358.4	3360.8	2.4	kuʻi i kāna ʻōpihi, a lawa, a hoʻi mai ʻo ia.
+Carrie Eli	CE	3361.397	3364.1	2.703	ʻAʻole i ʻauʻau kēia... kē... kē... kēia hoa hānau.
+Carrie Eli	CE	3364.35	3365.65	1.3	ʻO ia hoʻi, ʻo Kaulaokeahi.
+Carrie Eli	CE	3367.3	3372.85	5.55	A manaʻo ana kēia hoa hānau ʻo Wahinekeʻōuli, ua hoʻi o Kaulaokeahi. Ua lawa kāna ʻōpihi, ua hoʻi.
+Carrie Eli	CE	3373.625	3376.074	2.449	Ka... I ka hoʻi ʻana, a hiki i kauhale,
+Carrie Eli	CE	3376.441	3378.15	1.709	ʻaʻole hoʻi ʻo kēia hoa hānau.
+Carrie Eli	CE	3378.441	3380.1	1.659	Ma kēlā manawa, nalowale ʻo ia.
+Carrie Eli	CE	3380.75	3382.3	1.55	Lawe ʻia ʻo ia e ka manō.
+Carrie Eli	CE	3384.0	3386.05	2.05	Kona lawe ʻia ʻana, noho ʻo ia i lalo
+Carrie Eli	CE	3386.45	3387.75	1.3	mau māhina lōʻihi.
+Carrie Eli	CE	3389.2	3391.55	2.35	ʻImi ka makua kāne o Kaulaokeahi.
+Carrie Eli	CE	3392.5	3394.956	2.456	Makemake ʻo ia i kēia keikimahine e hoʻi hou mai.
+Carrie Eli	CE	3395.85	3397.05	1.2	Hele i ka makāula.
+Carrie Eli	CE	3398.0	3399.5	1.5	Na ka makāula i ʻike
+Carrie Eli	CE	3400.6	3401.919	1.319	ka mea e hana ai.
+Carrie Eli	CE	3403.4	3407.868	4.468	Akā naʻe, mālama maikaʻi ʻia kēia keikimahine ma lalo o kēia manō.
+Carrie Eli	CE	3407.89	3409.15	1.26	Nāna i lawe iā ia.
+Carrie Eli	CE	3410.029	3412.184	2.155	Aloha kēia manō i kēia keikimahine.
+Carrie Eli	CE	3412.206	3414.0	1.794	Mālama ʻia ʻo ia ma lalo o kēlā wahi
+Carrie Eli	CE	3414.257	3415.75	1.493	no kekahi mau wā lōʻihi.
+Carrie Eli	CE	3416.309	3421.05	4.741	Akā, ka makua kāne o Kaulaokekahie ʻimi ana, makemake iā ia e hoʻi hou mai.
+Carrie Eli	CE	3421.9	3425.55	3.65	Ka hele ʻana i kēia makāula, ʻike i kēia makāula, ua lawe ʻia e ka manō.
+Carrie Eli	CE	3426.015	3428.537	2.522	A ʻo kēia kāna mea i ʻōlelo aku ai i ka makua kāne:
+Carrie Eli	CE	3429.05	3432.95	3.9	"Hele ʻoe kiʻi i ka puaʻa paʻa ʻeleʻele.
+Carrie Eli	CE	3435.65	3437.55	1.9	Kālua i kēia puaʻa, moʻa.
+Carrie Eli	CE	3438.9	3439.677	0.777	ʻO ka ʻawa,
+Carrie Eli	CE	3440.15	3441.1	0.95	māmā ka ʻawa.
+Carrie Eli	CE	3441.515	3442.574	1.059	Hoʻokomo i loko
+Carrie Eli	CE	3442.971	3445.95	2.979	o ka kāliuwaʻa ʻawa.
+Carrie Eli	CE	3447.25	3452.45	5.2	A lawe kēia puaʻa a me kēia ʻawa i kahi o kēlā keikimahine e... i... i lawe ʻia ai.
+Carrie Eli	CE	3453.6	3457.066	3.466	Ka lawe ʻia ʻana e kēia makua kāne, ʻōlelo ʻia ʻo ia
+Carrie Eli	CE	3457.235	3461.14	3.905	kona lawe ʻana, ʻike ana ʻo ia i kēlā manō hoʻihoʻi mai ana kēia keikimahine.
+Carrie Eli	CE	3462.1	3466.6	4.5	Ma mua o kēia mau mea, hoʻi akula kēia manō, ʻōlelo i kēia keikimahine:
+Carrie Eli	CE	3467.15	3468.55	1.4	"Hoʻihoʻi ana wau iā ʻoe.
+Carrie Eli	CE	3468.8	3470.95	2.15	Ke ʻimi ʻia mai lā ʻoe e kou makua kāne."
+Carrie Eli	CE	3473.45	3475.7	2.25	Aloha kēia mau mea iā lāua iho.
+Carrie Eli	CE	3476.5	3479.95	3.45	Akā naʻe, ʻaʻole hiki i kēia manō ke ʻauʻa i ia keikimahine, no ka mea,
+Carrie Eli	CE	3481.2	3482.368	1.168	ke ʻimi ʻia mai lā.
+Carrie Eli	CE	3483.2	3486.9	3.7	A, he mōhai kēia e hāʻawi ʻia ʻana e kēia manō
+Carrie Eli	CE	3487.25	3489.463	2.213	no ka hoʻihoʻi ʻana mai i kēia keikimahine.
+Carrie Eli	CE	3490.45	3493.65	3.2	Ka lā i lawe ʻia ai kēia... kēia... a, kēia m... kēia puaʻa,
+Carrie Eli	CE	3494.3	3495.757	1.457	kālua, a me kēia
+Carrie Eli	CE	3496.35	3497.35	1.0	kanoa ʻawa,
+Carrie Eli	CE	3498.5	3499.9	1.4	a ʻike lākou i kēia manō.
+Carrie Eli	CE	3500.5	3502.05	1.55	Kau mai ke poʻo i luna.
+Carrie Eli	CE	3502.9	3504.85	1.95	A ua hoʻi maila me kēia keikimahine.
+Carrie Eli	CE	3506.25	3512.338	6.088	And, ʻaʻole hoʻopuka ʻia mai kēia keikimahine, aia a hāʻawi ʻia ʻana o kēia puaʻa a me kēia ʻawa.
+Carrie Eli	CE	3512.368	3514.95	2.582	Ninini ʻia ka ʻawa i loko o ka waha o kēia manō.
+Carrie Eli	CE	3516.4	3519.75	3.35	A hoʻopuka mai kēia keiki... a, kēia manō i kēia keikimahine.
+Carrie Eli	CE	3520.074	3520.632	0.558	Hoʻi mai.
+Carrie Eli	CE	3521.65	3523.9	2.25	Nui ke aloha o kēia mau mea iā lāua iho.
+Carrie Eli	CE	3524.177	3525.522	1.345	Akā naʻe, ʻaʻole hiki.
+Carrie Eli	CE	3525.7	3528.25	2.55	Mālama maikaʻi ʻia kēia keikimahine e kēlā manō.
+Carrie Eli	CE	3530.4	3532.15	1.75	Kona wahi i noho ai ma laila,
+Carrie Eli	CE	3534.1	3535.5	1.4	ulu ke kō,
+Carrie Eli	CE	3535.963	3536.8	0.837	ke kalo,
+Carrie Eli	CE	3537.3	3538.15	0.85	nā mea Hawaiʻi.
+Carrie Eli	CE	3539.65	3542.85	3.2	ʻAʻole hana kēia keikimahine. Ma laila, noho wale no ʻo ia, ʻai.
+Carrie Eli	CE	3543.404	3546.272	2.868	He poʻe ʻokoʻa aku, mea nānā, hoʻoponopono i kāna mau mea ʻai,
+Carrie Eli	CE	3546.309	3547.45	1.141	hana kāna mau mea a pau.
+Carrie Eli	CE	3547.9	3551.89	3.99	Akā, ʻo kēia manō, kona wā e hele ai i waho, lilo ʻo ia i manō.
+Carrie Eli	CE	3551.919	3554.75	2.831	Akā, kona hoʻi ʻana mai, lilo ʻo ia i kanaka.
+Carrie Eli	CE	3555.831	3556.838	1.007	Kino kanaka.
+Carrie Eli	CE	3558.0	3560.95	2.95	Amū... ka hoʻi ʻana mai o kēlā kaikamahine,
+Carrie Eli	CE	3561.9	3563.45	1.55	ʻōlelo ʻo ia i kona moʻolelo.
+Carrie Eli	CE	3564.993	3566.2	1.207	Kona ʻo... o kona ʻohana.
+Carrie Eli	CE	3567.45	3570.0	2.55	And lohe wau i kona moʻolelo mai iā ia mai.
+Carrie Eli	CE	3570.65	3574.184	3.534	Nāna ponoʻī i wala... i walaʻau mai iaʻu kona moʻolelo, no ka mea,
+Carrie Eli	CE	3574.35	3578.7	4.35	hele aku wau me kaʻu kāne, a mamake ana ia e male ʻia ai i kēia ka... kāne, ia
+Carrie Eli	CE	3580.644	3581.39	0.746	Kalihimoku.
+Carrie Eli	CE	3585.45	3586.05	0.6	Kēlā mea...
+CK-notes	CK	277.618	279.7	2.082	Clear spirantization of medial /k/ in /kekahi/
+CK-notes	CK	280.934	282.539	1.605	
+CK-notes	CK	794.933	796.202	1.269	Clear initial stress on first syllable of [pōeko] /poeko/ here; also long vowel?
+CK-notes	CK	924.675	925.388	0.713	Variant /kupanaha/ for /kupaianaha/
+CK-notes	CK	1007.794	1010.034	2.24	PEPEKE-UA -- another experiential perfect!
+CK-notes	CK	1512.85	1514.95	2.1	Good tokens for vocalized /l/ as [w] here
+CK-notes	CK	1754.2	1757.5	3.3	Variant [bapetiso] for /papekiko/
+CK-notes	CK	1997.761	2001.898	4.137	PEPEKE-SVC -- transparent instance of a serial verb construction using /kū/ and the verb /hele/!!!
+CK-notes	CK	2003.045	2004.3	1.255	PEPEKE-SVC -- CK actually translates this "All these people would rise and walk." Here, an actual associated motional construction.
+CK-notes	CK	2077.127	2077.943	0.816	Variant [tēia] for /kēia/ -- CK writes <keia>
+CK-notes	CK	2109.454	2110.204	0.75	Variant pronunciation of the name /Kauliʻa/ (CK writes <Kauliʻa> -- seems like [t] pronunciation for the initial stop and debuccalization of /l/
+CK-notes	CK	2191.693	2194.715	3.022	Unsure about second [aloha], maybe check
+CK-notes	CK	2197.773	2199.625	1.852	PEPEKE-LEXICALIZATION -- bare /kānaka/ without agreeing plural determiner /nā/
+CK-notes	CK	2441.181	2442.784	1.603	Could be a [t] variant here in /kāhiko/, hard to hear and formant is lossy
+CK-notes	CK	2522.056	2523.988	1.932	First /hola/ is pronounced as variant [ʻowa] with vocalized /l/ realization as [w], but CK corrects.
+CK-notes	CK	2789.426	2789.904	0.478	Variant [misiona] for /mikiona/
+CK-notes	CK	3288.35	3292.4	4.05	PEPEKE-SVC -- unexpected placement of /aku/ with respect to subject and verb; why does /aku/ follow /ʻoe/?
+PE-notes	PE	47.9	52.72	4.82	Variant [tūmāwalu] for /kūmāwalu/; variant /kumāmāiwa/ for /kūmāiwa/
+PE-notes	PE	55.84	59.6	3.76	Variant /kumāmāwalu/ for /kūmāwalu/
+PE-notes	PE	104.651	112.431	7.78	Variant [makahiti] for /makahiki/
+PE-notes	PE	112.646	118.685	6.039	Variant [kura] for /kula/; [ʻankala] for /ʻanakala/
+PE-notes	PE	134.471	135.314	0.843	Variant [kahito] for /kahiko/
+PE-notes	PE	226.66	228.237	1.577	Check last part.
+PE-notes	PE	228.627	231.607	2.98	Check last part.
+PE-notes	PE	231.69	235.4	3.71	Variant [kūmamākolu] for /kūmākolu/
+PE-notes	PE	236.6	240.143	3.543	[ʻante] for /auntie/
+PE-notes	PE	284.666	288.092	3.426	[ʻante] for /auntie/
+PE-notes	PE	301.2	302.95	1.75	[en] for /and/
+PE-notes	PE	316.017	318.17	2.153	[paʻ] for /but/
+PE-notes	PE	337.634	340.918	3.284	[ʻante] for /auntie/
+PE-notes	PE	369.28	369.788	0.508	Check; hard to hear
+PE-notes	PE	445.85	447.667	1.817	PEPEKE-SVC -- good instance of serial verb with [hele lawe]
+PE-notes	PE	501.15	502.846	1.696	Is it really variant [nākou] for /lākou/?
+PE-notes	PE	503.0	506.74	3.74	PEPEKE-UA -- good example of experiential perfect!
+PE-notes	PE	507.15	511.577	4.427	Really good token in variant [ta] for /ka/, but sounds extremely palatalized.
+PE-notes	PE	538.837	542.4	3.563	PEPEKE-SEM -- interesting distributive construction about each X holding a stone
+PE-notes	PE	617.8	620.087	2.287	PEPEKE-ARG -- interesting placement of /lāua/ here
+PE-notes	PE	678.2	682.952	4.752	[in ʻen] for /and then/
+PE-notes	PE	716.95	720.423	3.473	Last vowel in /aku/ is devoiced, but clearly audible
+PE-notes	PE	724.65	727.077	2.427	Devoiced /aku/, but burst audible
+PE-notes	PE	779.413	789.096	9.683	Variant /kupanaha/ for /kupaianaha/
+PE-notes	PE	796.25	797.231	0.981	Unattested variant here for /poeko/, check
+PE-notes	PE	818.7	820.325	1.625	Peculiar variant [kuʻu] for /kū/ (confirmed in Praat), where voicing stops (maybe emphatic??), but CK writes <ku> in transcript -- check
+PE-notes	PE	821.163	822.192	1.029	L-vocalized token obtains variant [iuna] for /luna/
+PE-notes	PE	828.066	829.932	1.866	Hard to hear determiner for Kākokila—[te] or [nei] or [nā?], CK writes <ke>
+PE-notes	PE	841.15	842.529	1.379	CK writes <Pepuweli>
+PE-notes	PE	855.6	858.85	3.25	<Nāʻaʻailua>
+PE-notes	PE	864.922	865.423	0.501	Devoicing at end of /loa/
+PE-notes	PE	900.548	902.058	1.51	Possible that [i uk] sequence is actually l-vocalized initial /l/ in English 'look', but should check
+PE-notes	PE	907.4	911.856	4.456	/ka/ is devoiced; unsure what /eia/ sequence is?
+PE-notes	PE	925.95	927.05	1.1	Variant /kupanaha/ for /kupaianaha/
+PE-notes	PE	972.696	973.525	0.829	Variant [tēnā] for /kēnā/ is devoiced and whispered but audible
+PE-notes	PE	975.65	977.125	1.475	Variant /kupanaha/ for /kupaianaha/
+PE-notes	PE	995.2	997.308	2.108	Variant /kupanaha/ for /kupaianaha/
+PE-notes	PE	1061.35	1063.55	2.2	CK writes <Awaiolimu>
+PE-notes	PE	1076.35	1078.318	1.968	CK writes <Awaiolimu>
+PE-notes	PE	1137.17	1137.693	0.523	<weil> for [veil]
+PE-notes	PE	1159.795	1161.5	1.705	PEPEKE-LEXICALIZATION -- /ma uka/ as single unit
+PE-notes	PE	1175.239	1180.443	5.204	Variant /kupanaha/ for /kupaianaha/
+PE-notes	PE	1195.364	1197.216	1.852	Variant [nuna] for /luna/
+PE-notes	PE	1202.5	1208.45	5.95	Variant [misiona] for /mikiona/
+PE-notes	PE	1208.8	1210.102	1.302	Variant [misiona] for /mikiona/
+PE-notes	PE	1212.08	1212.95	0.87	Variant [misiona] for /mikiona/
+PE-notes	PE	1230.75	1233.761	3.011	/kakahiaka nui/ is reduced pretty significantly
+PE-notes	PE	1241.7	1246.3	4.6	Variant /kupanaha/ for /kupaianaha/
+PE-notes	PE	1252.75	1254.78	2.03	PEPEKE-SVC -- unexpected placement of second /mai/ after /ana/ in fashion of high adverb attachment?
+PE-notes	PE	1258.807	1261.4	2.593	Variant [misiona] for /mikiona/
+PE-notes	PE	1302.625	1305.33	2.705	Variant [misiona] for /mikiona/
+PE-notes	PE	1315.33	1318.757	3.427	Variant [hoʻoʻea] for /hōʻea/
+PE-notes	PE	1318.757	1321.67	2.913	Variant [misiona] for /mikiona/
+PE-notes	PE	1326.909	1329.58	2.671	Variant [misiona] for /mikiona/; unknown word [Pāʻāina] (CK writes Paaina) that is translated "Mission President" in this context.
+PE-notes	PE	1489.05	1500.579	11.529	Variant [tēia] for /kēia/ -- clear variant here! Variant [kumāmāhiku] for /kūmāhiku/
+PE-notes	PE	1509.186	1511.834	2.648	Variant [hāneli] for /haneli/
+PE-notes	PE	1520.375	1524.25	3.875	Variant [tūmāwalu] for /kūmāwalu/
+PE-notes	PE	1524.55	1528.341	3.791	Variant [tūmāhitu] for /kūmāhiku/; variant [tūmāwalu] for /kūmāwalu/
+PE-notes	PE	1532.5	1535.761	3.261	Variant [ta] for /ka/
+PE-notes	PE	1540.687	1543.045	2.358	PEPEKE-LEXICALIZATION -- here, /kuahiwi/ without a determiner showing replacement of /uka/?
+PE-notes	PE	1555.15	1557.15	2.0	
+PE-notes	PE	1559.602	1562.125	2.523	
+PE-notes	PE	1562.3	1565.85	3.55	Variant /palela/ for /palele/
+PE-notes	PE	1572.091	1573.602	1.511	Variant [kūpilikiʻi] for /kūpilikiʻi/
+PE-notes	PE	1584.0	1584.6	0.6	CK writes <no ka mea> but clear [t] token here? 
+PE-notes	PE	1675.999	1679.75	3.751	Variant [komithina] for /komikina/ -- rare interdental variant here, maybe actually a variant /komisina/ from Eng <commission>?
+PE-notes	PE	1720.864	1723.659	2.795	/Wule/ for /Woolley/
+PE-notes	PE	1758.67	1762.95	4.28	
+PE-notes	PE	1781.5	1786.2	4.7	Variant [misiona] for /mikiona/
+PE-notes	PE	1792.5	1794.45	1.95	Variant [misiona] for /mikiona/
+PE-notes	PE	1908.7	1910.284	1.584	PEPEKE-ARG -- good example of control predicate
+PE-notes	PE	1926.75	1929.625	2.875	PEPEKE-LEXICALIZATION - on-plural /kanaka/ with numeral classifier Syntactic variant /ā hōʻea i/ instead of /ā hiki i/ for 'until'
+PE-notes	PE	1935.55	1940.614	5.064	Variant [ʻehitu] for /ʻehiku/
+PE-notes	PE	1972.65	1974.773	2.123	PEPEKE-SOCIO -- corrects himself after beginning to say /tauhale/, adjusting to the /k/ variant
+PE-notes	PE	2029.3	2031.488	2.188	PEPEKE-ARG -- fascinating Actor-Emphatic construction with interesting argument structure on the verb here
+PE-notes	PE	2103.557	2104.136	0.579	Variant [pororei] for /pololei/
+PE-notes	PE	2195.977	2196.682	0.705	Variant [kahito] for /kahiko/
+PE-notes	PE	2228.421	2229.761	1.34	Last syllable in /kāhiko/ is devoiced.
+PE-notes	PE	2252.65	2254.272	1.622	PEPEKE-UA -- Experiential perfect here, 'We have seen it similarly.'
+PE-notes	PE	2254.355	2256.135	1.78	PEPEKE-UA -- Experiential perfect
+PE-notes	PE	2261.75	2263.772	2.022	PEPEKE-SVC -- good example of /akula/ used alongside /ʻo/ to indicate past tense!!!
+PE-notes	PE	2290.7	2293.25	2.55	Variant [misiona] for /mikiona/
+PE-notes	PE	2313.772	2315.443	1.671	Variant [iti] for /iki/
+PE-notes	PE	2323.25	2328.55	5.3	Variant [ta] for /ka/
+PE-notes	PE	2330.65	2334.034	3.384	Variant [hoʻa] for /hola/
+PE-notes	PE	2846.162	2847.919	1.757	Variant [tahuna] for /kahuna/
+PE-notes	PE	2890.757	2891.978	1.221	Variant [ta] for /ka/, realized as alveolar affricate [ts]
+PE-notes	PE	2893.868	2897.1	3.232	[paʻ] for /but/
+PE-notes	PE	2912.95	2915.191	2.241	PEPEKE-ARG -- fascinating ordering of the directionals and arguments here
+PE-notes	PE	2953.8	2957.64	3.84	Variant [tekahi] for /kekahi/; PEPEKE-ARG -- interesting ordering of adjuncts after subject with dropped object
+PE-notes	PE	2962.0	2971.4	9.4	Check and decide how to write so many sequences of /a/~/ā/; PEPEKE-SVC -- great example of sequential ordering in potentailly one clause? Definitely one utterance.
+PE-notes	PE	2973.286	2975.477	2.191	Variant [tēia] for /kēia/
+PE-notes	PE	2978.949	2984.25	5.301	Variant [tēia] for /kēia/
+PE-notes	PE	2985.082	2986.05	0.968	Sounds like [x] instead of [h] in /hola/, possibly as variant [xola]
+PE-notes	PE	2987.7	2992.05	4.35	Variant [te] for /ke/ (expected: /ka/); PEPEKE-ARG -- possibly the case that /ʻōlelo/ takes CP complement (CK writes <olelo ia o na kanaka o Hawaii nei>), or that /kānaka/ has no determiner
+PE-notes	PE	3004.05	3006.1	2.05	Reduction of /ke/ to /k/?
+PE-notes	PE	3023.1	3027.088	3.988	Variant [hiʻi] for /hiki/; variant [ta] for /ka/ in speech error; PEPEKE-ARG -- /ke...maila/ as an adverbial clause modifying the subject of the coordinated clause
+PE-notes	PE	3059.198	3060.669	1.471	Variant [ta] for /ka/
+PE-notes	PE	3079.765	3082.831	3.066	Variant [tākou] for /kākou/
+PE-notes	PE	3140.875	3142.919	2.044	Variant [tahi] for /kahi/
+PE-notes	PE	3199.55	3202.25	2.7	Variant [tahakai] for /kahakai/
+PE-notes	PE	3203.0	3206.05	3.05	Variant [ta] for /ka/
+PE-notes	PE	3217.993	3218.9	0.907	Palatalized variant [ta] for /ke/
+PE-notes	PE	3219.618	3220.706	1.088	Palatalized variant [te] for /ka/
+PE-notes	PE	3232.8	3234.677	1.877	Palatalized variant [te] for /ke/
+PE-notes	PE	3251.493	3254.05	2.557	Variant [tahakai] for /kahakai/
+CE-notes	CE	1463.4	1465.75	2.35	CK writes <Waiiula> but sounds like [waileiʻula].
+CE-notes	CE	2768.65	2769.85	1.2	Variant [haleleʻi] for /heleleʻi/
+CE-notes	CE	3367.3	3372.85	5.55	PEPEKE-UA -- great example of coordinated /ua/ sentences with temporal reading
+CE-notes	CE	3392.5	3394.956	2.456	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3403.4	3407.868	4.468	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3410.029	3412.184	2.155	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3416.309	3421.05	4.741	Variant [mokua] for /makua/
+CE-notes	CE	3421.9	3425.55	3.65	Palatalized variant [tēia] for /kēia/
+CE-notes	CE	3426.015	3428.537	2.522	Variant [mokua] for /makua/
+CE-notes	CE	3442.971	3445.95	2.979	Variant [keikimahine] for /kaikamahine/; unattested expression/words /kāliuwaʻa ʻawa/ defined by CK as "coconut fiber strainer"
+CE-notes	CE	3447.25	3452.45	5.2	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3457.235	3461.14	3.905	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3462.1	3466.6	4.5	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3476.5	3479.95	3.45	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3487.25	3489.463	2.213	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3490.45	3493.65	3.2	Palatalized variants [tēia] for /kēia/
+CE-notes	CE	3500.5	3502.05	1.55	Palatalized variant [te] for /ke/
+CE-notes	CE	3502.9	3504.85	1.95	Variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3506.25	3512.338	6.088	Very palatalized /k/ realizations
+CE-notes	CE	3516.4	3519.75	3.35	Very palatalized /k/ realizations; variant [keikimahine] for /kaikamahine/
+CE-notes	CE	3524.177	3525.522	1.345	
+CE-notes	CE	3525.7	3528.25	2.55	Very palatalized /k/ realizations; variant [keikimahine] for /kaikamahine/
+PE-loanword		132.726	133.19	0.464	plantation
+PE-loanword		228.26	228.616	0.356	uncle
+PE-loanword		419.475	420.546	1.071	Doctor Mea...
+PE-loanword		421.3	421.875	0.575	Cannon.
+PE-loanword		423.907	424.458	0.551	overseer
+PE-loanword		488.193	489.092	0.899	o December
+PE-loanword		494.577	495.738	1.161	On December the twelfth.
+PE-loanword		518.15	519.126	0.976	ʻo River Street.
+PE-loanword		573.988	575.081	1.093	ʻo Hiram Clark,
+PE-loanword		611.519	612.048	0.529	ʻO Keeler.
+PE-loanword		755.542	755.83	0.288	Keeler.
+PE-loanword		968.024	968.572	0.548	Right.
+PE-loanword		1019.811	1021.093	1.282	theater, ʻo Princess Theater
+PE-loanword		1023.961	1024.597	0.636	Orpheum.
+PE-loanword		1048.807	1050.284	1.477	ʻO Abbie Merseberg. 
+PE-loanword		1056.432	1056.958	0.526	Fieldgrove.
+PE-loanword		1065.568	1066.127	0.559	ʻo Lydia.
+PE-loanword		1068.466	1069.705	1.239	ʻO Cummings ia hoʻi, i ia manawa.
+PE-loanword		1070.489	1070.932	0.443	Colburn.
+PE-loanword		1073.051	1074.1	1.049	a Hattie McFarland.
+PE-loanword		1075.348	1076.153	0.805	George Mossman.
+PE-loanword		1088.6	1089.307	0.707	Frank Woolley!
+PE-loanword		1094.305	1096.009	1.704	Ivy, me... me kēia aku... me... me... me ka
+PE-loanword		1096.034	1096.431	0.397	sister.
+PE-loanword		1097.284	1097.739	0.455	Violet.
+PE-loanword		1098.125	1099.864	1.739	Violet Meyer, ʻā ʻoia, Violet Meyer,
+PE-loanword		1100.05	1100.95	0.9	Rudolph Meyer.
+PE-loanword		1118.026	1118.625	0.599	John Broad.
+PE-loanword		1132.042	1132.458	0.416	assembly.
+PE-loanword		1132.989	1134.797	1.808	ʻĒ, Ce... No, i kēlā assembly,
+PE-loanword		1135.882	1136.941	1.059	go through the mea,
+PE-loanword		1144.614	1145.67	1.056	President Heber J Grant.
+PE-loanword		1150.841	1151.17	0.329	Grant them...
+PE-loanword		1152.034	1153.898	1.864	Yeah, Anthony... Lu... Lund kēia.
+PE-loanword		1158.034	1158.67	0.636	President Grant.
+PE-loanword		1190.546	1191.428	0.882	Heber J. Grant.
+PE-loanword		1210.557	1211.193	0.636	credential
+PE-loanword		1234.745	1235.523	0.778	Clarence Kinney.
+PE-loanword		1238.545	1239.221	0.676	elders' quorum
+PE-loanword		1254.809	1255.241	0.432	credential
+PE-loanword		1268.309	1269.733	1.424	U.S. Engineers' Department.
+PE-loanword		1270.338	1270.94	0.602	overseer.
+PE-loanword		1273.246	1273.856	0.61	Pearl City.
+PE-loanword		1274.672	1274.96	0.288	So,
+PE-loanword		1276.814	1277.771	0.957	 Ford Island. {ʻakaʻaka}
+PE-loanword		1277.932	1279.4	1.468	That small little island.
+PE-loanword		1282.487	1284.131	1.644	Pearl City me Navy Yard.
+PE-loanword		1298.2	1300.057	1.857	our senior elder, Elder Bliss,
+PE-loanword		1537.791	1538.512	0.721	tank water.
+PE-loanword		1605.713	1606.645	0.932	E. Wesley Smith.
+PE-loanword		1614.483	1614.898	0.415	guest.
+PE-loanword		1656.522	1657.073	0.551	Frank Woolley.
+PE-loanword		1675.457	1675.847	0.39	chairman:
+PE-loanword		1845.795	1846.749	0.954	Jonah Wahinepeʻe.
+PE-loanword		2053.174	2054.191	1.017	Abraham Fernandez
+PE-loanword		2066.011	2066.587	0.576	Navy Yard.
+PE-loanword		2069.443	2069.932	0.489	ʻO Minerva.
+PE-loanword		2075.78	2076.568	0.788	ʻĀ, Eddie Fernandez
+PE-loanword		2119.886	2121.908	2.022	/ʻEma/ for /Emma/
+PE-loanword		2158.896	2159.345	0.449	That...
+PE-loanword		2260.407	2260.728	0.321	Cockett.
+PE-loanword		2268.613	2269.172	0.559	Pia Cockett.
+PE-loanword		2269.511	2270.204	0.693	[Victor Reyes]...
+PE-loanword		2433.681	2436.635	2.954	ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah.
+PE-loanword		2436.72	2437.228	0.508	That's right.
+PE-loanword		2471.716	2472.661	0.945	ʻO Kim Fah Chong,
+PE-loanword		2788.574	2789.287	0.713	Joseph Moa.
+PE-loanword		2799.2	2799.875	0.675	Ben ʻŌhai.
+PE-loanword		2844.534	2844.898	0.364	Hitchcock
+PE-loanword		2871.0	2871.347	0.347	Hitchcock.
+PE-loanword		3101.588	3102.662	1.074	That, uh, hospital.
+PE-loanword		3304.993	3306.375	1.382	Oh yeah, that's a good one.
+CK-loanword		1.22	14.98	13.76	This is Clinton Kanahele at the home of Brother and Sister Paul Eli at Hoʻolehua, Molokaʻi, on Saturday night, June twenty-seven, nineteen-seventy.
+CK-loanword		15.41	29.91	14.5	We have just heard the voice of... uh, the singing of Bill Sproat of Kohala, and... {ʻuhū} a, Brother Peter Kauʻs guitar performance and his s... his singing.
+CK-loanword		31.36	39.21	7.85	We will now... {ʻuhū} be favored with an interview with Paul Eli and his good wife.
+CK-loanword		42.26	43.15	0.89	Paul?
+CK-loanword		399.619	401.988	2.369	Doctor William... Buchanan?
+CK-loanword		611.271	611.517	0.246	Keeler?
+CK-loanword		755.875	756.423	0.548	Me Keeler.
+CK-loanword		954.932	956.497	1.565	George Q. Cannon, ʻo "My First Mission".
+CK-loanword		1003.3	1004.971	1.671	i Jubilee, ma kēia Jubilee,
+CK-loanword		1069.703	1070.466	0.763	Lily Colburn.
+CK-loanword		1087.556	1088.363	0.807	Frank Woolley mā?
+CK-loanword		1093.522	1094.09	0.568	Ivy?
+CK-loanword		1094.613	1095.374	0.761	Ivy Kekuku?
+CK-loanword		1096.488	1098.091	1.603	ʻO Violet, Violet Meyer.
+CK-loanword		1115.557	1116.258	0.701	ʻO Johnny Broad
+CK-loanword		1118.091	1119.17	1.079	Johnny, John Broad.
+CK-loanword		1132.136	1132.965	0.829	Celestial Room?
+CK-loanword		1149.971	1150.857	0.886	ʻO... ʻo Lund ia, ʻae.
+CK-loanword		1151.15	1151.413	0.263	Anthon...
+CK-loanword		1152.431	1153.192	0.761	Anthon Lund.
+CK-loanword		1157.187	1157.932	0.745	President Grant.
+CK-loanword		1370.822	1371.678	0.856	Sister
+CK-loanword		1373.491	1374.177	0.686	Eli?
+CK-loanword		1654.157	1655.259	1.102	ʻo D... ʻo Duncan?
+CK-loanword		1657.09	1658.022	0.932	ʻŌ, Frank Woolley.
+CK-loanword		1845.261	1845.715	0.454	Jonah?
+CK-loanword		1931.477	1932.102	0.625	Jonah.
+CK-loanword		2048.238	2049.958	1.72	ʻO Fer... ʻo Fernandez
+CK-loanword		2051.091	2051.932	0.841	Abraham Fernandez?
+CK-loanword		2068.863	2069.432	0.569	Mi... Minerva.
+CK-loanword		2075.121	2075.935	0.814	Eddie Fernandez.
+CK-loanword		2118.2	2119.852	1.652	/ʻEma/ for /Emma/
+CK-loanword		2396.65	2397.363	0.713	Iesū Kristo.
+CK-loanword		2429.466	2429.755	0.289	Brother
+CK-loanword		2431.465	2433.17	1.705	A, Rena's, a...
+CK-loanword		2433.181	2434.25	1.069	Ko Rena māmā.
+CK-loanword		2470.483	2471.212	0.729	Kim Fah Chong
+CK-loanword		2501.983	2502.738	0.755	Kim Fah Chong.
+CK-loanword		2550.774	2551.732	0.958	Kim Fah Chong iaʻu,
+CK-loanword		2586.059	2586.727	0.668	J... Kim Fah Chong
+CK-loanword		2603.407	2605.17	1.763	Sister Palony, Minnie,
+CK-loanword		2608.499	2614.329	5.83	[wōa] for /war/
+CK-loanword		2621.22	2622.127	0.907	Abraham Fernandez.
+CK-loanword		2782.636	2783.907	1.271	Reuben ʻŌhai...
+CK-loanword		2786.762	2787.77	1.008	Joseph Moa...
+CK-loanword		2795.444	2796.757	1.313	o Reuben ʻŌhai,
+CK-loanword		2800.125	2800.634	0.509	Ben ʻŌhai.
+CK-loanword		2825.291	2826.977	1.686	Brother John Keawe no Lāʻie.
+CK-loanword		2869.178	2869.738	0.56	Hitchcock.
+CE-loanword	CE	376.127	376.559	0.432	me i...
+CE-loanword	CE	1428.507	1429.024	0.517	cousin,
+CE-loanword	CE	1471.556	1471.75	0.194	Then,
+CE-loanword	CE	1655.92	1656.465	0.545	Woolley.
+CE-loanword	CE	2430.863	2431.454	0.591	He already...
+CE-loanword	CE	2432.681	2433.17	0.489	Yeah.
+CE-loanword	CE	2645.432	2645.915	0.483	And then,
+CE-loanword	CE	2722.695	2723.221	0.526	Rachel
+CE-loanword	CE	3580.195	3580.635	0.44	Freddie
+CK-crosstalk	CK	374.737	375.559	0.822	e he... hele pū
+CK-crosstalk	CK	375.913	376.551	0.638	He... hele pū me...me ʻoia.
+PE-crosstalk	PE	374.797	375.551	0.754	ʻIke pū i kā lākou... 

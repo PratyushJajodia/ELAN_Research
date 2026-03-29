@@ -1,0 +1,2107 @@
+CE-loanword	CE	376.127	376.559	0.432	me i...
+CE-loanword	CE	1428.507	1429.024	0.517	cousin,
+CE-loanword	CE	2430.863	2431.454	0.591	He already...
+CE-loanword	CE	2645.432	2645.915	0.483	And then,
+CE-loanword	CE	2722.695	2723.221	0.526	Rachel
+CE-loanword	CE	3580.195	3580.635	0.440	Freddie
+CE-loanword-crosstalk	CE-loanword-crosstalk	1655.920	1656.390	0.470	<CROSSTALK Woolley. CROSSTALK>
+CE-loanword-crosstalk	CE-loanword-crosstalk	2432.681	2433.170	0.489	<CROSSTALK Yeah. CROSSTALK>
+CE-notes	CE	1463.400	1465.750	2.350	<CROSSTALK CK writes <Waiiula> but sounds like [waileiʻula]. CROSSTALK>
+CE-notes	CE	2768.650	2769.850	1.200	<CROSSTALK Variant [haleleʻi] for /heleleʻi/ CROSSTALK>
+CE-notes	CE	3367.300	3372.850	5.550	<CROSSTALK PEPEKE-UA -- great example of coordinated /ua/ sentences with temporal reading CROSSTALK>
+CE-notes	CE	3392.500	3394.956	2.456	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3403.400	3407.868	4.468	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3410.029	3412.184	2.155	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3416.309	3421.050	4.741	<CROSSTALK Variant [mokua] for /makua/ CROSSTALK>
+CE-notes	CE	3421.900	3425.550	3.650	<CROSSTALK Palatalized variant [tēia] for /kēia/ CROSSTALK>
+CE-notes	CE	3426.015	3428.537	2.522	<CROSSTALK Variant [mokua] for /makua/ CROSSTALK>
+CE-notes	CE	3442.971	3445.950	2.979	<CROSSTALK Variant [keikimahine] for /kaikamahine/; unattested expression/words /kāliuwaʻa ʻawa/ defined by CK as "coconut fiber strainer" CROSSTALK>
+CE-notes	CE	3447.250	3452.450	5.200	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3457.235	3461.140	3.905	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3462.100	3466.600	4.500	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3476.500	3479.950	3.450	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3487.250	3489.463	2.213	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3490.450	3493.650	3.200	<CROSSTALK Palatalized variants [tēia] for /kēia/ CROSSTALK>
+CE-notes	CE	3500.500	3502.050	1.550	<CROSSTALK Palatalized variant [te] for /ke/ CROSSTALK>
+CE-notes	CE	3502.900	3504.850	1.950	<CROSSTALK Variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3506.250	3512.338	6.088	<CROSSTALK Very palatalized /k/ realizations CROSSTALK>
+CE-notes	CE	3516.400	3519.750	3.350	<CROSSTALK Very palatalized /k/ realizations; variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CE-notes	CE	3524.177	3525.522	1.345	<CROSSTALK>
+CE-notes	CE	3525.700	3528.250	2.550	<CROSSTALK Very palatalized /k/ realizations; variant [keikimahine] for /kaikamahine/ CROSSTALK>
+CK	CK	44.442	46.090	1.648	Ma hea ʻoe i hānau ai?
+CK	CK	54.370	55.470	1.100	Hoʻonui aʻe i kou leo.
+CK	CK	67.045	68.230	1.185	ʻO wai nā mākua?
+CK	CK	79.535	80.112	0.577	ʻOia.
+CK	CK	84.581	86.209	1.628	ʻEhia ou, ʻē... ʻē...
+CK	CK	88.256	88.744	0.488	ʻĒ...
+CK	CK	90.080	91.535	1.455	Kou wā ʻōpiopio,
+CK	CK	94.558	100.863	6.305	ma Keʻanae, noho ʻo... ʻoe e noho ai, a ulu aku, a nui aku, ma Keʻanae nō?
+CK	CK	147.784	148.235	0.451	ʻAe.
+CK	CK	155.666	156.509	0.843	ʻOia nō.
+CK	CK	192.412	193.039	0.627	ʻOia.
+CK	CK	204.450	204.780	0.330	ʻOia.
+CK	CK	240.650	242.702	2.052	Kēia... kēia kūkū ʻo Wahapaʻa?
+CK	CK	243.450	244.200	0.750	Kawahapaʻa.
+CK	CK	246.400	250.607	4.207	I ka manawa i... i hele mai ʻo Keoki Pūkuniahi e haʻi ʻōle... e haʻi i ke ʻeuanalio iā lākou ma Pūlehu... CROSSTALK>
+CK	CK	251.771	252.736	0.965	ʻO ia nō ʻo... kekahi ma laila? CROSSTALK>
+CK	CK	256.960	257.513	0.553	ʻOia?
+CK	CK	258.050	270.450	12.400	A, wala... E haʻi mai ʻoe i kāna mea i ʻōlelo ʻia ai, a... pili ana i kēia m... mea... i kēia... malihini, e... e... e kaʻahele ana me... me Keoki Pūkuniahi, ma Pūlehu.
+CK	CK	272.688	275.552	2.864	<CROSSTALK Hele mai ʻo Keoki, a Punike... Pūkuniahi, mai kona hale mai?
+CK	CK	275.750	277.184	1.434	A, ʻike i kēia poʻe e... e... e...
+CK	CK	277.618	279.700	2.082	Kekahi mea e hele pū ana me ia.
+CK	CK	280.934	282.539	1.605	Kekahi mea i ka ʻaʻahu keʻokeʻo.
+CK	CK	292.663	293.045	0.382	ʻOia.
+CK	CK	297.236	297.568	0.332	ʻOia.
+CK	CK	325.900	326.371	0.471	ʻOia?
+CK	CK	329.650	331.221	1.571	Hele pū ana me Keoki Pūkuniahi. CROSSTALK>
+CK	CK	341.600	342.577	0.977	ʻO... ʻo Kawahapaʻa.
+CK	CK	346.150	347.250	1.100	Koʻu wā, a...
+CK	CK	349.057	352.000	2.943	kinohi loa o wau... koʻu komo ʻana i loko o ka ʻekalesia,
+CK	CK	352.250	354.399	2.149	ma Maui nō wau, a hui nō kāua i ka manawa e kūkulu ʻia ana ʻo ka hale pule o Wailuku. CROSSTALK>
+CK	CK	357.307	360.288	2.981	Ke ola ana kēlā manawa, a, kou... kēlā ʻe... kēlā tūtū ou.
+CK	CK	363.600	365.087	1.487	ʻŌ, ʻō, ua hala.
+CK	CK	368.577	369.057	0.480	ʻOia kā?
+CK	CK	370.760	372.387	1.627	ʻIke... ʻike ʻoe i kēia...
+CK	CK	372.949	374.231	1.282	kēia malihini ʻē e...
+CK	CK	375.576	375.932	0.356	mai me... 
+CK	CK	377.135	377.961	0.826	Keoki Pūkuniahi?
+CK	CK	384.605	384.942	0.337	ʻOia.
+CK	CK	387.250	390.260	3.010	A ma hope mai, a hōʻike mai ʻo Keoki Pūkuniahi, ʻo Iesū kēlā.
+CK	CK	390.990	391.798	0.808	ʻO ka haku nō kēlā?
+CK	CK	393.552	394.283	0.731	ʻAe.
+CK	CK	395.050	399.036	3.986	ʻO ia nō ka... ka mea a kona keiki,
+CK	CK	402.029	409.112	7.083	I ʻōlelo mai iaʻu, ka p... ko lā... ko lākou wā liʻiliʻi, haʻi ko lākou makua kāne iā lākou, ua hele pū ʻo ia me Iesū ma Pūlehu. CROSSTALK>
+CK	CK	410.156	411.990	1.834	<CROSSTALK I ʻōlelo mai iaʻu, ka p... ko lā... ko lākou wā liʻiliʻi, haʻi ko lākou makua kāne iā lākou, ua hele pū ʻo ia me Iesū ma Pūlehu.
+CK	CK	413.202	414.702	1.500	Hele pū lāua, walaʻau pū lāua.
+CK	CK	415.477	416.034	0.557	<CROSSTALK Lāua me Iesū.
+CK	CK	427.452	427.980	0.528	ʻOia.
+CK	CK	429.788	430.201	0.413	ʻOia.
+CK	CK	464.499	465.076	0.577	ʻOia?
+CK	CK	473.750	474.356	0.606	ʻOia?
+CK	CK	491.980	493.300	1.320	ʻUmi kūmāwalu kanalima. CROSSTALK>
+CK	CK	527.394	527.817	0.423	ʻOia?
+CK	CK	531.682	532.105	0.423	ʻAe.
+CK	CK	580.036	580.400	0.364	ʻOia.
+CK	CK	597.451	597.980	0.529	ʻOia, ē.
+CK	CK	610.690	611.246	0.556	<CROSSTALK ʻO wai kēlā ʻelemakule,
+CK	CK	612.423	613.452	1.029	Āhā, ʻō.
+CK	CK	620.125	622.057	1.932	Haʻi mai ʻoe i ko lāua hele ʻana i Keʻanae.
+CK	CK	651.374	651.816	0.442	ʻOia.
+CK	CK	653.894	655.191	1.297	Ma kēlā pali ʻo... ʻo... ʻo... CROSSTALK>
+CK	CK	656.884	657.163	0.279	<CROSSTALK Keʻanae mā, ʻo... ʻo...
+CK	CK	657.209	657.488	0.279	ʻAe.
+CK	CK	686.548	687.135	0.587	ʻOia.
+CK	CK	713.028	713.355	0.327	ʻAe.
+CK	CK	720.450	721.163	0.713	ʻOia.
+CK	CK	753.350	754.703	1.353	ʻO... ʻo... ʻo Keoki Pūkuniahi me... me... me k... CROSSTALK>
+CK	CK	775.952	776.465	0.513	ʻOia, ē.
+CK	CK	794.933	796.202	1.269	Ua pōeko ka ʻōlelo?
+CK	CK	820.413	821.105	0.692	I luna o ka lewa?
+CK	CK	822.500	823.231	0.731	ʻOia nō.
+CK	CK	842.614	843.038	0.424	ʻOia.
+CK	CK	853.600	854.413	0.813	Ma Keʻanae?
+CK	CK	858.875	859.154	0.279	ʻOia.
+CK	CK	860.567	862.635	2.068	Pehea ʻo Honomanū? Hele lākou i Honomanū?
+CK	CK	864.183	864.912	0.729	<CROSSTALK Nui ka poʻe o Honomanu. CROSSTALK>
+CK	CK	870.807	871.038	0.231	Hō! CROSSTALK>
+CK	CK	871.827	872.952	1.125	<CROSSTALK Nui nā kānaka kēlā manawa? CROSSTALK>
+CK	CK	883.980	884.423	0.443	ʻOia, ē.
+CK	CK	889.972	890.999	1.027	<CROSSTALK Mākena ke poʻe o... o... o... CROSSTALK>
+CK	CK	892.462	892.806	0.344	<CROSSTALK ma... ke owāwa? CROSSTALK>
+CK	CK	894.250	894.942	0.692	ʻOia nō.
+CK	CK	903.769	904.442	0.673	ʻŌ.
+CK	CK	906.300	906.885	0.585	ʻOia nō.
+CK	CK	912.154	912.673	0.519	ʻAe.
+CK	CK	922.312	922.576	0.264	<CROSSTALK ʻOia nō.
+CK	CK	923.950	924.600	0.650	ʻOia nō.
+CK	CK	924.675	925.388	0.713	Kupanaha nō.
+CK	CK	927.538	927.767	0.229	ʻOia...
+CK	CK	936.700	937.048	0.348	ʻOia.
+CK	CK	944.201	944.538	0.337	ʻOia?
+CK	CK	953.427	954.907	1.480	Heluhelu wau i kēlā, ka puke o
+CK	CK	957.254	958.900	1.646	Hōʻike mai ʻo Keoki Pūkuniahi i
+CK	CK	959.750	961.875	2.125	ka... ka manaʻoʻiʻo o nā Hawaiʻi kēlā manawa.
+CK	CK	962.350	965.510	3.160	Hele lākou, kaulima i nā maʻi, ola wale nō ana nā maʻi.
+CK	CK	966.010	967.163	1.153	Ka poʻe make, hōʻola ʻia.
+CK	CK	968.635	971.009	2.374	Kēia poʻe e... ʻo luna kahiko Hawaiʻi, piha lākou me ka manaʻoʻiʻo. CROSSTALK>
+CK	CK	973.538	975.125	1.587	Hana lākou nā ʻano hana kupaianaha.
+CK	CK	977.700	978.422	0.722	ʻĀ, ʻo... CROSSTALK>
+CK	CK	993.349	993.860	0.511	ʻO wai hou...
+CK	CK	997.327	1000.100	2.773	I ka manawa i hele mai ʻo Keoki Pūkuniahi i ka makahiki
+CK	CK	1001.500	1002.981	1.481	ʻumi kūmāiwa haneli,
+CK	CK	1006.864	1007.114	0.250	I... i laila... i... CROSSTALK>
+CK	CK	1007.794	1010.001	2.207	Kamaʻāina nō ʻoe i kēlā manawa, ua hui ʻoe me ia? CROSSTALK>
+CK	CK	1010.987	1011.783	0.796	<CROSSTALK ʻŌ, ʻaʻole ʻoe i ʻike, ʻē.
+CK	CK	1011.795	1012.922	1.127	ʻŌpiopio loa ʻoe kēlā manawa. CROSSTALK>
+CK	CK	1017.023	1017.297	0.274	ʻOia. CROSSTALK>
+CK	CK	1024.721	1025.001	0.280	ʻŌ, ʻō. CROSSTALK>
+CK	CK	1027.000	1031.284	4.284	A, i ka manawa i kūkulu ʻia ai ka hale laʻa o... o Lāʻie, i laila nō ʻoe?
+CK	CK	1032.966	1033.831	0.865	ʻO ʻoe kekahi mea... CROSSTALK>
+CK	CK	1038.870	1039.070	0.200	ʻOia. CROSSTALK>
+CK	CK	1044.659	1045.955	1.296	Hōʻike mai ʻoe nā inoa o... o... CROSSTALK>
+CK	CK	1054.340	1054.806	0.466	ʻOia.
+CK	CK	1057.375	1058.261	0.886	ʻĀ, ʻā.
+CK	CK	1064.205	1064.800	0.595	ʻO wai?
+CK	CK	1078.340	1078.965	0.625	ʻĀ.
+CK	CK	1083.739	1086.400	2.661	ʻO wai nā... nā poʻe hīmeni mai Lāʻie mai?
+CK	CK	1089.477	1090.113	0.636	ʻO ia kekahi?
+CK	CK	1090.841	1091.693	0.852	A ʻo...
+CK	CK	1101.034	1102.170	1.136	ʻĀ, ʻekolu kēlā.
+CK	CK	1110.250	1111.511	1.261	ʻO Poʻi Kekauoha!
+CK	CK	1113.100	1114.477	1.377	Poʻi Kekauoha, ʻae.
+CK	CK	1116.258	1116.741	0.483	kekahi.
+CK	CK	1120.545	1120.854	0.309	ʻOia? CROSSTALK>
+CK	CK	1124.864	1128.886	4.022	I hea i mālama ʻia ka... kēia hālāwai... hoʻolaʻa?
+CK	CK	1130.398	1131.239	0.841	I luna i ka...
+CK	CK	1137.704	1138.159	0.455	ʻĀ, ʻō.
+CK	CK	1138.937	1139.376	0.439	ʻAe. CROSSTALK>
+CK	CK	1140.079	1140.545	0.466	ʻOia.
+CK	CK	1145.682	1146.022	0.340	ʻAe.
+CK	CK	1151.424	1152.023	0.599	ʻē, ʻē...
+CK	CK	1153.908	1155.683	1.775	<CROSSTALK ʻO ia ke... ʻo ia... ka pelekikena ʻo ia, hoa kūkā kēlā ʻo ia no... CROSSTALK>
+CK	CK	1211.442	1211.976	0.534	ʻĀ ʻoia.
+CK	CK	1222.450	1223.102	0.652	ʻOia.
+CK	CK	1236.033	1236.283	0.250	ʻOia? CROSSTALK>
+CK	CK	1240.715	1241.170	0.455	ʻAe.
+CK	CK	1262.900	1263.352	0.452	ʻOia?
+CK	CK	1271.068	1271.511	0.443	ʻOia nō.
+CK	CK	1281.227	1281.579	0.352	ʻOia hoʻi.
+CK	CK	1284.350	1284.898	0.548	ʻĀ ʻoia.
+CK	CK	1310.147	1310.613	0.466	ʻŌ.
+CK	CK	1348.800	1349.300	0.500	ʻOia?
+CK	CK	1370.408	1370.812	0.404	<CROSSTALK pehea ʻoe e CROSSTALK>
+CK	CK	1374.900	1376.400	1.500	I hea ʻoe i hānau ʻia ai?
+CK	CK	1380.400	1381.600	1.200	Wahi hea o Kauaʻi?
+CK	CK	1383.364	1384.102	0.738	ʻŌ.
+CK	CK	1384.148	1385.200	1.052	ʻO wai nā mākua?
+CK	CK	1391.477	1392.727	1.250	ʻŌ.
+CK	CK	1393.100	1397.045	3.945	I laila ʻoe i... i... i hele ai i ke kula?
+CK	CK	1397.998	1398.283	0.285	<CROSSTALK Haʻi aku.
+CK	CK	1406.420	1406.989	0.569	Pā.
+CK	CK	1407.300	1407.920	0.620	ʻOia?
+CK	CK	1408.950	1413.750	4.800	ʻĀ, a... I Kauaʻi ʻoe e noho ai ā male i ke kāne?
+CK	CK	1433.590	1434.431	0.841	Lanakila Pā, ā?
+CK	CK	1434.840	1435.944	1.104	ʻO ia kekahi luna o ka... CROSSTALK>
+CK	CK	1437.090	1438.522	1.432	I ia manawa, no ka ʻekalesia.
+CK	CK	1439.852	1440.739	0.887	ʻAe.
+CK	CK	1440.761	1441.116	0.355	Hoa hāu...
+CK	CK	1442.611	1443.300	0.689	<CROSSTALK Hoa aloha kēlā noʻu.
+CK	CK	1450.988	1451.705	0.717	ʻŌ.
+CK	CK	1457.943	1458.229	0.286	ʻOia kā? CROSSTALK>
+CK	CK	1462.432	1463.261	0.829	ʻOia hoʻi?
+CK	CK	1468.454	1469.545	1.091	ʻĀ ʻoia.
+CK	CK	1470.600	1471.150	0.550	ʻO wai hou?
+CK	CK	1478.113	1479.136	1.023	ʻĀ ʻoia nō.
+CK	CK	1482.850	1483.372	0.522	ʻĀ...
+CK	CK	1484.300	1488.850	4.550	I ka makahiki hea i hele mai ai ʻoe i... ʻoukou i kēia ʻāina ʻo Hoʻolehua nei?
+CK	CK	1508.511	1509.176	0.665	Kēia ʻāpana ʻāina? CROSSTALK>
+CK	CK	1512.850	1514.950	2.100	Makahiki hea kēlā? ʻIwakālua kūmāhiku?
+CK	CK	1517.000	1518.647	1.647	ʻŌ, iwakālua kūmāiwa, ʻae, ʻae.
+CK	CK	1519.950	1520.341	0.391	Pehea?
+CK	CK	1529.068	1531.410	2.342	A ma ha... mai hea mai ka wai o... o... o ʻoukou i kēlā mau lā? CROSSTALK>
+CK	CK	1531.793	1532.477	0.684	<CROSSTALK A ma ha... mai hea mai ka wai o... o... o ʻoukou i kēlā mau lā?
+CK	CK	1540.425	1540.661	0.236	<CROSSTALK ʻOia hoʻi?
+CK	CK	1543.125	1543.558	0.433	ʻŌ. CROSSTALK>
+CK	CK	1549.875	1550.409	0.534	Wai inu?
+CK	CK	1553.784	1554.568	0.784	ʻOia?
+CK	CK	1568.450	1569.739	1.289	ʻO ia ka noho ʻana.
+CK	CK	1571.851	1572.081	0.230	Aha, na wai... CROSSTALK>
+CK	CK	1573.682	1575.170	1.488	Na wai i kūkulu i kēia hale?
+CK	CK	1589.113	1590.590	1.477	Hana maikaʻi nō kāua i Honolulu.
+CK	CK	1591.623	1592.591	0.968	<CROSSTALK No ka mea, he kamanā koʻu...
+CK	CK	1594.373	1594.750	0.377	<CROSSTALK A, mea kūkulu hale nō hoʻi. CROSSTALK>
+CK	CK	1595.077	1595.443	0.366	<CROSSTALK A, mea kūkulu hale nō hoʻi.
+CK	CK	1606.900	1607.400	0.500	ʻOia?
+CK	CK	1624.700	1628.150	3.450	ʻO ka hapanui o ka poʻe, poʻe no ka ʻekalesia ia n...
+CK	CK	1629.037	1629.382	0.345	<CROSSTALK Iesū Kristo o nā hoa hānau... o nā hōʻano... CROSSTALK>
+CK	CK	1629.834	1630.501	0.667	<CROSSTALK Iesū Kristo o nā hoa hānau... o nā hōʻano... CROSSTALK>
+CK	CK	1630.896	1631.193	0.297	<CROSSTALK Iesū Kristo o nā hoa hānau... o nā hōʻano...
+CK	CK	1632.502	1632.909	0.407	<CROSSTALK O hope nei.
+CK	CK	1645.795	1646.136	0.341	ʻOia.
+CK	CK	1653.784	1654.147	0.363	ʻO wai,
+CK	CK	1659.647	1659.910	0.263	ʻO ia ka... CROSSTALK>
+CK	CK	1663.851	1664.432	0.581	<CROSSTALK ʻO ia nō, ʻae.
+CK	CK	1685.261	1685.636	0.375	ʻOia.
+CK	CK	1713.812	1714.253	0.441	ʻŌ, ʻae.
+CK	CK	1734.101	1734.624	0.523	ʻĀ ʻoia.
+CK	CK	1737.150	1738.500	1.350	ʻOia? Mahalo nō.
+CK	CK	1740.880	1741.350	0.470	<CROSSTALK Kuhihewa kēlā kanaka.
+CK	CK	1754.200	1757.500	3.300	A i... i papekiko ʻia ai, a na wai i papekiko iā ʻoe?
+CK	CK	1768.750	1769.500	0.750	ʻEwalu ʻoe.
+CK	CK	1770.850	1772.477	1.627	Aia i hea kēlā muliwai?
+CK	CK	1773.386	1773.829	0.443	ʻŌ.
+CK	CK	1786.751	1787.148	0.397	ʻAe.
+CK	CK	1801.950	1806.295	4.345	Hōʻike mai ʻoe i ke... e pili ana kona komo ʻana i loko o ka ʻekalesia.
+CK	CK	1816.850	1819.455	2.605	No hea mai kēia kanaka ʻo Kalama? No Kohala mai?
+CK	CK	1826.510	1826.954	0.444	ʻŌ.
+CK	CK	1849.955	1850.432	0.477	ʻŌ.
+CK	CK	1917.670	1917.893	0.223	ʻOia?
+CK	CK	1924.795	1925.055	0.260	ʻOia?
+CK	CK	1929.635	1931.001	1.366	<CROSSTALK ʻOia, he kanaka nui nō kēlā ʻo ia, ʻo Keoni. CROSSTALK>
+CK	CK	1933.284	1934.909	1.625	ʻIke wau nō kēlā k... ʻIke wau i kēlā kanaka.
+CK	CK	1940.726	1941.182	0.456	ʻAe.
+CK	CK	1943.414	1943.970	0.556	Kanaka nui?
+CK	CK	1946.749	1947.591	0.842	<CROSSTALK Kona... kona lauoho, he ʻehu.
+CK	CK	1954.693	1955.132	0.439	Inā ʻoe nānā, he keʻokeʻo aʻe ʻē. CROSSTALK>
+CK	CK	1955.425	1956.013	0.588	<CROSSTALK Inā ʻoe nānā, he keʻokeʻo aʻe ʻē. CROSSTALK>
+CK	CK	1956.765	1958.670	1.905	<CROSSTALK Ma mua paha kēlā manawa, he ʻehu kēlā kanaka.
+CK	CK	1968.700	1969.580	0.880	Pau kēlā pūhō?
+CK	CK	1976.318	1976.830	0.512	ʻOia?
+CK	CK	1982.850	1983.761	0.911	ʻOia.
+CK	CK	1993.863	1996.932	3.069	Lohe au iā ia e haʻiʻōlelo ana i kona wā e hele kaʻahele misiona. CROSSTALK>
+CK	CK	1997.896	2001.898	4.002	<CROSSTALK Nui ka poʻe maʻi. Kā lākou hana wale nō, kaulima, kāhea iā lākou, "E kū hele, kū hele!"
+CK	CK	2003.045	2004.300	1.255	Kū hele kēia poʻe a pau.
+CK	CK	2006.568	2008.413	1.845	Kanaka kaulana ʻo ia ma nā hana... CROSSTALK>
+CK	CK	2009.386	2010.307	0.921	hana...
+CK	CK	2011.783	2012.268	0.485	<CROSSTALK lawelawe! Lawelawe i nā maʻi. CROSSTALK>
+CK	CK	2012.753	2013.261	0.508	<CROSSTALK lawelawe! Lawelawe i nā maʻi.
+CK	CK	2017.170	2017.423	0.253	ʻOia?
+CK	CK	2019.134	2020.365	1.231	<CROSSTALK Ma ka haʻiʻōlelo, a pōeko. CROSSTALK>
+CK	CK	2022.000	2022.353	0.353	Pōeko ka ʻōlelo ʻana. CROSSTALK>
+CK	CK	2022.771	2023.057	0.286	<CROSSTALK Pōeko ka ʻōlelo ʻana.
+CK	CK	2031.558	2032.023	0.465	ʻOia?
+CK	CK	2040.871	2041.350	0.479	<CROSSTALK No ko... ko...
+CK	CK	2041.600	2042.750	1.150	ʻO wai nā...
+CK	CK	2043.550	2048.216	4.666	ʻo wai nā... nā luna... kāhiko o kēlā mau lā?
+CK	CK	2049.967	2050.755	0.788	mā kekahi?
+CK	CK	2061.557	2062.057	0.500	ʻOia.
+CK	CK	2066.670	2068.295	1.625	A, ʻo kona wahine ʻo... ʻo...
+CK	CK	2069.953	2070.385	0.432	ʻO ia.
+CK	CK	2074.589	2075.111	0.522	<CROSSTALK Nā mākua kēlā o
+CK	CK	2077.305	2077.943	0.638	<CROSSTALK I kēia mau lā.
+CK	CK	2082.750	2085.034	2.284	Kēia, aia i loko ʻo ia i ke kanawalu makahiki i kēia manawa.
+CK	CK	2086.238	2086.772	0.534	ʻAe.
+CK	CK	2087.850	2092.450	4.600	ʻO wai hou nā... nā t... a, kamaʻāina, nā poʻe kāhiko o kēlā manawa i ka ʻekalesia?
+CK	CK	2101.200	2102.050	0.850	Kanē mā?
+CK	CK	2107.900	2108.659	0.759	ʻOia.
+CK	CK	2109.465	2110.204	0.739	<CROSSTALK Tauʻia mā.
+CK	CK	2116.487	2117.091	0.604	<CROSSTALK ʻAe.
+CK	CK	2123.000	2123.602	0.602	ʻOia?
+CK	CK	2130.050	2134.102	4.052	Kou nānā ʻana i lā... nā poʻe luna o kēlā manawa, ko... ko lākou ʻano,
+CK	CK	2135.510	2136.511	1.001	<CROSSTALK ma nā māhele...
+CK	CK	2137.300	2140.350	3.050	ma nā māhel... māhele lawelawe... ma nā māhele ʻuhane,
+CK	CK	2141.147	2143.800	2.653	he aha ka like ʻole o ko lākou ʻano manaʻoʻiʻo me ko kākou kēia manawa? Me ka... CROSSTALK>
+CK	CK	2158.420	2158.830	0.410	ʻOia.
+CK	CK	2159.362	2159.603	0.241	ʻOia.
+CK	CK	2170.136	2170.693	0.557	ʻOia.
+CK	CK	2187.750	2191.099	3.349	Kekahi nō, ʻo... ʻo ka poʻe o kēlā manawa,
+CK	CK	2191.693	2194.683	2.990	piha nō ko lākou naʻau me ke aloha i... aloha no kū... kānaka. CROSSTALK>
+CK	CK	2196.692	2197.523	0.831	<CROSSTALK Kalā... kala.
+CK	CK	2197.773	2199.625	1.852	Kala wale lākou i ke kānaka.
+CK	CK	2199.932	2202.092	2.160	Ka lawehala o nā kānaka, ʻaʻole lākou e... CROSSTALK>
+CK	CK	2213.350	2213.880	0.530	<CROSSTALK Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono. CROSSTALK>
+CK	CK	2214.522	2215.797	1.275	<CROSSTALK Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono. CROSSTALK>
+CK	CK	2216.339	2216.988	0.649	<CROSSTALK Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono.
+CK	CK	2217.107	2217.319	0.212	i ka hana a ke Akua. CROSSTALK>
+CK	CK	2217.850	2218.107	0.257	<CROSSTALK i ka hana a ke Akua.
+CK	CK	2236.023	2236.552	0.529	ʻOia.
+CK	CK	2244.203	2245.308	1.105	<CROSSTALK Ua ʻike wau i kēlā wahi i papekiko ʻia ai. CROSSTALK>
+CK	CK	2247.941	2248.170	0.229	<CROSSTALK He kiʻo wai ma laila. ʻAʻole wai i loko o kēlā... CROSSTALK>
+CK	CK	2249.736	2250.136	0.400	<CROSSTALK I... i kēia manawa, ʻaʻole wai. CROSSTALK>
+CK	CK	2250.850	2251.693	0.843	<CROSSTALK Aia nō... aia nō ka... ka lua ma laila. CROSSTALK>
+CK	CK	2265.511	2266.079	0.568	ʻĀ ʻoia?
+CK	CK	2270.214	2272.852	2.638	<CROSSTALK Kamaʻāina ʻoe i kēia kanaka ʻo... ʻo Kealakaʻihonua?
+CK	CK	2279.200	2279.806	0.606	ʻOia?
+CK	CK	2282.758	2285.409	2.651	<CROSSTALK Lohe i kekahi mau... hana mana a lākou i kēlā manawa?
+CK	CK	2286.885	2287.193	0.308	<CROSSTALK Hōʻike mai ʻoe.
+CK	CK	2287.878	2289.159	1.281	<CROSSTALK Kealake...  Kea... Kealakaʻihonua mā?
+CK	CK	2293.647	2294.067	0.420	ʻOia?
+CK	CK	2317.300	2318.177	0.877	ʻOnomea a ʻo... ʻo... I kēlā mau wahi. CROSSTALK>
+CK	CK	2318.606	2319.200	0.594	<CROSSTALK ʻOnomea a ʻo... ʻo... I kēlā mau wahi.
+CK	CK	2321.344	2321.621	0.277	ʻOia?
+CK	CK	2363.715	2364.965	1.250	Piha kēlā muliwa i ka wai.
+CK	CK	2374.590	2375.283	0.693	Piha me ka wai?
+CK	CK	2377.704	2378.181	0.477	ʻOia.
+CK	CK	2411.306	2411.649	0.343	ʻOia? CROSSTALK>
+CK	CK	2417.306	2419.203	1.897	Ua lohe akula nō au i kēlā moʻolelo,
+CK	CK	2421.193	2424.750	3.557	Kēlā wahine o...o... o... ʻO ka wahine o... o Kealoha, i Lanakila.
+CK	CK	2425.350	2427.466	2.116	Poina aku, poina aʻela au i ke inoa o kēia wahine.
+CK	CK	2428.601	2429.458	0.857	ʻO... ʻo
+CK	CK	2429.771	2430.848	1.077	Kealoha o Lanakila.
+CK	CK	2437.238	2437.852	0.614	<CROSSTALK A ʻōlelo mai ʻo ia,
+CK	CK	2438.250	2439.659	1.409	he poʻe ʻano ʻohana nō ʻo ia.
+CK	CK	2439.704	2441.102	1.398	Mākou, ka ʻohana o ia.
+CK	CK	2441.181	2442.784	1.603	Lohe ʻo ia mai ka poʻe kāhiko
+CK	CK	2443.362	2444.907	1.545	pili ana i kēia mea, i kēia moʻolelo.
+CK	CK	2452.851	2453.092	0.241	ʻOia. CROSSTALK>
+CK	CK	2459.814	2461.579	1.765	Māoli ka manaʻoʻiʻo o kēia poʻe.
+CK	CK	2467.750	2470.473	2.723	Lo... ʻōlelo mai ʻo... ʻo... ʻo... ʻo... ʻo
+CK	CK	2471.217	2471.565	0.348	iaʻu.
+CK	CK	2473.550	2474.625	1.075	ʻŌlelo mai ʻo ia iaʻu:
+CK	CK	2475.350	2478.102	2.752	Ma mua, hele wāwae lākou i Lāʻie,
+CK	CK	2478.556	2479.250	0.694	i ka Hui.
+CK	CK	2480.465	2481.078	0.613	A, ʻa...
+CK	CK	2481.350	2485.841	4.491	Lohe ʻoe i kēia moʻolelo, e hiki... hele mai ana kēia... kēia poʻe e... e... e... kamaliʻi wāhine.
+CK	CK	2486.318	2489.761	3.443	Kau ma ka lio, a holo, holo ma luna o ka ʻuapo o Kāneʻohe.
+CK	CK	2490.400	2491.738	1.338	A hopu ʻia lākou e ka mākaʻi.
+CK	CK	2492.600	2494.700	2.100	Hoʻopaʻa aʻe lākou i ka hale paʻahao i kēlā pō.
+CK	CK	2496.147	2498.136	1.989	Na ka mākaʻi nui i hoʻopaʻa aʻela iā lākou.
+CK	CK	2498.261	2501.966	3.705	Kekahi lā aʻe, e hiki mai ʻo... ʻo kēia kanaka ʻo Kealakaʻihonua me
+CK	CK	2503.483	2504.400	0.917	Hiki mai nā luna.
+CK	CK	2505.550	2511.579	6.029	A hele lākou i hale a paʻahao, uku ka... ka uku... hoʻopaʻi.
+CK	CK	2512.352	2514.181	1.829	A hoʻokuʻu maila i kēia poʻe wāhine.
+CK	CK	2514.397	2519.600	5.203	Nui ka nuku o... o kēia kanaka ʻo Kealakaʻihonua i ka mākaʻi nui no kona hana ʻana me kēlā.
+CK	CK	2520.125	2521.897	1.772	ʻŌlelo mai ʻo... ʻo Kealakaʻihonua:
+CK	CK	2522.056	2523.988	1.932	"I loko o kēia hola, kēia hola ʻānō,
+CK	CK	2525.500	2528.750	3.250	kēlā ʻuapo āu e ʻike nei ma... ma kai nei,
+CK	CK	2529.200	2532.602	3.402	pau ana kēlā... kēlā ʻuapo i ka... i... i ka... i ka kai.
+CK	CK	2532.700	2536.200	3.500	E lawe ʻia kēlā ʻuapo i wahi aia i loko o ke kai o... o... o Kāneʻohe.
+CK	CK	2536.550	2537.626	1.076	A ma laila ʻo ia, kēlā ʻuapo e... e noho ana. CROSSTALK>
+CK	CK	2539.150	2540.954	1.804	ʻAʻole hoʻokahi papa e koe ana ma laila."
+CK	CK	2542.897	2544.200	1.303	Ko lākou hele ʻana i Heʻeia,
+CK	CK	2545.704	2546.511	0.807	pule lākou.
+CK	CK	2547.000	2549.716	2.716	Pule kēia ʻelemakule, ʻē, kēia kanaka Kealakaʻihonua.
+CK	CK	2550.272	2550.764	0.492	ʻŌlelo mai
+CK	CK	2551.881	2552.271	0.390	pule.
+CK	CK	2553.550	2555.914	2.364	Noi iā ke Akua e hoʻokō kāna mea i ʻōlelo ai i ka mākaʻi nui. CROSSTALK>
+CK	CK	2557.600	2559.750	2.150	Pau ko lākou pule ʻana, ʻike lākou i kahi...
+CK	CK	2561.784	2562.613	0.829	ao e hele mai ana.
+CK	CK	2562.647	2563.681	1.034	ʻEleʻele kēlā ao.
+CK	CK	2564.150	2567.216	3.066	Hele mai kēlā mea, a hāʻule mai i loko o kēlā wahi o Keaupuka.
+CK	CK	2567.950	2570.509	2.559	Piha kēlā kahawai i ka wai, a hū i luna.
+CK	CK	2571.800	2573.738	1.938	Holo kēlā kahawai i lalo, lawe i kēlā ʻuapo.
+CK	CK	2573.806	2576.829	3.023	Hāpai i kēlā ʻuapo, a lawe i ka... i... i ka kai.
+CK	CK	2577.863	2581.341	3.478	Hoʻokō ʻia ka ʻōlelo i loko o kēlā. ʻAʻole ua, ʻaʻole lā... He lā mālie kēlā.
+CK	CK	2581.511	2583.204	1.693	Ma laila wale nō ka wahi ua.
+CK	CK	2583.800	2584.943	1.143	ʻO ia ka... ʻo ia ka...
+CK	CK	2585.545	2586.055	0.510	ka mea a
+CK	CK	2587.716	2589.026	1.310	No ka mea, ʻo ia ma laila. ʻIke maka ʻo ia. CROSSTALK>
+CK	CK	2592.681	2593.136	0.455	Nui nā manaʻoʻiʻo... CROSSTALK>
+CK	CK	2602.250	2603.322	1.072	ʻŌlelo mai ʻo... ʻo
+CK	CK	2606.200	2607.636	1.436	kēlā lā aku nei...
+CK	CK	2614.931	2618.591	3.660	e hele kēia poʻe Molamona e, a... Kēia poʻe, makaʻu lākou ma hope
+CK	CK	2618.681	2621.212	2.531	kī ʻia lākou pū, hele lākou iā Kealakaʻihonua me
+CK	CK	2622.613	2624.682	2.069	i hoʻopōmaikaʻi iā lākou i ʻole e... e kī ʻia ka... kiʻi i ia pū. CROSSTALK>
+CK	CK	2625.327	2626.300	0.973	<CROSSTALK i hoʻopōmaikaʻi iā lākou i ʻole e... e kī ʻia ka... kiʻi i ia pū.
+CK	CK	2626.750	2627.298	0.548	{ʻakaʻaka} CROSSTALK>
+CK	CK	2628.000	2630.284	2.284	Hōʻakaʻaka nō ka ʻōlelo o kēlā ʻelema... kēlā luahine ma hope. CROSSTALK>
+CK	CK	2630.758	2631.100	0.342	<CROSSTALK Hōʻakaʻaka nō ka ʻōlelo o kēlā ʻelema... kēlā luahine ma hope.
+CK	CK	2632.340	2633.215	0.875	ʻOia...
+CK	CK	2640.942	2641.340	0.398	ʻOia?
+CK	CK	2657.400	2657.766	0.366	Mālia paha. CROSSTALK>
+CK	CK	2659.900	2662.319	2.419	Iā lākou kēia mea o ka ʻoihana kahuna, he mea ʻihiʻihi loa. CROSSTALK>
+CK	CK	2663.700	2664.568	0.868	He lole
+CK	CK	2665.100	2666.556	1.456	ʻihiʻihi kēlā iā lākou iho.
+CK	CK	2667.250	2669.900	2.650	I noho... Me ka kuka wale nō o... a lākou e lawelawe ai
+CK	CK	2670.350	2672.954	2.604	i nā... nā hana lawelawe o ke ʻekalesia.
+CK	CK	2674.256	2675.600	1.344	<CROSSTALK ʻAʻole mea pāʻani kēlā iā lā... iā lākou.
+CK	CK	2677.500	2678.000	0.500	ʻOia...
+CK	CK	2679.978	2680.850	0.872	Ua ʻōlelo mai ʻia
+CK	CK	2681.500	2682.397	0.897	ma mua,
+CK	CK	2683.500	2685.096	1.596	ka poʻe o... o... o Molokaʻi, 
+CK	CK	2685.800	2688.971	3.171	hanohano lākou no ko lākou... pule.
+CK	CK	2689.980	2690.800	0.820	<CROSSTALK Ma... Pule oʻo.
+CK	CK	2691.700	2696.052	4.352	Pule lākou ma luna o ka maiʻa, he kumu maiʻa ʻōpiopio, a
+CK	CK	2696.900	2701.478	4.578	oli a lākou ā ulu kēia maiʻa, a nui, a puka mai ka maiʻa, a ʻai lākou.
+CK	CK	2702.000	2703.809	1.809	ʻO ia ka moʻolelo o Molokaʻi nei.
+CK	CK	2704.050	2706.450	2.400	Kapa ʻia kēia wahi, ʻāina pule oʻo.
+CK	CK	2721.671	2722.044	0.373	<CROSSTALK ʻO wai kēia wahine?
+CK	CK	2724.700	2725.993	1.293	No... i hea?
+CK	CK	2727.459	2727.982	0.523	<CROSSTALK I Molokaʻi nei. CROSSTALK>
+CK	CK	2736.250	2736.706	0.456	ʻOia.
+CK	CK	2747.036	2747.434	0.398	Kilohana.
+CK	CK	2775.100	2776.400	1.300	ʻŌlelo mai ʻo... ʻo...
+CK	CK	2777.200	2778.147	0.947	oʻu...
+CK	CK	2778.400	2780.900	2.500	Hele wau i Kauaʻi i kēlā mau māhina iho nei.
+CK	CK	2781.700	2782.627	0.927	ʻŌlelo mai ʻo
+CK	CK	2785.360	2786.746	1.386	ʻAʻole, ʻōlelo mai ʻo... ʻo
+CK	CK	2789.426	2789.904	0.478	Misiona).
+CK	CK	2790.800	2795.017	4.217	Lohe aku m... mai kona pepeiao mai, mai i ia makuakāne o... o...
+CK	CK	2797.550	2798.662	1.112	Pāpā ʻŌhai.
+CK	CK	2800.653	2802.779	2.126	ʻŌlelo mai, a... ʻōlelo i kēia... ʻōlelo mai 
+CK	CK	2803.000	2806.000	3.000	ʻo ʻŌhai, ua ʻike maoli ʻo ia, me kona maka maoli,
+CK	CK	2806.353	2808.650	2.297	ke pule ʻana a kekahi kanaka o... o Kauaʻi.
+CK	CK	2809.787	2813.800	4.013	Oli ʻo ia ma luna o kēia m... maiʻa liʻiliʻi.
+CK	CK	2814.050	2816.382	2.332	A i ka nui ʻana a kēia maiʻa,
+CK	CK	2817.050	2820.050	3.000	piha me nā lau nui, a puka mai ka maiʻa, ka ʻāhui maiʻa.
+CK	CK	2820.400	2821.875	1.475	Pala ka maiʻa,  a ʻai lākou i ia maiʻa.
+CK	CK	2822.800	2825.281	2.481	A lohe au mai... mai
+CK	CK	2827.550	2831.066	3.516	ʻŌlelo mai ʻo ia i kahi ma... mai... kuku... mai Kona lākou.
+CK	CK	2831.154	2832.529	1.375	A i laila, ʻike lākou.
+CK	CK	2832.595	2833.912	1.317	Hana i kēlā hana ma Kona.
+CK	CK	2835.350	2839.800	4.450	No laila, ke ʻōlelo mai nei ʻoe e hana ana nā Kepanī i kēia hana kupaianaha.   
+CK	CK	2840.200	2841.375	1.175	ʻAʻole ka poʻe Hawaiʻi wale nō.
+CK	CK	2848.044	2848.411	0.367	ʻAe.
+CK	CK	2851.890	2852.946	1.056	Ma he... ma hea ia i...
+CK	CK	2863.379	2864.934	1.555	ʻŌ, ma ʻaneʻi nei i hana ʻia kēlā hana?
+CK	CK	2866.099	2866.309	0.210	ʻOia?
+CK	CK	2868.797	2869.170	0.373	<CROSSTALK Kēia haole ʻo
+CK	CK	2871.484	2871.904	0.420	ʻŌ.
+CK	CK	2873.257	2873.551	0.294	Pena?
+CK	CK	2873.588	2875.050	1.462	Pehea, a paʻi i ka hana kiʻi?
+CK	CK	2875.544	2875.770	0.226	Kēia, aia... CROSSTALK>
+CK	CK	2880.661	2881.293	0.632	ʻŌ.
+CK	CK	2882.765	2882.983	0.218	ʻOia. CROSSTALK>
+CK	CK	2947.728	2948.250	0.522	ʻOia nō.
+CK	CK	2984.721	2985.000	0.279	ʻOia.
+CK	CK	2986.450	2987.243	0.793	ʻOia?
+CK	CK	3002.600	3003.404	0.804	ʻOia?
+CK	CK	3007.100	3007.747	0.647	No Molokaʻi kēia? CROSSTALK>
+CK	CK	3009.007	3009.367	0.360	ʻOia?
+CK	CK	3036.985	3037.210	0.225	ʻŌ, ʻō. CROSSTALK>
+CK	CK	3072.360	3072.750	0.390	Pehea?
+CK	CK	3082.985	3084.794	1.809	ʻIke nō ka inoa o kēia ʻelemakule?
+CK	CK	3085.249	3085.703	0.454	'O wai ka inoa? CROSSTALK>
+CK	CK	3086.950	3087.493	0.543	Kahi?
+CK	CK	3088.514	3089.235	0.721	Kahimakaʻū.
+CK	CK	3089.478	3090.199	0.721	ʻŌ.
+CK	CK	3090.350	3091.990	1.640	No ʻO... Kaunakakai nei kēlā kanaka? CROSSTALK>
+CK	CK	3094.900	3095.298	0.398	ʻŌ, ma uka nei o... o... CROSSTALK>
+CK	CK	3109.110	3110.552	1.442	He aha ka inoa o kou kupuna kāne?
+CK	CK	3111.625	3112.691	1.066	A he aha kāna hana?
+CK	CK	3118.684	3118.953	0.269	ʻOia.
+CK	CK	3143.411	3143.911	0.500	ʻOia hoʻi.
+CK	CK	3154.200	3157.235	3.035	Pēlā me ka... Hōʻike mai ʻoe i kāna m... mau hana mana.
+CK	CK	3164.823	3165.132	0.309	ʻOia.
+CK	CK	3168.900	3169.588	0.688	Make kēlā puaʻa?
+CK	CK	3170.750	3171.978	1.228	Pule wale nō, make ka puaʻa.
+CK	CK	3173.485	3174.497	1.012	ʻAʻole hana ʻia ia pahi, a ha... hou ʻia me ka pahi? CROSSTALK>
+CK	CK	3183.900	3184.493	0.593	ʻOia.
+CK	CK	3186.574	3187.365	0.791	Pule wale nō, a make ka puaʻa. CROSSTALK>
+CK	CK	3189.500	3190.750	1.250	Nui nō ka manaʻoʻiʻo.
+CK	CK	3210.044	3210.352	0.308	ʻOia.
+CK	CK	3234.867	3235.257	0.390	ʻOia.
+CK	CK	3269.544	3270.115	0.571	Auē.
+CK	CK	3277.419	3277.971	0.552	ʻOia...
+CK	CK	3285.009	3285.632	0.623	<CROSSTALK ʻĒ, hele kākou i ka holoholo.
+CK	CK	3288.350	3288.950	0.600	Nē... nē... n... n... nē hele kēia poʻe i ka lawaiʻa, a kāhea ʻoe aku iā lākou, CROSSTALK>
+CK	CK	3289.764	3292.400	2.636	<CROSSTALK Nē... nē... n... n... nē hele kēia poʻe i ka lawaiʻa, a kāhea ʻoe aku iā lākou,
+CK	CK	3292.992	3293.585	0.593	pau. Pau ka lawaiʻa ʻana. CROSSTALK>
+CK	CK	3294.625	3295.140	0.515	Hoʻi.
+CK	CK	3315.250	3315.650	0.400	ʻOia.
+CK	CK	3555.191	3555.600	0.409	Āhē.
+CK	CK	3566.700	3567.228	0.528	ʻOia paha.
+CK-crosstalk	CK-crosstalk	201.910	202.157	0.247	<CROSSTALK ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	250.617	250.921	0.304	<CROSSTALK I ka manawa i... i hele mai ʻo Keoki Pūkuniahi e haʻi ʻōle... e haʻi i ke ʻeuanalio iā lākou ma Pūlehu... CROSSTALK>
+CK-crosstalk	CK-crosstalk	252.746	252.975	0.229	<CROSSTALK ʻO ia nō ʻo... kekahi ma laila? CROSSTALK>
+CK-crosstalk	CK-crosstalk	331.231	331.459	0.228	<CROSSTALK Hele pū ana me Keoki Pūkuniahi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	334.966	335.489	0.523	<CROSSTALK Unuhi... CROSSTALK>
+CK-crosstalk	CK-crosstalk	335.693	336.091	0.398	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	354.409	355.881	1.472	<CROSSTALK ma Maui nō wau, a hui nō kāua i ka manawa e kūkulu ʻia ana ʻo ka hale pule o Wailuku. CROSSTALK>
+CK-crosstalk	CK-crosstalk	360.852	361.318	0.466	<CROSSTALK ʻŌ, ʻō. CROSSTALK>
+CK-crosstalk	CK	374.737	375.559	0.822	<CROSSTALK e he... hele pū CROSSTALK>
+CK-crosstalk	CK	375.913	376.551	0.638	<CROSSTALK He... hele pū me...me ʻoia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	409.122	410.146	1.024	<CROSSTALK I ʻōlelo mai iaʻu, ka p... ko lā... ko lākou wā liʻiliʻi, haʻi ko lākou makua kāne iā lākou, ua hele pū ʻo ia me Iesū ma Pūlehu. CROSSTALK>
+CK-crosstalk	CK-crosstalk	415.188	415.467	0.279	<CROSSTALK Lāua me Iesū. CROSSTALK>
+CK-crosstalk	CK-crosstalk	529.817	530.067	0.250	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	610.308	610.680	0.372	<CROSSTALK ʻO wai kēlā ʻelemakule, CROSSTALK>
+CK-crosstalk	CK-crosstalk	655.855	656.874	1.019	<CROSSTALK Keʻanae mā, ʻo... ʻo... CROSSTALK>
+CK-crosstalk	CK-crosstalk	754.713	755.526	0.813	<CROSSTALK ʻO... ʻo... ʻo Keoki Pūkuniahi me... me... me k... CROSSTALK>
+CK-crosstalk	CK-crosstalk	761.442	761.827	0.385	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	800.423	800.864	0.441	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	863.894	864.173	0.279	<CROSSTALK Nui ka poʻe o Honomanu. CROSSTALK>
+CK-crosstalk	CK-crosstalk	864.922	865.336	0.414	<CROSSTALK Nui ka poʻe o Honomanu. CROSSTALK>
+CK-crosstalk	CK-crosstalk	871.048	871.586	0.538	<CROSSTALK Hō! CROSSTALK>
+CK-crosstalk	CK-crosstalk	880.961	881.384	0.423	<CROSSTALK ʻĀ. CROSSTALK>
+CK-crosstalk	CK-crosstalk	888.336	889.067	0.731	<CROSSTALK Hō! CROSSTALK>
+CK-crosstalk	CK-crosstalk	889.750	889.962	0.212	<CROSSTALK Mākena ke poʻe o... o... o... CROSSTALK>
+CK-crosstalk	CK-crosstalk	891.009	891.356	0.347	<CROSSTALK Mākena ke poʻe o... o... o... CROSSTALK>
+CK-crosstalk	CK-crosstalk	891.668	892.452	0.784	<CROSSTALK ma... ke owāwa? CROSSTALK>
+CK-crosstalk	CK-crosstalk	909.240	909.894	0.654	<CROSSTALK ʻO ka... CROSSTALK>
+CK-crosstalk	CK-crosstalk	910.711	911.144	0.433	<CROSSTALK ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	921.924	922.302	0.378	<CROSSTALK ʻOia nō. CROSSTALK>
+CK-crosstalk	CK-crosstalk	971.019	971.577	0.558	<CROSSTALK Kēia poʻe e... ʻo luna kahiko Hawaiʻi, piha lākou me ka manaʻoʻiʻo. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1005.625	1005.875	0.250	<CROSSTALK kēia... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1007.124	1007.602	0.478	<CROSSTALK I... i laila... i... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1010.704	1010.977	0.273	<CROSSTALK ʻŌ, ʻaʻole ʻoe i ʻike, ʻē. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1015.284	1015.840	0.556	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1025.011	1025.244	0.233	<CROSSTALK ʻŌ, ʻō. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1033.841	1034.260	0.419	<CROSSTALK ʻO ʻoe kekahi mea... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1035.290	1035.705	0.415	<CROSSTALK Kēlā manawa? CROSSTALK>
+CK-crosstalk	CK-crosstalk	1039.080	1039.348	0.268	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1045.965	1046.886	0.921	<CROSSTALK Hōʻike mai ʻoe nā inoa o... o... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1068.976	1069.636	0.660	<CROSSTALK ʻŌ, ʻō, ʻō. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1099.249	1099.863	0.614	<CROSSTALK ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1153.375	1153.898	0.523	<CROSSTALK ʻO ia ke... ʻo ia... ka pelekikena ʻo ia, hoa kūkā kēlā ʻo ia no... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1155.693	1155.897	0.204	<CROSSTALK ʻO ia ke... ʻo ia... ka pelekikena ʻo ia, hoa kūkā kēlā ʻo ia no... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1156.499	1156.988	0.489	<CROSSTALK no... no... no CROSSTALK>
+CK-crosstalk	CK-crosstalk	1240.057	1240.397	0.340	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1308.705	1309.200	0.495	<CROSSTALK Kāhiko. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1314.162	1314.449	0.287	<CROSSTALK ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1397.556	1397.988	0.432	<CROSSTALK Haʻi aku. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1432.307	1432.738	0.431	<CROSSTALK Pā? CROSSTALK>
+CK-crosstalk	CK-crosstalk	1442.136	1442.601	0.465	<CROSSTALK Hoa aloha kēlā noʻu. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1531.420	1531.783	0.363	<CROSSTALK A ma ha... mai hea mai ka wai o... o... o ʻoukou i kēlā mau lā? CROSSTALK>
+CK-crosstalk	CK-crosstalk	1539.551	1540.136	0.585	<CROSSTALK Pahu wai? CROSSTALK>
+CK-crosstalk	CK-crosstalk	1564.625	1565.363	0.738	<CROSSTALK I pahu wai? CROSSTALK>
+CK-crosstalk	CK-crosstalk	1572.091	1572.454	0.363	<CROSSTALK Aha, na wai... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1575.625	1576.034	0.409	<CROSSTALK Nāu nō? CROSSTALK>
+CK-crosstalk	CK-crosstalk	1592.636	1592.976	0.340	<CROSSTALK kou... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1593.806	1594.363	0.557	<CROSSTALK A, mea kūkulu hale nō hoʻi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1594.760	1595.067	0.307	<CROSSTALK A, mea kūkulu hale nō hoʻi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1597.386	1597.795	0.409	<CROSSTALK ʻĀ ʻoia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1628.695	1629.027	0.332	<CROSSTALK Iesū Kristo o nā hoa hānau... o nā hōʻano... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1629.392	1629.824	0.432	<CROSSTALK Iesū Kristo o nā hoa hānau... o nā hōʻano... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1630.511	1630.886	0.375	<CROSSTALK Iesū Kristo o nā hoa hānau... o nā hōʻano... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1632.229	1632.492	0.263	<CROSSTALK O hope nei. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1659.920	1660.261	0.341	<CROSSTALK ʻO ia ka... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1661.704	1662.170	0.466	<CROSSTALK ʻĀ ʻoia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1663.511	1663.841	0.330	<CROSSTALK ʻO ia nō, ʻae. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1708.238	1708.650	0.412	<CROSSTALK ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1740.166	1740.870	0.704	<CROSSTALK Kuhihewa kēlā kanaka. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1831.990	1832.193	0.203	<CROSSTALK Aha. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1929.318	1929.625	0.307	<CROSSTALK ʻOia, he kanaka nui nō kēlā ʻo ia, ʻo Keoni. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1931.011	1931.364	0.353	<CROSSTALK ʻOia, he kanaka nui nō kēlā ʻo ia, ʻo Keoni. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1941.386	1942.057	0.671	<CROSSTALK Kino nō hoʻi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1946.284	1946.739	0.455	<CROSSTALK Kona... kona lauoho, he ʻehu. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1950.851	1951.101	0.250	<CROSSTALK ʻĒ. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1954.159	1954.545	0.386	<CROSSTALK ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1955.142	1955.415	0.273	<CROSSTALK Inā ʻoe nānā, he keʻokeʻo aʻe ʻē. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1956.023	1956.375	0.352	<CROSSTALK Inā ʻoe nānā, he keʻokeʻo aʻe ʻē. CROSSTALK>
+CK-crosstalk	CK-crosstalk	1992.761	1993.318	0.557	<CROSSTALK Ma ka... CROSSTALK>
+CK-crosstalk	CK-crosstalk	1996.942	1997.209	0.267	<CROSSTALK Lohe au iā ia e haʻiʻōlelo ana i kona wā e hele kaʻahele misiona. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2008.423	2008.739	0.316	<CROSSTALK Kanaka kaulana ʻo ia ma nā hana... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2012.278	2012.743	0.465	<CROSSTALK lawelawe! Lawelawe i nā maʻi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2018.658	2019.124	0.466	<CROSSTALK Ma ka haʻiʻōlelo, a pōeko. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2020.375	2021.045	0.670	<CROSSTALK Ma ka haʻiʻōlelo, a pōeko. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2022.363	2022.761	0.398	<CROSSTALK Pōeko ka ʻōlelo ʻana. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2040.259	2040.861	0.602	<CROSSTALK No ko... ko... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2074.227	2074.579	0.352	<CROSSTALK Nā mākua kēlā o CROSSTALK>
+CK-crosstalk	CK-crosstalk	2080.374	2081.216	0.842	<CROSSTALK Aia i kēia nō. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2118.200	2119.852	1.652	<CROSSTALK ʻO Keoki Mana mā? ʻEma? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2135.045	2135.500	0.455	<CROSSTALK ma nā māhele... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2143.810	2145.017	1.207	<CROSSTALK he aha ka like ʻole o ko lākou ʻano manaʻoʻiʻo me ko kākou kēia manawa? Me ka... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2163.068	2164.181	1.113	<CROSSTALK ʻIhiʻihi nā hana. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2196.386	2196.682	0.296	<CROSSTALK Kalā... kala. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2204.147	2205.079	0.932	<CROSSTALK e mālama. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2205.522	2206.450	0.928	<CROSSTALK ʻĒ, kīk.. ʻAe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2212.784	2213.340	0.556	<CROSSTALK Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2213.890	2214.512	0.622	<CROSSTALK Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2215.807	2216.329	0.522	<CROSSTALK Manawaleʻa aʻela lākou i ko lākou manawa me ko lākou pono. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2217.329	2217.840	0.511	<CROSSTALK i ka hana a ke Akua. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2243.761	2244.193	0.432	<CROSSTALK Ua ʻike wau i kēlā wahi i papekiko ʻia ai. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2245.318	2245.806	0.488	<CROSSTALK Ua ʻike wau i kēlā wahi i papekiko ʻia ai. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2246.420	2246.636	0.216	<CROSSTALK He kiʻo wai ma laila. ʻAʻole wai i loko o kēlā... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2246.795	2247.931	1.136	<CROSSTALK He kiʻo wai ma laila. ʻAʻole wai i loko o kēlā... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2248.180	2248.477	0.297	<CROSSTALK He kiʻo wai ma laila. ʻAʻole wai i loko o kēlā... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2249.180	2249.726	0.546	<CROSSTALK I... i kēia manawa, ʻaʻole wai. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2250.146	2250.396	0.250	<CROSSTALK I... i kēia manawa, ʻaʻole wai. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2250.442	2250.840	0.398	<CROSSTALK Aia nō... aia nō ka... ka lua ma laila. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2251.703	2252.215	0.512	<CROSSTALK Aia nō... aia nō ka... ka lua ma laila. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2253.227	2253.897	0.670	<CROSSTALK I ia manawa... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2255.451	2255.760	0.309	<CROSSTALK ʻOia? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2282.248	2282.748	0.500	<CROSSTALK Lohe i kekahi mau... hana mana a lākou i kēlā manawa? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2286.454	2286.875	0.421	<CROSSTALK Hōʻike mai ʻoe. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2287.600	2287.868	0.268	<CROSSTALK Kealake... Kea... Kealakaʻihonua mā? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2318.187	2318.596	0.409	<CROSSTALK ʻOnomea a ʻo... ʻo... I kēlā mau wahi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2338.601	2338.874	0.273	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2411.659	2411.885	0.226	<CROSSTALK ʻOia? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2419.351	2420.237	0.886	<CROSSTALK mai ka poʻe Hawaiʻi. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2436.022	2436.408	0.386	<CROSSTALK ʻĒ. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2436.720	2437.228	0.508	<CROSSTALK A ʻōlelo mai ʻo ia, CROSSTALK>
+CK-crosstalk	CK-crosstalk	2457.687	2458.017	0.330	<CROSSTALK Nui nō nā kanaka. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2458.026	2458.772	0.746	<CROSSTALK Nui nō nā kanaka. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2537.636	2538.509	0.873	<CROSSTALK A ma laila ʻo ia, kēlā ʻuapo e... e noho ana. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2555.924	2556.215	0.291	<CROSSTALK Noi iā ke Akua e hoʻokō kāna mea i ʻōlelo ai i ka mākaʻi nui. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2586.735	2587.463	0.728	<CROSSTALK i ʻōlelo mai iaʻu. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2589.036	2589.245	0.209	<CROSSTALK No ka mea, ʻo ia ma laila. ʻIke maka ʻo ia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2593.146	2593.522	0.376	<CROSSTALK Nui nā manaʻoʻiʻo... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2596.158	2596.435	0.277	<CROSSTALK ʻOia? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2608.499	2614.329	5.830	<CROSSTALK ʻŌlelo mai ʻo ia, ka manawa a e... e kaua ana ʻo ka... kēia wōa, Wilikoki Wōa, kaua o kēia Wilikoki i Honolulu, CROSSTALK>
+CK-crosstalk	CK-crosstalk	2624.692	2625.317	0.625	<CROSSTALK i hoʻopōmaikaʻi iā lākou i ʻole e... e kī ʻia ka... kiʻi i ia pū. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2630.294	2630.748	0.454	<CROSSTALK Hōʻakaʻaka nō ka ʻōlelo o kēlā ʻelema... kēlā luahine ma hope. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2657.776	2658.173	0.397	<CROSSTALK Mālia paha. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2662.329	2662.601	0.272	<CROSSTALK Iā lākou kēia mea o ka ʻoihana kahuna, he mea ʻihiʻihi loa. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2673.757	2674.246	0.489	<CROSSTALK ʻAʻole mea pāʻani kēlā iā lā... iā lākou. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2721.029	2721.661	0.632	<CROSSTALK ʻO wai kēia wahine? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2726.573	2726.933	0.360	<CROSSTALK I... i... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2788.941	2789.257	0.316	<CROSSTALK ʻOia... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2799.331	2799.639	0.308	<CROSSTALK Na wai... CROSSTALK>
+CK-crosstalk	CK-crosstalk	2846.352	2846.654	0.302	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2853.330	2853.904	0.574	<CROSSTALK Ma hea? CROSSTALK>
+CK-crosstalk	CK-crosstalk	2868.560	2868.787	0.227	<CROSSTALK Kēia haole ʻo CROSSTALK>
+CK-crosstalk	CK-crosstalk	2871.000	2871.249	0.249	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	2875.780	2876.102	0.322	<CROSSTALK Kēia, aia... CROSSTALK>
+CK-crosstalk	CK-crosstalk	3007.757	3007.978	0.221	<CROSSTALK No Molokaʻi kēia? CROSSTALK>
+CK-crosstalk	CK-crosstalk	3029.661	3029.933	0.272	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	3038.595	3038.889	0.294	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	3095.308	3095.617	0.309	<CROSSTALK ʻŌ, ma uka nei o... o... CROSSTALK>
+CK-crosstalk	CK-crosstalk	3095.757	3096.375	0.618	<CROSSTALK ʻŌ, ma uka nei o... o... CROSSTALK>
+CK-crosstalk	CK-crosstalk	3097.492	3097.882	0.390	<CROSSTALK ʻOia... CROSSTALK>
+CK-crosstalk	CK-crosstalk	3137.912	3138.331	0.419	<CROSSTALK ʻOia. CROSSTALK>
+CK-crosstalk	CK-crosstalk	3174.507	3176.161	1.654	<CROSSTALK ʻAʻole hana ʻia ia pahi, a ha... hou ʻia me ka pahi? CROSSTALK>
+CK-crosstalk	CK-crosstalk	3179.515	3179.764	0.249	<CROSSTALK ʻOia nō? CROSSTALK>
+CK-crosstalk	CK-crosstalk	3187.375	3187.809	0.434	<CROSSTALK Pule wale nō, a make ka puaʻa. CROSSTALK>
+CK-crosstalk	CK-crosstalk	3275.198	3275.463	0.265	<CROSSTALK ʻOia? CROSSTALK>
+CK-crosstalk	CK-crosstalk	3284.360	3284.999	0.639	<CROSSTALK ʻĒ, hele kākou i ka holoholo. CROSSTALK>
+CK-crosstalk	CK-crosstalk	3288.960	3289.754	0.794	<CROSSTALK Nē... nē... n... n... nē hele kēia poʻe i ka lawaiʻa, a kāhea ʻoe aku iā lākou, CROSSTALK>
+CK-crosstalk	CK-crosstalk	3293.595	3293.948	0.353	<CROSSTALK pau. Pau ka lawaiʻa ʻana. CROSSTALK>
+CK-loanword		1.220	14.980	13.760	This is Clinton Kanahele at the home of Brother and Sister Paul Eli at Hoʻolehua, Molokaʻi, on Saturday night, June twenty-seven, nineteen-seventy.
+CK-loanword		15.410	29.910	14.500	We have just heard the voice of... uh, the singing of Bill Sproat of Kohala, and... {ʻuhū} a, Brother Peter Kauʻs guitar performance and his s... his singing.
+CK-loanword		31.360	39.210	7.850	We will now... {ʻuhū} be favored with an interview with Paul Eli and his good wife.
+CK-loanword		42.260	43.150	0.890	Paul?
+CK-loanword		399.619	401.066	1.447	Doctor William... Buchanan? CROSSTALK>
+CK-loanword		401.577	401.988	0.411	<CROSSTALK Doctor William... Buchanan?
+CK-loanword		611.271	611.517	0.246	Keeler?
+CK-loanword		755.875	756.423	0.548	Me Keeler.
+CK-loanword		954.932	956.497	1.565	George Q. Cannon, ʻo "My First Mission".
+CK-loanword		1003.300	1004.971	1.671	i Jubilee, ma kēia Jubilee,
+CK-loanword		1069.715	1070.466	0.751	<CROSSTALK Lily Colburn.
+CK-loanword		1087.556	1088.363	0.807	Frank Woolley mā?
+CK-loanword		1093.522	1094.090	0.568	Ivy?
+CK-loanword		1096.488	1097.274	0.786	ʻO Violet, Violet Meyer. CROSSTALK>
+CK-loanword		1097.749	1098.091	0.342	<CROSSTALK ʻO Violet, Violet Meyer.
+CK-loanword		1118.635	1119.170	0.535	<CROSSTALK Johnny, John Broad.
+CK-loanword		1132.468	1132.965	0.497	<CROSSTALK Celestial Room?
+CK-loanword		1149.971	1150.831	0.860	ʻO... ʻo Lund ia, ʻae. CROSSTALK>
+CK-loanword		1151.180	1151.413	0.233	<CROSSTALK Anthon...
+CK-loanword		1157.187	1157.932	0.745	President Grant.
+CK-loanword		1370.840	1371.678	0.838	<CROSSTALK Sister
+CK-loanword		1373.491	1374.177	0.686	Eli?
+CK-loanword		1654.157	1654.569	0.412	ʻo D... ʻo Duncan? CROSSTALK>
+CK-loanword		1657.090	1658.022	0.932	ʻŌ, Frank Woolley.
+CK-loanword		1845.261	1845.715	0.454	Jonah?
+CK-loanword		2048.238	2049.958	1.720	ʻO Fer... ʻo Fernandez
+CK-loanword		2051.476	2051.932	0.456	<CROSSTALK Abraham Fernandez?
+CK-loanword		2068.863	2069.432	0.569	Mi... Minerva.
+CK-loanword		2075.121	2075.770	0.649	Eddie Fernandez. CROSSTALK>
+CK-loanword		2429.466	2429.755	0.289	Brother
+CK-loanword		2431.465	2432.671	1.206	A, Rena's, a... CROSSTALK>
+CK-loanword		2433.181	2433.671	0.490	Ko Rena māmā. CROSSTALK>
+CK-loanword		2470.483	2471.212	0.729	Kim Fah Chong
+CK-loanword		2501.983	2502.738	0.755	Kim Fah Chong.
+CK-loanword		2550.774	2551.732	0.958	Kim Fah Chong iaʻu,
+CK-loanword		2586.059	2586.592	0.533	J... Kim Fah Chong CROSSTALK>
+CK-loanword		2603.407	2605.170	1.763	Sister Palony, Minnie,
+CK-loanword		2621.220	2622.127	0.907	Abraham Fernandez.
+CK-loanword		2782.636	2783.907	1.271	Reuben ʻŌhai...
+CK-loanword		2786.762	2787.770	1.008	Joseph Moa...
+CK-loanword		2795.444	2796.757	1.313	o Reuben ʻŌhai,
+CK-loanword		2800.125	2800.634	0.509	Ben ʻŌhai.
+CK-loanword		2825.291	2826.977	1.686	Brother John Keawe no Lāʻie.
+CK-loanword		2869.178	2869.738	0.560	Hitchcock.
+CK-loanword-crosstalk	CK-loanword-crosstalk	401.076	401.567	0.491	<CROSSTALK Doctor William... Buchanan? CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1094.613	1095.374	0.761	<CROSSTALK Ivy Kekuku? CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1097.284	1097.739	0.455	<CROSSTALK ʻO Violet, Violet Meyer. CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1115.557	1116.193	0.636	<CROSSTALK ʻO Johnny Broad CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1118.091	1118.625	0.534	<CROSSTALK Johnny, John Broad. CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1132.136	1132.458	0.322	<CROSSTALK Celestial Room? CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1152.431	1153.192	0.761	<CROSSTALK Anthon Lund. CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1654.579	1655.124	0.545	<CROSSTALK ʻo D... ʻo Duncan? CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	1931.568	1932.102	0.534	<CROSSTALK Jonah. CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	2051.091	2051.466	0.375	<CROSSTALK Abraham Fernandez? CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	2118.200	2119.852	1.652	<CROSSTALK /ʻEma/ for /Emma/ CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	2396.760	2397.328	0.568	<CROSSTALK Iesū Kristo. CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	2432.681	2433.170	0.489	<CROSSTALK A, Rena's, a... CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	2433.681	2434.250	0.569	<CROSSTALK Ko Rena māmā. CROSSTALK>
+CK-loanword-crosstalk	CK-loanword-crosstalk	2608.499	2614.329	5.830	<CROSSTALK [wōa] for /war/ CROSSTALK>
+CK-notes	CK	277.618	279.700	2.082	<CROSSTALK Clear spirantization of medial /k/ in /kekahi/ CROSSTALK>
+CK-notes	CK	280.934	282.539	1.605	<CROSSTALK>
+CK-notes	CK	794.933	796.202	1.269	<CROSSTALK Clear initial stress on first syllable of [pōeko] /poeko/ here; also long vowel? CROSSTALK>
+CK-notes	CK	924.675	925.388	0.713	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+CK-notes	CK	1007.794	1010.034	2.240	<CROSSTALK PEPEKE-UA -- another experiential perfect! CROSSTALK>
+CK-notes	CK	1512.850	1514.950	2.100	<CROSSTALK Good tokens for vocalized /l/ as [w] here CROSSTALK>
+CK-notes	CK	1754.200	1757.500	3.300	<CROSSTALK Variant [bapetiso] for /papekiko/ CROSSTALK>
+CK-notes	CK	1997.761	2001.898	4.137	<CROSSTALK PEPEKE-SVC -- transparent instance of a serial verb construction using /kū/ and the verb /hele/!!! CROSSTALK>
+CK-notes	CK	2003.045	2004.300	1.255	<CROSSTALK PEPEKE-SVC -- CK actually translates this "All these people would rise and walk." Here, an actual associated motional construction. CROSSTALK>
+CK-notes	CK	2077.127	2077.943	0.816	<CROSSTALK Variant [tēia] for /kēia/ -- CK writes <keia> CROSSTALK>
+CK-notes	CK	2109.454	2110.204	0.750	<CROSSTALK Variant pronunciation of the name /Kauliʻa/ (CK writes <Kauliʻa> -- seems like [t] pronunciation for the initial stop and debuccalization of /l/ CROSSTALK>
+CK-notes	CK	2191.693	2194.715	3.022	<CROSSTALK Unsure about second [aloha], maybe check CROSSTALK>
+CK-notes	CK	2197.773	2199.625	1.852	<CROSSTALK PEPEKE-LEXICALIZATION -- bare /kānaka/ without agreeing plural determiner /nā/ CROSSTALK>
+CK-notes	CK	2441.181	2442.784	1.603	<CROSSTALK Could be a [t] variant here in /kāhiko/, hard to hear and formant is lossy CROSSTALK>
+CK-notes	CK	2522.056	2523.988	1.932	<CROSSTALK First /hola/ is pronounced as variant [ʻowa] with vocalized /l/ realization as [w], but CK corrects. CROSSTALK>
+CK-notes	CK	2789.426	2789.904	0.478	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+CK-notes	CK	3288.350	3292.400	4.050	<CROSSTALK PEPEKE-SVC -- unexpected placement of /aku/ with respect to subject and verb; why does /aku/ follow /ʻoe/? CROSSTALK>
+Carrie Eli	CE	1377.295	1379.200	1.905	ʻO wau, hānau ʻia wau i Kauaʻi.
+Carrie Eli	CE	1381.920	1383.091	1.171	I Kalihiwai.
+Carrie Eli	CE	1386.050	1387.600	1.550	Koʻu māmā ʻo Kalipo.
+Carrie Eli	CE	1388.650	1390.466	1.816	Koʻu pāpā ʻo Kila Pā.
+Carrie Eli	CE	1398.750	1400.602	1.852	Hele wau i ke kula i Hāʻena.
+Carrie Eli	CE	1400.864	1403.350	2.486	Hoʻi au no... Hānai ʻia wau e koʻu kupuna wahine.
+Carrie Eli	CE	1404.400	1405.795	1.395	Wahinekeʻōuli Pā.
+Carrie Eli	CE	1414.450	1419.068	4.618	Noho wau i Kauaʻi. Hoʻonaʻauao ʻia wau i laila. ʻAʻole wau i puka i ke kula mai laila.
+Carrie Eli	CE	1419.079	1424.300	5.221	Hoʻi mai wau i Honolulu nei, i Honolulu i ka kula o Kaʻiulani.
+Carrie Eli	CE	1424.450	1426.150	1.700	I laila wau i hoʻonaʻauao ʻia ai.
+Carrie Eli	CE	1426.850	1428.432	1.582	Noho wau me koʻu, a...
+Carrie Eli	CE	1429.424	1431.300	1.876	me... Lanakila.
+Carrie Eli	CE	1432.748	1433.375	0.627	<CROSSTALK Waiʻiula Pā.
+Carrie Eli	CE	1434.465	1434.807	0.342	ʻOia.
+Carrie Eli	CE	1438.545	1439.795	1.250	Koʻu hoa hānau kēlā.
+Carrie Eli	CE	1441.851	1442.126	0.275	I kona... CROSSTALK>
+Carrie Eli	CE	1443.864	1444.534	0.670	ʻOia?
+Carrie Eli	CE	1445.000	1446.450	1.450	Koʻu... kona pāpā,
+Carrie Eli	CE	1447.800	1450.773	2.973	kei... kaikuaʻana no koʻu pāpā.
+Carrie Eli	CE	1451.750	1454.966	3.216	Ma ka makuahine lāua i ʻike ai i ia ka ʻokoʻa, o ka... 
+Carrie Eli	CE	1455.114	1457.841	2.727	ma ka Pāpā. Ma ka Pāpā e... e like ai iā lāua.
+Carrie Eli	CE	1458.374	1459.233	0.859	<CROSSTALK Hoʻokahi pāpā.
+Carrie Eli	CE	1459.852	1460.660	0.808	Ka māmā, ʻelua. CROSSTALK>
+Carrie Eli	CE	1461.533	1462.386	0.853	<CROSSTALK ʻElua māmā.
+Carrie Eli	CE	1463.400	1465.750	2.350	Na ka mama mua, ʻo ia ʻo Waileiʻula.
+Carrie Eli	CE	1466.489	1468.419	1.930	Ka pāpā, ʻo Lanakila Pā.
+Carrie Eli	CE	1471.763	1473.000	1.237	i ka māmā ʻē aʻe e...
+Carrie Eli	CE	1473.500	1477.841	4.341	Ka māmā ʻelua, ʻo ia koʻu kupuna wahine ʻo Wahinekeʻōuli Pā.
+Carrie Eli	CE	2444.919	2445.557	0.638	ʻO ia nō hoʻi CROSSTALK>
+Carrie Eli	CE	2456.261	2456.726	0.465	ʻOia?
+Carrie Eli	CE	2457.261	2457.677	0.416	Ma luna o k... CROSSTALK>
+Carrie Eli	CE	2627.378	2627.639	0.261	<CROSSTALK {ʻakaʻaka}
+Carrie Eli	CE	2636.483	2640.488	4.005	Kekahi mea ʻihiʻihi loa iā lākou, ʻo nā luna ma mua. ʻO ia hoʻi, ko mākou kuka.
+Carrie Eli	CE	2641.431	2644.613	3.182	ʻAʻole lākou, a... kau wale nō ma nā mea a pau.
+Carrie Eli	CE	2645.924	2649.227	3.303	ʻaʻole nō ʻae ʻia e hele ka wahine e kiʻi i ko lākou kuka.
+Carrie Eli	CE	2649.950	2656.545	6.595	Manaʻo lākou, i loko o kēlā kuka, kēlā ʻaʻahu o lākou, aia i laila ka mana o ka ʻoihana kahuna o ko lākou hele ʻana aʻe.
+Carrie Eli	CE	2663.045	2663.500	0.455	ʻAe.
+Carrie Eli	CE	2666.590	2666.931	0.341	ʻAe.
+Carrie Eli	CE	2708.150	2708.600	0.450	ʻAe.
+Carrie Eli	CE	2709.052	2711.662	2.610	A hoʻomaopopo au wau i kēia moʻolelo, he ʻoiaʻiʻo.
+Carrie Eli	CE	2711.890	2715.050	3.160	No ka mea, ʻōlelo mai kēia makuahine iaʻu.
+Carrie Eli	CE	2715.950	2720.831	4.881	ʻO ia kekahi, ma laila i ʻike ʻai ʻo ia i ka... kēia maiʻa i hana mana ʻia ā ulu a ʻai.
+Carrie Eli	CE	2722.191	2722.687	0.496	ʻO ia ʻo
+Carrie Eli	CE	2723.263	2724.184	0.921	Puaʻilihau.
+Carrie Eli	CE	2726.350	2726.563	0.213	No Molokaʻi nei. CROSSTALK>
+Carrie Eli	CE	2726.943	2727.386	0.443	<CROSSTALK No Molokaʻi nei. CROSSTALK>
+Carrie Eli	CE	2728.105	2728.412	0.307	<CROSSTALK ʻAe.
+Carrie Eli	CE	2729.100	2730.434	1.334	And, a...
+Carrie Eli	CE	2730.650	2731.684	1.034	ʻŌlelo mai ʻo ia,
+Carrie Eli	CE	2732.404	2735.904	3.500	ʻaʻole na ka Hawaiʻi i hana, he Kepanī ka mea nāna i hana i kēia hana.
+Carrie Eli	CE	2737.450	2741.100	3.650	Mai Iāpana mai kēia Kepanī. Hele mai ʻo ia ā puni Hawaiʻi nei.
+Carrie Eli	CE	2741.647	2744.985	3.338	A hōʻea ʻo ia i neʻi nei, i... i... i Molokaʻi.
+Carrie Eli	CE	2745.200	2746.963	1.763	Aia ka hale kula o...
+Carrie Eli	CE	2747.441	2748.110	0.669	Kilohana!
+Carrie Eli	CE	2748.550	2750.287	1.737	A i laila i hana ʻia kēia hana.
+Carrie Eli	CE	2751.050	2753.162	2.112	Kiʻi ʻia he maiʻa, he kumu maiʻa.
+Carrie Eli	CE	2753.382	2754.100	0.718	Kanu ʻia.
+Carrie Eli	CE	2754.600	2755.200	0.600	Ulu!
+Carrie Eli	CE	2755.427	2763.235	7.808	Pule kēia Kepanī, ulu kēia maiʻa ā, a hiki i kona nui ʻana, ā puka mai ka pua, ā puka ka ʻōkaʻi hua.
+Carrie Eli	CE	2763.550	2768.150	4.600	A hoʻomaka e hua kēia p... maiʻa ā hiki i kona oʻo ʻana, ā pala.
+Carrie Eli	CE	2768.650	2769.850	1.200	A heleleʻi.
+Carrie Eli	CE	2770.250	2773.125	2.875	A ʻo ka poʻe, ua nui a lehulehu ma laila e ʻike ai.
+Carrie Eli	CE	2773.400	2774.300	0.900	ʻAi i kēia maiʻa.
+Carrie Eli	CE	2841.411	2841.904	0.493	ʻAe.
+Carrie Eli	CE	3300.382	3300.735	0.353	{ʻakaʻaka}
+Carrie Eli	CE	3307.500	3309.600	2.100	Eia ka moʻolelo o koʻu kupuna wahine.
+Carrie Eli	CE	3310.300	3312.132	1.832	Kona inoa ʻo Kaulaokeahi.
+Carrie Eli	CE	3313.125	3314.900	1.775	No Kauaʻi, Waimea.
+Carrie Eli	CE	3316.700	3319.850	3.150	A me koʻu kupuna wahine, me Wahinekeʻōuli Pā.
+Carrie Eli	CE	3320.750	3322.350	1.600	He mau hoa hānau lāua.
+Carrie Eli	CE	3323.338	3325.772	2.434	Kēia mau wāhine, hele i ke kuʻi ʻōpihi.
+Carrie Eli	CE	3326.600	3329.838	3.238	Ko lāua hele ʻana i kahakai, ma Hāʻena,
+Carrie Eli	CE	3331.353	3333.050	1.697	ka pali e nānā ana i Kalalau.
+Carrie Eli	CE	3334.750	3336.250	1.500	Hele ʻana o kēia mau wāhine,
+Carrie Eli	CE	3336.850	3338.750	1.900	koʻu kupuna wahine ʻo Wahinekeʻōuli,
+Carrie Eli	CE	3339.650	3340.600	0.950	ʻau mua ʻo ia.
+Carrie Eli	CE	3341.600	3345.650	4.050	ʻAu a kau ma kahi ʻaoʻao o ka pali, aia ma laila kahi i hele ai e kuʻi ʻōpihi.
+Carrie Eli	CE	3346.300	3349.963	3.663	ʻO kēia makuahine, ʻo... ʻo... hoa hānau o Kaulaokeahi,
+Carrie Eli	CE	3350.029	3352.287	2.258	ʻaʻole ʻo ia i hele pū me kēia hoa hānau.
+Carrie Eli	CE	3352.650	3354.007	1.357	Noho ʻo ia ma hope.
+Carrie Eli	CE	3354.950	3357.300	2.350	Hele ʻana o Wahinekeʻōuli ma kahi ʻaoʻao,
+Carrie Eli	CE	3358.400	3360.800	2.400	kuʻi i kāna ʻōpihi, a lawa, a hoʻi mai ʻo ia.
+Carrie Eli	CE	3361.397	3364.100	2.703	ʻAʻole i ʻauʻau kēia... kē... kē... kēia hoa hānau.
+Carrie Eli	CE	3364.350	3365.650	1.300	ʻO ia hoʻi, ʻo Kaulaokeahi.
+Carrie Eli	CE	3367.300	3372.850	5.550	A manaʻo ana kēia hoa hānau ʻo Wahinekeʻōuli, ua hoʻi o Kaulaokeahi. Ua lawa kāna ʻōpihi, ua hoʻi.
+Carrie Eli	CE	3373.625	3376.074	2.449	Ka... I ka hoʻi ʻana, a hiki i kauhale,
+Carrie Eli	CE	3376.441	3378.150	1.709	ʻaʻole hoʻi ʻo kēia hoa hānau.
+Carrie Eli	CE	3378.441	3380.100	1.659	Ma kēlā manawa, nalowale ʻo ia.
+Carrie Eli	CE	3380.750	3382.300	1.550	Lawe ʻia ʻo ia e ka manō.
+Carrie Eli	CE	3384.000	3386.050	2.050	Kona lawe ʻia ʻana, noho ʻo ia i lalo
+Carrie Eli	CE	3386.450	3387.750	1.300	mau māhina lōʻihi.
+Carrie Eli	CE	3389.200	3391.550	2.350	ʻImi ka makua kāne o Kaulaokeahi.
+Carrie Eli	CE	3392.500	3394.956	2.456	Makemake ʻo ia i kēia keikimahine e hoʻi hou mai.
+Carrie Eli	CE	3395.850	3397.050	1.200	Hele i ka makāula.
+Carrie Eli	CE	3398.000	3399.500	1.500	Na ka makāula i ʻike
+Carrie Eli	CE	3400.600	3401.919	1.319	ka mea e hana ai.
+Carrie Eli	CE	3403.400	3407.868	4.468	Akā naʻe, mālama maikaʻi ʻia kēia keikimahine ma lalo o kēia manō.
+Carrie Eli	CE	3407.890	3409.150	1.260	Nāna i lawe iā ia.
+Carrie Eli	CE	3410.029	3412.184	2.155	Aloha kēia manō i kēia keikimahine.
+Carrie Eli	CE	3412.206	3414.000	1.794	Mālama ʻia ʻo ia ma lalo o kēlā wahi
+Carrie Eli	CE	3414.257	3415.750	1.493	no kekahi mau wā lōʻihi.
+Carrie Eli	CE	3416.309	3421.050	4.741	Akā, ka makua kāne o Kaulaokekahie ʻimi ana, makemake iā ia e hoʻi hou mai.
+Carrie Eli	CE	3421.900	3425.550	3.650	Ka hele ʻana i kēia makāula, ʻike i kēia makāula, ua lawe ʻia e ka manō.
+Carrie Eli	CE	3426.015	3428.537	2.522	A ʻo kēia kāna mea i ʻōlelo aku ai i ka makua kāne:
+Carrie Eli	CE	3429.050	3432.950	3.900	"Hele ʻoe kiʻi i ka puaʻa paʻa ʻeleʻele.
+Carrie Eli	CE	3435.650	3437.550	1.900	Kālua i kēia puaʻa, moʻa.
+Carrie Eli	CE	3438.900	3439.677	0.777	ʻO ka ʻawa,
+Carrie Eli	CE	3440.150	3441.100	0.950	māmā ka ʻawa.
+Carrie Eli	CE	3441.515	3442.574	1.059	Hoʻokomo i loko
+Carrie Eli	CE	3442.971	3445.950	2.979	o ka kāliuwaʻa ʻawa.
+Carrie Eli	CE	3447.250	3452.450	5.200	A lawe kēia puaʻa a me kēia ʻawa i kahi o kēlā keikimahine e... i... i lawe ʻia ai.
+Carrie Eli	CE	3453.600	3457.066	3.466	Ka lawe ʻia ʻana e kēia makua kāne, ʻōlelo ʻia ʻo ia
+Carrie Eli	CE	3457.235	3461.140	3.905	kona lawe ʻana, ʻike ana ʻo ia i kēlā manō hoʻihoʻi mai ana kēia keikimahine.
+Carrie Eli	CE	3462.100	3466.600	4.500	Ma mua o kēia mau mea, hoʻi akula kēia manō, ʻōlelo i kēia keikimahine:
+Carrie Eli	CE	3467.150	3468.550	1.400	"Hoʻihoʻi ana wau iā ʻoe.
+Carrie Eli	CE	3468.800	3470.950	2.150	Ke ʻimi ʻia mai lā ʻoe e kou makua kāne."
+Carrie Eli	CE	3473.450	3475.700	2.250	Aloha kēia mau mea iā lāua iho.
+Carrie Eli	CE	3476.500	3479.950	3.450	Akā naʻe, ʻaʻole hiki i kēia manō ke ʻauʻa i ia keikimahine, no ka mea,
+Carrie Eli	CE	3481.200	3482.368	1.168	ke ʻimi ʻia mai lā.
+Carrie Eli	CE	3483.200	3486.900	3.700	A, he mōhai kēia e hāʻawi ʻia ʻana e kēia manō
+Carrie Eli	CE	3487.250	3489.463	2.213	no ka hoʻihoʻi ʻana mai i kēia keikimahine.
+Carrie Eli	CE	3490.450	3493.650	3.200	Ka lā i lawe ʻia ai kēia... kēia... a, kēia m... kēia puaʻa,
+Carrie Eli	CE	3494.300	3495.757	1.457	kālua, a me kēia
+Carrie Eli	CE	3496.350	3497.350	1.000	kanoa ʻawa,
+Carrie Eli	CE	3498.500	3499.900	1.400	a ʻike lākou i kēia manō.
+Carrie Eli	CE	3500.500	3502.050	1.550	Kau mai ke poʻo i luna.
+Carrie Eli	CE	3502.900	3504.850	1.950	A ua hoʻi maila me kēia keikimahine.
+Carrie Eli	CE	3506.250	3512.338	6.088	And, ʻaʻole hoʻopuka ʻia mai kēia keikimahine, aia a hāʻawi ʻia ʻana o kēia puaʻa a me kēia ʻawa.
+Carrie Eli	CE	3512.368	3514.950	2.582	Ninini ʻia ka ʻawa i loko o ka waha o kēia manō.
+Carrie Eli	CE	3516.400	3519.750	3.350	A hoʻopuka mai kēia keiki... a, kēia manō i kēia keikimahine.
+Carrie Eli	CE	3520.074	3520.632	0.558	Hoʻi mai.
+Carrie Eli	CE	3521.650	3523.900	2.250	Nui ke aloha o kēia mau mea iā lāua iho.
+Carrie Eli	CE	3524.177	3525.522	1.345	Akā naʻe, ʻaʻole hiki.
+Carrie Eli	CE	3525.700	3528.250	2.550	Mālama maikaʻi ʻia kēia keikimahine e kēlā manō.
+Carrie Eli	CE	3530.400	3532.150	1.750	Kona wahi i noho ai ma laila,
+Carrie Eli	CE	3534.100	3535.500	1.400	ulu ke kō,
+Carrie Eli	CE	3535.963	3536.800	0.837	ke kalo,
+Carrie Eli	CE	3537.300	3538.150	0.850	nā mea Hawaiʻi.
+Carrie Eli	CE	3539.650	3542.850	3.200	ʻAʻole hana kēia keikimahine. Ma laila, noho wale no ʻo ia, ʻai.
+Carrie Eli	CE	3543.404	3546.272	2.868	He poʻe ʻokoʻa aku, mea nānā, hoʻoponopono i kāna mau mea ʻai,
+Carrie Eli	CE	3546.309	3547.450	1.141	hana kāna mau mea a pau.
+Carrie Eli	CE	3547.900	3551.890	3.990	Akā, ʻo kēia manō, kona wā e hele ai i waho, lilo ʻo ia i manō.
+Carrie Eli	CE	3551.919	3554.750	2.831	Akā, kona hoʻi ʻana mai, lilo ʻo ia i kanaka.
+Carrie Eli	CE	3555.831	3556.838	1.007	Kino kanaka.
+Carrie Eli	CE	3558.000	3560.950	2.950	Amū... ka hoʻi ʻana mai o kēlā kaikamahine,
+Carrie Eli	CE	3561.900	3563.450	1.550	ʻōlelo ʻo ia i kona moʻolelo.
+Carrie Eli	CE	3564.993	3566.200	1.207	Kona ʻo... o kona ʻohana.
+Carrie Eli	CE	3567.450	3570.000	2.550	And lohe wau i kona moʻolelo mai iā ia mai.
+Carrie Eli	CE	3570.650	3574.184	3.534	Nāna ponoʻī i wala... i walaʻau mai iaʻu kona moʻolelo, no ka mea,
+Carrie Eli	CE	3574.350	3578.700	4.350	hele aku wau me kaʻu kāne, a mamake ana ia e male ʻia ai i kēia ka... kāne, ia
+Carrie Eli	CE	3580.644	3581.390	0.746	Kalihimoku.
+Carrie Eli	CE	3585.450	3586.050	0.600	Kēlā mea...
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	1397.556	1397.988	0.432	<CROSSTALK Hele wau i ka... CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	1432.307	1432.738	0.431	<CROSSTALK Waiʻiula Pā. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	1442.136	1442.601	0.465	<CROSSTALK I kona... CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	1460.670	1461.261	0.591	<CROSSTALK Ka māmā, ʻelua. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	1658.749	1659.067	0.318	<CROSSTALK ʻO ia. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2434.629	2435.606	0.977	<CROSSTALK O Lanakila. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2445.582	2445.861	0.279	<CROSSTALK kā. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2457.687	2458.017	0.330	<CROSSTALK Ma luna o k... CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2462.500	2462.931	0.431	<CROSSTALK ʻOia nō. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2555.924	2556.215	0.291	<CROSSTALK ʻOia. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2586.735	2587.463	0.728	<CROSSTALK {ʻuhū} CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2589.520	2590.003	0.483	<CROSSTALK {ʻuhū} CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2624.692	2625.317	0.625	<CROSSTALK {ʻakaʻaka} CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2630.294	2630.748	0.454	<CROSSTALK {ʻakaʻaka} CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2657.776	2658.173	0.397	<CROSSTALK A... CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2662.329	2662.601	0.272	<CROSSTALK Yeah. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2673.757	2674.246	0.489	<CROSSTALK ʻAʻole. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2721.029	2721.661	0.632	<CROSSTALK {ʻakaʻaka} CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2726.573	2726.933	0.360	<CROSSTALK No Molokaʻi nei. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	2843.375	2843.662	0.287	<CROSSTALK ʻOia. CROSSTALK>
+Carrie Eli-crosstalk	Carrie Eli-crosstalk	3288.960	3289.754	0.794	<CROSSTALK E hele ana ʻoe i... CROSSTALK>
+PE	PE	47.900	52.720	4.820	Hānau ʻia au i ka makahiki kūmāwalu kanawalu kumamāiwa.
+PE	PE	52.760	54.360	1.600	I ka mahina o Malaki.
+PE	PE	55.840	59.600	3.760	Ka mahina o Malaki, lā ʻumi kumamāwalu.
+PE	PE	61.420	63.150	1.730	Ma Keʻanae, i Maui. 
+PE	PE	63.490	65.560	2.070	"Nā pali hāuliuli o nā Koʻolau."
+PE	PE	68.270	78.720	10.450	ʻO nā mākua, ʻo Keamalu koʻu makuahine, a ʻo Eli Kaipo koʻu makua kāne.
+PE	PE	80.370	83.919	3.549	I hānau ʻia nō lākou i laila, i ka ʻa... i Keʻanae.
+PE	PE	100.902	103.647	2.745	A, i Keʻanae wau kahi i noho ai.
+PE	PE	104.651	112.431	7.780	I koʻu wā laha... ʻōpiopio loa, aia ma kahi o ka... a, ʻeiwa makahiki, ʻumi makahiki.
+PE	PE	112.646	118.685	6.039	A, i hoʻomaha ke kula...kula aupuni? A, hoʻihoʻi ʻia au i Hamakuapoko me kuʻu ʻankala.
+PE	PE	119.097	120.449	1.352	Hōʻea i ʻō, ʻo...
+PE	PE	122.137	124.097	1.960	ʻĀ... ʻā... {ʻuhū}
+PE	PE	125.686	128.176	2.490	ʻAʻole... Poina i ka inoa... Kaunahele!
+PE	PE	128.631	130.922	2.291	Hoʻopaʻi Kaunahele, i Hamakuapoko.
+PE	PE	131.255	132.714	1.459	ʻO ia e hana ana me kēlā
+PE	PE	133.202	133.898	0.696	i ia manawa.
+PE	PE	134.471	135.314	0.843	I ke au kahiko.
+PE	PE	137.078	138.412	1.334	Kēlā mau lā.
+PE	PE	138.647	142.275	3.628	A, ala kokoke nō hoʻi ke komo i ke kula, a hōʻea, komo mai i Keʻanae.
+PE	PE	142.666	147.332	4.666	A pēlā wau i mālama ʻia ai ā hiki koʻu nui ʻana...
+PE	PE	148.313	150.882	2.569	Hele i ke kula i Honolulu, i Kamehameha.
+PE	PE	150.989	154.989	4.000	I ka makahiki haneli ʻelima ʻehā koʻu hele ʻana i ke kula i Kamehameha.
+PE	PE	156.725	160.117	3.392	ʻĀ, haneli ʻelima ʻehā, haneli ʻelima ʻelima.
+PE	PE	160.225	161.951	1.726	A make kuʻu kūkū wahine.
+PE	PE	162.245	164.186	1.941	A, ʻaʻohe poʻe o ka hale.
+PE	PE	165.313	175.490	10.177	No laila, a... ʻōlelo ai koʻu... i... koʻu kaikuahine hoʻokama e hoʻi ʻo ia i Honolulu me... me... me Kuʻuana mā.
+PE	PE	175.735	184.039	8.304	Noho ʻo ia i laila, a ʻo wau, noho nō i ka ʻāina, ā hōʻea ʻana mai o ka makahiki ʻumi kūmāiwa me ʻeono.
+PE	PE	185.646	192.391	6.745	No laila, ʻo mākou... ʻEkolu mākou o Keʻanae i wae ʻia e kūkulu i ka hale pule o Pūlehu e kū nei i kēia lā.
+PE	PE	194.705	200.529	5.824	Ka makahiki ʻumi kūmāiwa me ʻeono ā kū ʻana o kēlā hale pule a hiki i kēia lā.
+PE	PE	200.901	201.770	0.869	Ma Pūlehu.
+PE	PE	202.167	203.790	1.623	<CROSSTALK Ka ʻāpana mua o... o ke ʻekalesia,
+PE	PE	204.830	206.910	2.080	i kūkulu ʻia ai ʻo Po... Keoki Pūkuniahi.
+PE	PE	209.190	211.500	2.310	A, ke kū nei kēlā hale pule a hiki i kēia lā.
+PE	PE	212.850	216.020	3.170	A i ka hoʻolaʻa ʻia ʻana o kēlā... kēlā kia pōhaku
+PE	PE	216.210	222.000	5.790	e hoʻomaʻam... e hoʻomanaʻo ana e... i ke kūkulu o... o ka ʻāpana mua aʻe o... o ke ʻekalesia, kūkulu ʻia ma laila.
+PE	PE	222.350	223.490	1.140	ʻĒ, ma Pūlehu.
+PE	PE	224.150	226.620	2.470	A, ʻo kēlā kia pōhaku, ke kū nei i kēia manawa.
+PE	PE	226.660	228.237	1.577	A, ʻo koʻu... kūkū
+PE	PE	228.627	231.607	2.980	e noho ana i Kula i ia manawa, ʻo ia ʻo Kawahapaʻa Kōhāwela.
+PE	PE	231.690	235.400	3.710	ʻO ia ka helu ʻumi kūmamākolu o ka papekiko a Mea... Keoki Pūkuniahi.
+PE	PE	236.600	240.143	3.543	A, aia iaʻu ke kiʻi i kēia manawa o kēia kūkū ʻante oʻu.
+PE	PE	242.809	243.369	0.560	Kawahapaʻa.
+PE	PE	250.931	251.354	0.423	<CROSSTALK Iā lā... Pūlehu.
+PE	PE	251.381	251.763	0.382	Ma Pūlehu.
+PE	PE	252.985	253.197	0.212	<CROSSTALK Ia helu...
+PE	PE	253.276	256.837	3.561	ʻO ia ka helu ʻumi kūmākolu i... papekiko ʻia ai e kēia Pūkuniahi.
+PE	PE	271.600	272.634	1.034	ʻŌ, ʻo ia... ʻumi... CROSSTALK>
+PE	PE	283.150	283.729	0.579	Āhā.
+PE	PE	284.666	288.092	3.426	A hō... hōʻike mai kēia kūkū ʻante,
+PE	PE	288.950	292.579	3.629	i ka manawa āna e unuhi ana i ka Puke a Molamona, i Pūlehu.
+PE	PE	293.092	294.450	1.358	A, aia i lalo o ka owāwa,
+PE	PE	294.600	296.947	2.347	he wahi nō ia a mākou e hele ai e ʻai piku.
+PE	PE	297.593	299.350	1.757	ʻĒ, he māla piku ko lalo ia wahi.
+PE	PE	299.600	301.050	1.450	A, i laila ʻo ia e unuhi ai.
+PE	PE	301.200	302.950	1.750	En, hōʻea ahiahi, a hoʻi maila.
+PE	PE	303.067	304.650	1.583	A ʻike akula i kēia kūkū.
+PE	PE	304.850	307.593	2.743	Kū ihola kēia kūkū e like pū me kēia.
+PE	PE	308.350	310.722	2.372	Hāmāmā aʻela ka... ka... ka mea, ka wāwae.
+PE	PE	311.150	312.950	1.800	A, hoʻomaka akula ia mea.
+PE	PE	313.350	315.450	2.100	ʻIke akula ʻelua o kēia mau mea e hoʻi mai nei.
+PE	PE	316.017	318.170	2.153	Paʻ, kokoke i ka hale, hoʻokahi wale nō.
+PE	PE	318.550	320.350	1.800	A nīnau akula ʻo... ʻo... ʻo ia iā ia lā:
+PE	PE	320.800	322.600	1.800	"ʻĒ, aia i hea aku nei kā i hea kāu hoa?"
+PE	PE	323.397	324.644	1.247	"A, i hoʻi aku nei."
+PE	PE	326.600	329.340	2.740	A, ʻo kēia hoa, ʻo ia nō ʻo ka haku ʻo Iesū.
+PE	PE	331.469	332.180	0.711	<CROSSTALK Keoki Pūkuniahi kēia.
+PE	PE	332.550	334.956	2.406	Ka manawa e unuhi ana ʻo ia i... i ka Puke Molamona ma ka ʻōlelo Hawaiʻi. CROSSTALK>
+PE	PE	337.634	340.918	3.284	A, ʻo ia ka hōʻike a kēia... tūtū ʻante.
+PE	PE	342.680	343.427	0.747	ʻO Kawahapaʻa.
+PE	PE	343.450	344.600	1.150	Kawahapaʻa Kawahawela.
+PE	PE	356.060	356.369	0.309	ʻAe.
+PE	PE	356.716	357.294	0.578	Pololei kēnā.
+PE	PE	360.298	360.842	0.544	No, make ʻo ia i ka makahiki ʻumi kūmāiwa me ʻeiwa. CROSSTALK>
+PE	PE	361.328	363.288	1.960	<CROSSTALK No, make ʻo ia i ka makahiki ʻumi kūmāiwa me ʻeiwa.
+PE	PE	365.471	368.538	3.067	A, ʻo... ʻo ia moʻolelo, aia iaʻu kēlā moʻolelo i kēia manawa.
+PE	PE	369.280	369.788	0.508	He loaʻa...
+PE	PE	369.805	370.576	0.771	ʻO wai iho kēia...
+PE	PE	374.250	374.653	0.403	ʻĒ,
+PE	PE	376.569	377.120	0.551	mai me ʻo ia.
+PE	PE	378.087	380.115	2.028	A kokoke i ka hale, a nalowale.
+PE	PE	380.817	382.365	1.548	A ʻo ia kā lākou i ʻōlelo iho ai.
+PE	PE	382.481	383.961	1.480	"Aia i hea aku nei i hea ʻo kou hoa?"
+PE	PE	384.980	386.731	1.751	"Ua... ua hoʻi aku nei."
+PE	PE	390.278	390.929	0.651	ʻO Iesū nō,
+PE	PE	391.807	392.634	0.827	Ka haku nō kēlā.
+PE	PE	412.135	412.769	0.634	Ma Pūlehu.
+PE	PE	417.307	417.788	0.481	Āhā.
+PE	PE	418.150	419.333	1.183	Lawe au iā... n...
+PE	PE	422.559	423.898	1.339	ʻO ia kā ka mea, ka
+PE	PE	424.466	427.327	2.861	hoʻi o ko kākou ʻekalesia i Wi... Wailuku i ia manawa.
+PE	PE	428.019	429.346	1.327	ʻAʻole ʻo ia i ʻike i kēia wahi.
+PE	PE	430.231	432.423	2.192	A, i kēlā kakahiaka nui, pau nō hoʻi ka hui.
+PE	PE	432.600	434.587	1.987	A e hoʻi mai ana, hele mai ʻo ia a walaʻau iaʻu:
+PE	PE	434.673	435.115	0.442	"ʻĒ,
+PE	PE	435.450	437.450	2.000	hoʻolohe au i kāu haʻi ʻōlelo i nehinei.
+PE	PE	438.009	438.461	0.452	Ka w...
+PE	PE	439.000	442.029	3.029	kēlā wahi ʻo... ʻo... o Keoki Pūkuniahi i kū nō, ua kamaʻāina ʻoe?"
+PE	PE	442.154	444.836	2.682	A, "ʻAe, i laila wau kahi i noho ai i koʻu wā ʻōpiopio loa."
+PE	PE	445.850	447.667	1.817	"Inā pēlā, hele lawe ʻoe iaʻu i uka i laila."
+PE	PE	448.450	456.452	8.002	Lawe wau iā ia a hōʻea, e hōʻikeʻike ko mākou wahi e noho ana, kahi e noho ana ʻo kēia kūkū Kawahapaʻa me kāna keikimahine, a...
+PE	PE	456.798	458.038	1.240	nā ʻohana like ʻole.
+PE	PE	458.200	462.350	4.150	A, ka ʻike ʻana aʻe iā Keoki Pūkuniahi e hoʻi mai nei me kēia hoa.
+PE	PE	462.625	464.231	1.606	ʻO wai kona kōkoʻolua?
+PE	PE	465.125	465.762	0.637	A nīnau:
+PE	PE	465.810	467.488	1.678	Aia kā nā... i hea kou kōkoʻolua?
+PE	PE	467.512	469.875	2.363	Ua ʻike aku nei mākou e hōʻea mai ana nō ʻelua ʻolua.
+PE	PE	469.980	471.730	1.750	A, eia kā, hoʻokahi wale nō ʻoe.
+PE	PE	472.667	473.649	0.982	Hoʻi aku nei.
+PE	PE	474.962	479.423	4.461	Now, kēlā nā mea i... i hana ʻia i laila, i ʻike maka ʻia.
+PE	PE	480.067	485.261	5.194	A, ma Lahaina, i kona pae ʻana i Lahaina, mai Honolulu aku.
+PE	PE	485.693	488.178	2.485	I ka maha... i kēlā māhina o Nowe... o Mea,
+PE	PE	489.608	491.015	1.407	ko lākou pae ʻana mai.
+PE	PE	493.450	494.081	0.631	kanalima.
+PE	PE	496.068	497.080	1.012	hōʻea mai lākou.
+PE	PE	498.050	500.827	2.777	A pae, a hoʻomaka lākou e kūkākūkā.
+PE	PE	501.150	502.846	1.696	I hea lākou e kūkākūkā ai?
+PE	PE	503.000	506.740	3.740	A ua heluhelu wau i kēlā moʻolelo i Loko Paʻakai.
+PE	PE	507.150	511.577	4.427	Ko lākou pae ʻana mai, hola ʻumi o kēlā kakahiaka nui, pae lākou i ka ʻāina.
+PE	PE	512.150	513.337	1.187	A hoʻomaka lākou e piʻi.
+PE	PE	513.432	517.976	4.544	Uhai lākou ma ka owāwa, o ka... e kahe mai nei ka wai i kēlā muliwai ʻo...
+PE	PE	519.650	523.731	4.081	A uhai lākou ā hōʻea mai nei lākou i kahi ʻauʻau o nā aliʻi.
+PE	PE	524.250	526.096	1.846	ʻO ke aliʻi, ʻAlekoki.
+PE	PE	526.450	527.100	0.650	ʻElua wahi.
+PE	PE	527.846	529.200	1.354	ʻO ʻAlekoki me Kāpena.
+PE	PE	530.077	531.673	1.596	<CROSSTALK ʻO ia nā wahi ʻauʻau o nā aliʻi i ia manawa.
+PE	PE	532.423	538.115	5.692	A, ʻauʻau lākou a pau, a hoʻomaka lākou e piʻi i luna o kekahi puʻu.
+PE	PE	538.837	542.400	3.563	A, ʻumi lākou. ʻUmi pōhaku, hoʻokahi pōhaku i ka mea hoʻokahi.
+PE	PE	543.260	546.375	3.115	A, hana ʻia i kuahu i luna o kēia puʻu.
+PE	PE	547.452	549.817	2.365	A hoʻomaka lākou e nonoi i ke Akua.
+PE	PE	550.760	555.962	5.202	Mahalo aku, a haʻi i kēia ʻeuanalio i nā kānaka o ko lākou misiona o ka hōʻea ʻana mai.
+PE	PE	557.510	572.346	14.836	Ka mea ʻāpiki, ma ka wae ʻana o ka pelekikena o... o kēia hui... a, mikionali o ka hoʻomana o Iesū o nā lā i hope nei...
+PE	PE	572.971	573.509	0.538	Āhā....
+PE	PE	575.136	579.600	4.464	wae aku nei iā Keoki Pūkuniahi, ʻo... ʻo ia ka... ke keiki ʻōpiopio loa o kēia ʻāuna.
+PE	PE	581.536	581.833	0.297	A,
+PE	PE	583.350	587.500	4.150	kekahi ʻelemakule i loko ona, o kēia hoʻāuna, hele ʻo ia ma kekahi kihi.
+PE	PE	588.106	588.700	0.594	A pule.
+PE	PE	589.650	597.423	7.773	Pule ʻo ia i ke Akua e koho mai i kēia keiki ʻōpiopio, ʻo ia ʻo kona kōkoʻolua, e hele ai i ka... i ia mikiona, ma kahi e wae ʻia ana, a ināhea lā.
+PE	PE	599.385	607.394	8.009	A i ka pau ʻana o ka hana pule, a koho ʻia kēia keiki ʻōpio e hele ʻo ia i Maui, kona mokuʻāina ia e haʻi ai i ke ʻeuanalio.
+PE	PE	607.800	610.131	2.331	A koho ʻo ia i kēia ʻelemakule i hele ʻia, a pule,
+PE	PE	613.550	617.250	3.700	Pule ʻo ia i ke Akua, e... eia, wae mai nei ia keiki ʻōpio iā ia.
+PE	PE	617.800	620.087	2.287	ʻO ia kona kōkoʻolua e hele like ai lāua i ka mikiona.
+PE	PE	622.250	627.667	5.417	A, i ka manawa aʻe i... i kūkulu ʻia ai ke ʻekalesia i Pūlehu, i ia manawa,
+PE	PE	628.774	630.524	1.750	ʻumi kūmākolu lālā.
+PE	PE	631.150	631.702	0.552	ʻAe.
+PE	PE	632.200	634.167	1.967	A, hoʻouna aku nei...
+PE	PE	635.536	640.279	4.743	a, kekahi o... o nā ʻalele o nā Koʻolau i laila.
+PE	PE	640.930	642.625	1.695	Hoʻoun... hoʻouna ʻia aku nei i Koʻolau.
+PE	PE	642.702	645.942	3.240	"ʻĒ, hōʻea aku ʻoe, e hoʻi ʻoe, a haʻi aku
+PE	PE	646.346	648.800	2.454	aia i kekahi manawa e hōʻea aku ai nā mikiona,
+PE	PE	649.550	650.683	1.133	i... i... i Koʻolau,
+PE	PE	651.942	653.683	1.741	a hoʻomākaukau mai ʻoe... ʻo... ʻoukou."
+PE	PE	655.288	655.557	0.269	<CROSSTALK ʻOia.
+PE	PE	657.558	658.750	1.192	I Keʻa... i lalo o Keʻanae.
+PE	PE	659.558	660.922	1.364	A, a... ʻa...
+PE	PE	661.721	664.413	2.692	ʻae mai nei kēia... kēia ʻalele.
+PE	PE	664.650	667.856	3.206	I ka hōʻea ʻana aku nei o kēia ʻalele, hahaʻi aku nei i... i ka poʻe o Keʻanae:
+PE	PE	668.100	669.904	1.804	A, eia ka ʻōlelo o ka poʻe i Keʻanae:
+PE	PE	669.952	672.131	2.179	"Inā pēlā, e kūkulu kākou i kuahu."
+PE	PE	673.596	676.225	2.629	ʻO kēia kuahu aʻu i ʻike maka maoli.... ʻike ai,
+PE	PE	676.250	677.500	1.250	ʻaʻole au i manaʻo ʻē
+PE	PE	678.200	682.952	4.752	ʻo kahi kēia i haʻiʻōlelo ai ʻo Keoki Pūkuniahi, in ʻen, na... na kēia poʻe kāhiko i walaʻau mai ma hope:
+PE	PE	683.106	685.000	1.894	"He... he wahi... a...
+PE	PE	685.250	686.394	1.144	kamahaʻo loa kēia wahi."
+PE	PE	688.300	690.904	2.604	ʻAʻole i ʻōlelo mai ai he aha lā nā mea kamahaʻo.
+PE	PE	691.144	692.900	1.756	A, eia nā mea i hana ʻia.
+PE	PE	694.150	698.240	4.090	Ka manawa i kuahu mai ai... e... kua... kuahau mai ai ka...
+PE	PE	699.202	701.850	2.648	ka konohiki o ka ʻāina, iā lākou:
+PE	PE	702.200	703.798	1.598	"He ʻeuanalio hou e hōʻea mai ana.
+PE	PE	704.250	706.010	1.760	Nā mikiona e hoʻo... hōʻea mai ana."
+PE	PE	706.202	707.500	1.298	A hoʻomaka lākou e kū.
+PE	PE	709.000	711.202	2.202	Pili, pili, pili ā, a hōʻea i kahawai,
+PE	PE	711.600	712.650	1.050	kahawai o Waiahaole.
+PE	PE	713.413	716.750	3.337	A mai laila mai ka pōhaku e ha... hali... halihali mai ai, a...
+PE	PE	716.950	720.423	3.473	kūkulu i kēia aku, ma kahi o ka ʻumi kapuaʻi kūea.
+PE	PE	722.150	724.308	2.158	ʻĀ, a... a kū.
+PE	PE	724.650	727.077	2.427	Lawe ʻia mai nei ka pōhaku ā, a paʻa aku.
+PE	PE	727.298	729.200	1.902	A aia ka ʻōlelo a... a kēia konohiki:
+PE	PE	729.750	732.350	2.600	"ʻĀ, aia a hoʻi a hōʻea mai nā misiona,
+PE	PE	733.050	734.700	1.650	hele mai ʻoukou me ko ʻoukou moena.
+PE	PE	734.942	736.510	1.568	A hāliʻi i luna o ka lepo.
+PE	PE	736.800	738.400	1.600	A nohonoho hoʻi kākou i lalo o ka honua.
+PE	PE	738.625	741.900	3.275	A hoʻihoʻi aku nā kauā a ke Akua i luna o kēia kahua,
+PE	PE	742.038	744.317	2.279	a haʻi mai i... i ke ʻeuanalio."
+PE	PE	745.346	748.067	2.721	A pēlā i haʻi ʻia ai iā lākou i nā kānaka.
+PE	PE	748.596	752.404	3.808	A hele a ahiahi, ʻōʻili mai nei ua misiona nei, nā misiona.
+PE	PE	756.635	759.029	2.394	A ʻōʻili mai nā misiona a me kekahi...
+PE	PE	759.350	761.432	2.082	He... he... poʻe ukali i hele like me lākou mai Kula mai. CROSSTALK>
+PE	PE	761.837	762.154	0.317	<CROSSTALK He... he... poʻe ukali i hele like me lākou mai Kula mai.
+PE	PE	763.077	765.269	2.192	A, i... Hoʻomaka lākou i kēia hālāwai.
+PE	PE	766.231	767.827	1.596	Ua ʻau i ka lā i kēlā manawa.
+PE	PE	768.500	770.150	1.650	Ka manawa i hoʻomaka ai kēia hālāwai,
+PE	PE	771.788	773.893	2.105	ʻaʻole pā ka wāwae o Keoki Pūkuniahi.
+PE	PE	773.933	775.913	1.980	Hoʻi aku nei hoʻi lāua i luna, a noho i luna!
+PE	PE	776.567	778.990	2.423	A kū hoʻi ʻo ia i luna a haʻiʻōlelo nai.
+PE	PE	779.413	789.096	9.683	A ua ʻōlelo ʻia ʻo Keoki Pūkuniahi, ʻelua wale nō pule ma Maui, ʻo ia ka mea i loaʻa nā ʻōlelo... nā ʻōuli kupanaha.
+PE	PE	789.827	794.644	4.817	ʻO ka haʻi ʻana i... i... i kā kākou ʻōlelo makuahine i nā kānaka o... o ka ʻāina.
+PE	PE	796.250	797.231	0.981	Pōeko.
+PE	PE	798.100	799.150	1.050	ʻElua pule wale nō.
+PE	PE	799.664	800.077	0.413	ʻAe.
+PE	PE	800.874	801.900	1.026	<CROSSTALK Loaʻa iā ia kēia haʻawina.
+PE	PE	802.558	805.856	3.298	o ka hōʻike ʻana aʻe i... i ke ʻeuanalio ma kā kākou ʻōlelo makuahine.
+PE	PE	806.567	807.385	0.818	A, noʻo...
+PE	PE	807.702	810.350	2.648	ʻĀ, eia ka mea a lākou i ʻike maka ai.
+PE	PE	811.450	813.350	1.900	Keo... I ka manawa e kū mai ai kēia...
+PE	PE	813.550	818.688	5.138	kauā a ke Akua e hōʻike ai... e haʻi ai i ke ʻeuanalio, ʻaʻohe pā ka wāwae.
+PE	PE	818.700	820.325	1.625	Aia aʻela nō ʻo ia i luna, kahi e kū ai.
+PE	PE	821.163	822.192	1.029	I luna o ka lewa!
+PE	PE	823.350	824.740	1.390	A ha... ʻōlelo nā kānaka:
+PE	PE	825.374	827.961	2.587	"Eia maoli ke kanaka o ke Akua, ʻaʻole hoʻi ʻo lākou ala!
+PE	PE	828.066	829.768	1.702	Kuhi aku nei i ke Kalawina, a i ke Kakōlika... CROSSTALK>
+PE	PE	830.419	831.394	0.975	ʻAʻole ʻo lākou.
+PE	PE	831.519	833.615	2.096	Kēia ke kala...kanaka o ke Akua!
+PE	PE	833.750	834.490	0.740	Aia i luna.
+PE	PE	834.518	836.230	1.712	He hōʻike kēia iā kākou, aia."
+PE	PE	837.000	839.288	2.288	I loko o kēlā mau māhina ʻelua me ka hapa,
+PE	PE	839.702	840.500	0.798	a ʻApelila,
+PE	PE	841.150	842.529	1.379	kēia ka māhina o Pepeluali.
+PE	PE	843.250	844.971	1.721	o ka makahiki kanalima kūmākahi.
+PE	PE	845.600	849.000	3.400	Mai Pepeluali ā ʻApelila, ʻelua māhina me ka ha
+PE	PE	850.050	852.481	2.431	ʻelua haneli poʻe i komo ai i ke ʻekalesia,
+PE	PE	852.800	853.567	0.767	kēlā mau māhina.
+PE	PE	854.448	855.093	0.645	Ma Keʻanae.
+PE	PE	855.600	858.850	3.250	Keʻanae, Waianu, Nāʻaʻailua, Honomanū.
+PE	PE	859.183	859.850	0.667	A Wailua.
+PE	PE	862.779	863.884	1.105	ʻO... ʻo ia mau wahi like ʻole... CROSSTALK>
+PE	PE	865.461	866.345	0.884	Ma hope mai,
+PE	PE	866.567	868.885	2.318	a ʻōlelo ʻia iho ka poʻe i... i... o Honomanū,
+PE	PE	869.009	870.701	1.692	ʻehe... ʻekolu haneli i komo ai i loko...
+PE	PE	873.164	873.750	0.586	<CROSSTALK I ia manawa!
+PE	PE	873.951	876.124	2.173	Ēhē! Iā kākou e noho ana, auē!
+PE	PE	876.192	880.951	4.759	ʻEʻole... i... Ma kahi wale nō, no ka mea, e... he wahi ʻewalu paha? ʻohana, a, so... {ʻakaʻaka} CROSSTALK>
+PE	PE	881.613	883.907	2.294	ʻO... ʻo ia manawa, kēlā mau lā.
+PE	PE	884.452	885.682	1.230	ʻEwalu wale nō wahi ʻohana.
+PE	PE	885.846	886.700	0.854	Kēia... {ʻakaʻaka}
+PE	PE	887.364	888.326	0.962	ʻEkolu haneli ka poʻe i komo ai i ke ʻekalesia. CROSSTALK>
+PE	PE	889.077	889.740	0.663	<CROSSTALK ʻEkolu haneli ka poʻe i komo ai i ke ʻekalesia. CROSSTALK>
+PE	PE	891.366	891.658	0.292	<CROSSTALK Nui ka poʻe o ia, o ʻō. CROSSTALK>
+PE	PE	892.832	893.538	0.706	<CROSSTALK Kēlā owāwa!
+PE	PE	895.100	895.800	0.700	A...
+PE	PE	896.288	900.134	3.846	A kēlā ka moʻolelo o ka hoʻomaka ʻana o Keoki Pūkuniahi, a ʻike mālie...
+PE	PE	900.548	902.058	1.510	I uk... Aia aʻela ka wāwae i luna!
+PE	PE	902.125	903.394	1.269	Ua ʻike au i kēlā kahua.
+PE	PE	904.462	906.077	1.615	ʻIke wau i kēlā kahua pōhaku.
+PE	PE	907.400	909.230	1.830	Kēlā ʻiliʻili ʻo... ʻo Mea, ʻo Waiahole, a ua nemonemo kēlā eia o ka kahawai. CROSSTALK>
+PE	PE	909.904	910.701	0.797	<CROSSTALK Kēlā ʻiliʻili ʻo... ʻo Mea, ʻo Waiahole, a ua nemonemo kēlā eia o ka kahawai. CROSSTALK>
+PE	PE	911.154	911.856	0.702	<CROSSTALK Kēlā ʻiliʻili ʻo... ʻo Mea, ʻo Waiahole, a ua nemonemo kēlā eia o ka kahawai.
+PE	PE	914.400	917.850	3.450	Halihali ʻia maila a kū laina nā poʻe kānaka ā, a pili i ka kahawai.
+PE	PE	918.200	919.577	1.377	Aia ma kahi o ka...
+PE	PE	919.962	921.817	1.855	a... hapahā mile paha?
+PE	PE	925.950	927.050	1.100	Kupanaha ia mau lā.
+PE	PE	927.788	932.115	4.327	ʻAe, a ʻo ia kā lākou: "ʻAe, ke kanaka kēia o ke Akua, nā kānaka kēia o ke Akua.
+PE	PE	932.240	934.327	2.087	e hōʻike mai nei iā kākou ke ʻeuanalio o ke Akua.
+PE	PE	934.413	935.451	1.038	ʻAʻole lākou ala.
+PE	PE	935.850	936.300	0.450	Aia."
+PE	PE	937.058	939.606	2.548	"ʻO wai kekahi kanaka i... i luna o ka lewa e kū aʻe ai ia
+PE	PE	939.634	940.509	0.875	ʻaʻole luhi.
+PE	PE	940.650	944.019	3.369	Hoʻoluhi iā kākou i ke hele, a hāpai mai i kēia pōhaku no kēia mau ka...
+PE	PE	944.558	945.300	0.742	e mea...
+PE	PE	945.600	948.125	2.525	e... e haʻi mai hoʻi i ke ʻeuanalio iā kākou.
+PE	PE	948.350	952.433	4.083	Eia naʻe, ʻō! {ʻakaʻaka} ʻAʻohe pā iho ka wāwae, aia aʻela ka wāwae i luna kahi kau ai,
+PE	PE	952.624	953.336	0.712	kahi e kū ai."
+PE	PE	956.519	957.212	0.693	Ia, ʻike paha.
+PE	PE	965.519	966.000	0.481	Ola aku ia.
+PE	PE	967.173	968.009	0.836	Hōʻola ʻia.
+PE	PE	971.587	972.394	0.807	<CROSSTALK Piha ka manaʻoʻiʻo.
+PE	PE	972.696	973.525	0.829	Pololei kēnā.
+PE	PE	975.173	975.625	0.452	Yeah.
+PE	PE	975.650	977.125	1.475	Hana kupanaha.
+PE	PE	978.462	978.884	0.422	<CROSSTALK {ʻuhū}
+PE	PE	978.923	986.942	8.019	ʻO kēia ihola kekahi o nā haʻawina a ia, i ia manawa, i hōʻike ʻia ma ka moʻolelo.
+PE	PE	988.100	989.404	1.304	A lohe nā kānaka,
+PE	PE	989.413	990.788	1.375	a ʻo ia koʻu i lohe ai
+PE	PE	991.077	992.712	1.635	i ko lākou moʻolelo o ia mau lā.
+PE	PE	995.200	997.308	2.108	Pili pū mai nō nā ʻōuli kupanaha me lākou.
+PE	PE	1005.173	1005.615	0.442	ʻĀ, ʻumi kūmāiwa haneli, yeah, yeah. CROSSTALK>
+PE	PE	1005.885	1006.750	0.865	<CROSSTALK ʻĀ, ʻumi kūmāiwa haneli, yeah, yeah.
+PE	PE	1010.044	1010.694	0.650	<CROSSTALK ʻAʻole wau i hui me ia. CROSSTALK>
+PE	PE	1012.965	1015.274	2.309	<CROSSTALK A i Keʻanae nō wau, a aia i mea lākou, i... Honolulu. CROSSTALK>
+PE	PE	1015.850	1016.350	0.500	<CROSSTALK A i Keʻanae nō wau, a aia i mea lākou, i... Honolulu.
+PE	PE	1017.351	1018.148	0.797	<CROSSTALK Ma ua wahi ala...
+PE	PE	1018.239	1019.636	1.397	A ʻo... kēia
+PE	PE	1021.102	1021.703	0.601	kahi i kū ai,
+PE	PE	1021.716	1023.898	2.182	ma ʻa... laila he mea... he, a...
+PE	PE	1025.254	1025.613	0.359	<CROSSTALK Ke au kahiko.
+PE	PE	1031.330	1032.500	1.170	ʻAe, i laila wau.
+PE	PE	1034.270	1035.280	1.010	<CROSSTALK ʻO wau kekahi i... ʻē... o kēlā... CROSSTALK>
+PE	PE	1035.715	1036.011	0.296	<CROSSTALK ʻO wau kekahi i... ʻē... o kēlā...
+PE	PE	1036.350	1038.670	2.320	mix... a, mea... ka papa hīmeni
+PE	PE	1039.358	1039.900	0.542	<CROSSTALK i kēlā hoʻolaʻa.
+PE	PE	1041.300	1043.602	2.302	A, ʻekolu mākou o Waikīkī.
+PE	PE	1046.977	1047.227	0.250	{mū}
+PE	PE	1050.614	1054.330	3.716	He kaikamahine kēia a ma kahi o ka ʻumi kūmāwalu makahiki paha i ia manawa.
+PE	PE	1055.050	1056.415	1.365	A, ʻo Kamaile
+PE	PE	1059.300	1060.955	1.655	A, ʻekolu mākou o Waikīkī.
+PE	PE	1061.350	1063.550	2.200	A, ʻekolu nō hoʻi o Mea, o ʻAuwaiolimu.
+PE	PE	1065.050	1065.551	0.501	ʻO... ʻo...
+PE	PE	1066.398	1067.511	1.113	A Mea...
+PE	PE	1071.375	1072.534	1.159	A, ʻo ia,
+PE	PE	1074.850	1075.339	0.489	A me
+PE	PE	1076.350	1078.318	1.968	hoʻi o ko... ko ʻAuwaiolimu.
+PE	PE	1079.150	1083.705	4.555	A no laila, ʻeono mai i luna aku nei o Honolulu, a ʻeono nō hoʻi o Lāʻie.
+PE	PE	1086.550	1087.511	0.961	A ʻo ia, ʻo Mea mā.
+PE	PE	1090.170	1090.738	0.568	ʻO ia kekahi.
+PE	PE	1091.749	1092.590	0.841	ʻO... ʻo... ʻo...
+PE	PE	1092.852	1093.511	0.659	ʻO... ʻo...
+PE	PE	1102.227	1103.090	0.863	ʻEkolu.
+PE	PE	1103.150	1104.409	1.259	A, ʻo Mea aku.
+PE	PE	1104.795	1105.350	0.555	A...
+PE	PE	1107.250	1108.205	0.955	Kamauoha?
+PE	PE	1108.648	1109.852	1.204	Kekauoha?
+PE	PE	1111.552	1112.177	0.625	Poʻi!
+PE	PE	1112.250	1112.989	0.739	ʻO ia kekahi.
+PE	PE	1114.500	1115.148	0.648	ʻO ia kekahi.
+PE	PE	1117.363	1118.017	0.654	ʻAʻole wau ʻike
+PE	PE	1119.273	1120.193	0.920	ʻAʻole.
+PE	PE	1120.986	1122.800	1.814	<CROSSTALK ʻAʻole lākou i hoʻi mai paha i kēlā manawa.
+PE	PE	1128.954	1130.397	1.443	A, i loko o ko... ka hale laʻa.
+PE	PE	1131.250	1132.032	0.782	I... i luna i kēlā
+PE	PE	1134.805	1135.864	1.059	ʻē, ke, a, komo aku ʻoe
+PE	PE	1137.170	1137.693	0.523	ka weil, aha.
+PE	PE	1138.181	1138.924	0.743	A, ʻo... ʻo ia
+PE	PE	1139.401	1139.979	0.578	<CROSSTALK lu,mi nui.
+PE	PE	1140.591	1141.147	0.556	ʻĀ,
+PE	PE	1141.200	1144.261	3.061	ma uka mai, ʻike aku... ʻo... ʻo... ʻo ke kaula.
+PE	PE	1146.455	1149.193	2.738	A, ʻo Lund kekahi.
+PE	PE	1155.907	1156.489	0.582	<CROSSTALK ʻĒa, hoa kūkā i noho... CROSSTALK>
+PE	PE	1159.795	1161.500	1.705	A, ʻo lākou, mai ma uka mai.
+PE	PE	1162.693	1164.284	1.591	ʻElima paha lākou.
+PE	PE	1165.261	1165.761	0.500	Ma uka.
+PE	PE	1166.284	1167.150	0.866	A, i kēlā lā,
+PE	PE	1167.350	1167.900	0.550	{ʻuhū}
+PE	PE	1169.102	1170.670	1.568	i ka pau ʻana o ka hoʻolaʻa,
+PE	PE	1171.900	1173.795	1.895	hīmeni nō hoʻi, a pau, a hoʻolaʻa ʻia.
+PE	PE	1174.000	1174.693	0.693	A pau,
+PE	PE	1175.239	1180.443	5.204	a ʻike aku nei au i kekahi ʻōuli kupanaha.
+PE	PE	1186.000	1189.949	3.949	Ke kū nei ʻo Mea, ʻo Pelekikena
+PE	PE	1193.489	1195.148	1.659	A hopu i ka pepa.
+PE	PE	1195.364	1197.216	1.852	He paila pepa i luna o ke pākaukau
+PE	PE	1197.227	1198.795	1.568	ke heleleʻi mai nei mai luna mai.
+PE	PE	1199.739	1201.159	1.420	A, eia kāna ʻōlelo ai:
+PE	PE	1201.450	1201.966	0.516	{ʻuhū}
+PE	PE	1202.500	1208.450	5.950	"ʻO kēia poʻe pepa, he palapala hoʻomaikaʻi kēia no ka poʻe misiona
+PE	PE	1208.800	1210.102	1.302	e hele nei i ka misiona,
+PE	PE	1212.080	1212.950	0.870	e hele nei i ka misiona.
+PE	PE	1213.511	1214.550	1.039	No lākou kēia."
+PE	PE	1214.704	1215.295	0.591	ʻĀ.
+PE	PE	1215.670	1216.350	0.680	A heluhelu.
+PE	PE	1216.466	1221.420	4.954	A ʻo Mea, a ʻo Mea, a ʻo Mea, ʻo Mea, a puka koʻu inoa.
+PE	PE	1224.650	1225.200	0.550	A, a...
+PE	PE	1226.050	1227.614	1.564	pau kēlā...
+PE	PE	1228.350	1229.159	0.809	kēlā hoʻolaʻa,
+PE	PE	1230.750	1233.761	3.011	Poʻakahi... kakahiaka nui o ka wanaʻao Poʻakahi, a hoʻi mai hoʻi au.
+PE	PE	1234.100	1234.735	0.635	Hoʻi au me
+PE	PE	1236.475	1238.455	1.980	<CROSSTALK A ʻo ia ka pelekikena o... o... o ka mea
+PE	PE	1239.261	1239.850	0.589	o Honolulu.
+PE	PE	1240.407	1240.625	0.218	<CROSSTALK I ia manawa.
+PE	PE	1241.700	1246.300	4.600	Ko māua hoʻi ʻana, hahaʻi aku nei au iā ia i kēia mea aʻu i ʻike ai, kēia ʻōuli kupanaha.
+PE	PE	1247.400	1248.200	0.800	Mea aku nei au:
+PE	PE	1248.237	1249.650	1.413	"Kāhea ʻia au e hele i ka misiona."
+PE	PE	1251.150	1252.102	0.952	"Na wai?"
+PE	PE	1252.750	1254.780	2.030	"Kēia pepa e heleleʻi mai nai mai luna, ke
+PE	PE	1255.254	1256.821	1.567	kēia e heleleʻi mai ana mai.
+PE	PE	1256.942	1258.726	1.784	He palapala hoʻo... hoʻomaikaʻi e...
+PE	PE	1258.807	1261.400	2.593	A ʻo lākou nei nā inoa o ka poʻe a pau e hele ana i ka misiona."
+PE	PE	1263.375	1263.761	0.386	ʻĒ.
+PE	PE	1263.830	1265.284	1.454	ʻAʻole ʻo ia i pane iki.
+PE	PE	1265.500	1266.625	1.125	A hoʻi aku nei māua.
+PE	PE	1266.852	1268.068	1.216	E hana ana au me
+PE	PE	1269.900	1270.328	0.428	A ʻo wau ka
+PE	PE	1272.200	1273.170	0.970	A lele au
+PE	PE	1274.992	1276.780	1.788	aia aku kaʻu, he hana i luna o
+PE	PE	1279.853	1281.213	1.360	He moku ʻāina liʻiliʻi
+PE	PE	1281.591	1282.466	0.875	ma waena o... o
+PE	PE	1286.350	1289.602	3.252	A i laila koʻu waʻapā kahi i kali ai iaʻu a hoʻi aku wau.
+PE	PE	1290.500	1291.250	0.750	{amū}
+PE	PE	1293.398	1295.477	2.079	ʻAʻohe ʻo ia pane iki i hoʻokahi huaʻōlelo.
+PE	PE	1295.850	1297.318	1.468	ʻElua pule ma hope mai,
+PE	PE	1302.625	1305.330	2.705	ʻo ia ke ʻa... ka... ka misiona...
+PE	PE	1307.193	1307.989	0.796	{amū}
+PE	PE	1310.700	1311.477	0.777	ʻĒ...
+PE	PE	1312.100	1314.152	2.052	A hoʻi aku ʻo ia i ia, pa... hoʻopau kona misiona, ā. CROSSTALK>
+PE	PE	1314.536	1314.993	0.457	A hoʻi iho.
+PE	PE	1315.330	1318.747	3.417	A hōʻea ana nō... hōʻea ana i kauhale, a mea mai nei:
+PE	PE	1318.757	1321.670	2.913	"ʻĒ! Mamake iā ʻoe e hele i ka misiona."
+PE	PE	1322.500	1323.800	1.300	ʻElua pule wale nō kēlā.
+PE	PE	1325.100	1326.080	0.980	"Na wai i ʻōlelo mai nei?"
+PE	PE	1326.909	1329.580	2.671	"Na Pāʻāina. Mamake iā ʻoe e hele i ka misiona."
+PE	PE	1330.300	1331.864	1.564	Mea aku nei au: "Hiki.
+PE	PE	1332.400	1338.102	5.702	Hele ana au e... e ʻōlelo i... i... i ka haku, a... inā hiki iaʻu ke haʻalele i ka hana, pe..."
+PE	PE	1339.200	1340.007	0.807	A ʻōlelo mai ka haku iaʻu:
+PE	PE	1340.096	1341.800	1.704	"Hiki. Hiki iā ʻoe ke hele.
+PE	PE	1342.397	1346.204	3.807	Hele ʻoe ā hoʻokahi lā i koe pau kēia makahiki, a hoʻi mai ʻoe."
+PE	PE	1349.950	1351.261	1.311	"Kēlā palapala, a...
+PE	PE	1351.818	1356.150	4.332	a hoʻōia ana iā ʻoe ʻo ʻoe kekahi mea limahana o kēia... o ke aupuni ʻAmelika.
+PE	PE	1356.500	1359.136	2.636	ʻAʻa... {kani} ʻaʻole ʻoe e kākau hou palapala hou.
+PE	PE	1359.330	1362.500	3.170	He palapala ka mua nō, maikaʻi nō ia palapala."
+PE	PE	1363.682	1366.932	3.250	A ʻo ia ihola ka ha... moʻolelo pōkole o kēlā hoʻolaʻa.
+PE	PE	1368.150	1370.100	1.950	ʻO ia mau lā ia i ia... i ia, i... iaʻu i ia manawa. CROSSTALK>
+PE	PE	1436.157	1437.080	0.923	<CROSSTALK ʻŌ, yeah, i ia manawa.
+PE	PE	1461.271	1461.490	0.219	<CROSSTALK ʻElua māmā. CROSSTALK>
+PE	PE	1489.050	1500.579	11.529	A, i ka makahiki... i... i ka māhina ʻo Iune ʻumi kumāmāhiku, hāʻawi mai ke komikina iaʻu n... i... i kēia ʻāina i Molokaʻi nei.
+PE	PE	1500.850	1508.476	7.626	A ua hōʻea mua... hoʻouna mua mai lākou iaʻu e hele wau e nānā i wahi noʻu e noho ai, kaʻu wahi e makemake ai, a koho wau i kēia...
+PE	PE	1509.249	1511.834	2.585	<CROSSTALK Kēia ʻāpana ʻāina, helu hāneli kanahā kūmāono.
+PE	PE	1515.011	1516.761	1.750	Iwakālua kūmāo... iwa.
+PE	PE	1518.675	1519.636	0.961	Kālua kūmāiwa.
+PE	PE	1520.375	1524.250	3.875	A, i kekahi lā aʻe nō, i ke lā ʻumi kūmāwalu, a hoʻi mai au i kēiā ʻāina.
+PE	PE	1524.550	1528.341	3.791	Loaʻa iaʻu ka ʻāina i ke lā ʻumi kūmāhiku, a lā ʻumi kūmāwalu, hoʻi mai au i kēia ʻāina.
+PE	PE	1532.500	1535.761	3.261	ʻO ko mākou wai i ia manawa, aia i uka i ka hale kula.
+PE	PE	1536.408	1537.636	1.228	He... he... he
+PE	PE	1538.610	1539.534	0.924	{ʻakaʻaka}
+PE	PE	1540.687	1543.045	2.358	He kula wai i... He paipu nō hoʻi mai kuahiwi mai.
+PE	PE	1543.748	1545.636	1.888	<CROSSTALK A he polo... paipu pa... he ʻelua ʻīniha.
+PE	PE	1545.900	1549.795	3.895	A hoʻopiha aku wau i kēlā kula wai, a e hele ana nā kānaka {ʻakaʻaka} a pau i uka i laila e kiʻi i wai,
+PE	PE	1550.442	1551.033	0.591	He wai inu.
+PE	PE	1551.250	1553.761	2.511	Wai inu, wai ʻauʻau, a ʻo ia mau ʻano.
+PE	PE	1555.150	1557.150	2.000	A hoʻi mai nō au ma... me ke lako.
+PE	PE	1557.273	1559.261	1.988	A, kūʻai wau ʻelua kaʻa kalaka.
+PE	PE	1559.602	1562.125	2.523	A ka... Hoʻopiha i... i... i nā {amū}
+PE	PE	1562.300	1564.615	2.315	palela, a haʻa... a hele i uka o laila, hoʻopiha i ka wai, a pau, a hoʻihoʻi mai. CROSSTALK>
+PE	PE	1565.373	1565.850	0.477	<CROSSTALK palela, a haʻa... a hele i uka o laila, hoʻopiha i ka wai, a pau, a hoʻihoʻi mai.
+PE	PE	1566.739	1567.295	0.556	Pahu wai.
+PE	PE	1569.850	1571.250	1.400	ʻO ia ka noho ʻana o ia manawa.
+PE	PE	1572.464	1573.602	1.138	<CROSSTALK Kūpilikiʻi ia noho ʻana o ia manawa.
+PE	PE	1576.044	1577.670	1.626	<CROSSTALK Naʻu... Naʻu nō i kūkulu koʻu hale.
+PE	PE	1577.897	1580.909	3.012	A kūkulu nō hoʻi, a eia ke... eia kaʻu e noʻonoʻo ai:
+PE	PE	1581.100	1583.850	2.750	He aha lā ka mea a ke Akua i ʻae iaʻu e hoʻi mai?
+PE	PE	1584.000	1584.600	0.600	Kohu mea,
+PE	PE	1584.800	1586.852	2.052	ua hoʻolakolako nō ʻo ia iaʻu i Honolulu.
+PE	PE	1587.011	1588.500	1.489	A hoʻi maila au i kēia ʻāina.
+PE	PE	1590.613	1591.569	0.956	ʻOihana maikaʻi nō! CROSSTALK>
+PE	PE	1592.986	1593.796	0.810	<CROSSTALK ʻO ia, he kamanā nō, a... CROSSTALK>
+PE	PE	1595.466	1597.376	1.910	Hele nō i ka hana a ke Akua nō hoʻi, ā... CROSSTALK>
+PE	PE	1598.050	1600.523	2.473	A hana nō hoʻi me ke aupuni, a ʻo ia mau ʻano.
+PE	PE	1600.591	1604.148	3.557	A, maʻamau nō kē maila lākou nei e hoʻi mai au i kēia ʻāina.
+PE	PE	1604.182	1605.670	1.488	Na... na Pelekikena
+PE	PE	1609.050	1613.193	4.143	"Inā ʻo wau ʻo ʻoe, hoʻi au i kēlā ʻāina hoʻopulapula. Wahi maikaʻi kēlā."
+PE	PE	1613.432	1614.475	1.043	A ʻo ia kekahi
+PE	PE	1617.009	1621.602	4.593	a, i... i... i noi ʻia e ke komikina e hele like mai lākou i kēia ʻāina, a ʻike maka ʻo ia i kēia ʻāina.
+PE	PE	1621.705	1624.557	2.852	A i kona hoʻi ʻana aʻe, a walaʻau mai ʻo ia iā mākou.
+PE	PE	1628.220	1628.685	0.465	I... i ia n... CROSSTALK>
+PE	PE	1631.212	1632.219	1.007	Nā hōʻano o nā hā... lā hope. CROSSTALK>
+PE	PE	1633.400	1635.716	2.316	ʻĀ, i... ʻōlelo mai ke komisina iaʻu:
+PE	PE	1636.920	1640.523	3.603	"Hele ʻoe e helu i nā poʻe ʻē a pau e makemake ana e hoʻi."
+PE	PE	1640.850	1645.200	4.350	A loaʻa iaʻu kanahā kumāmāwalu poʻe inoa ʻohana.
+PE	PE	1646.159	1647.409	1.250	Mamake e hoʻi mai i kēia ʻāina.
+PE	PE	1648.807	1651.216	2.409	A kākau wau i ko lākou poʻe inoa.
+PE	PE	1651.272	1653.089	1.817	A paʻa, hāʻawi au iā... i ka komikina. CROSSTALK>
+PE	PE	1653.255	1653.738	0.483	<CROSSTALK A paʻa, hāʻawi au iā... i ka komikina.
+PE	PE	1655.400	1655.910	0.510	No, iā... CROSSTALK>
+PE	PE	1658.215	1658.739	0.524	ʻO ia ka p... mea... CROSSTALK>
+PE	PE	1659.077	1659.625	0.548	<CROSSTALK ʻO ia ka p... mea...
+PE	PE	1660.271	1661.613	1.342	<CROSSTALK ka pahu leka i ia manawa, ē?
+PE	PE	1662.180	1663.501	1.321	<CROSSTALK Ka pahu o... poʻo o ka hale leka nui. CROSSTALK>
+PE	PE	1665.100	1668.341	3.241	A loaʻa iā ia kēlā... kēlā pepa...
+PE	PE	1669.477	1672.114	2.637	a... nā komikina.
+PE	PE	1674.200	1675.415	1.215	ʻŌlelo akula ka mea, ka
+PE	PE	1675.999	1679.750	3.751	"ʻĀ, poʻe inoa nō kā ʻoukou?" I nā komisina.
+PE	PE	1679.907	1680.789	0.882	A ʻo Lang ʻAkana,
+PE	PE	1680.797	1683.864	3.067	ʻo ia kekahi... ʻo Mea, Akaiko ʻAkana.
+PE	PE	1684.000	1685.216	1.216	Ke kahuna pule o Kawaiahaʻo.
+PE	PE	1685.642	1686.966	1.324	A ʻo ia kekahi komikina.
+PE	PE	1687.614	1689.136	1.522	ʻĀ, ʻaʻohe ona inoa.
+PE	PE	1689.886	1691.943	2.057	ʻĀ, a kahi aʻe, ʻaʻohe inoa.
+PE	PE	1692.050	1695.300	3.250	A hemo nō kahi nei pepa, a eia nō kaʻu poʻe inoa.
+PE	PE	1696.800	1697.500	0.700	ʻĒ, e...
+PE	PE	1698.150	1700.625	2.475	Ka manawa ʻo ia i heluhelu ai i ka inoa ʻĀpaka,
+PE	PE	1701.205	1702.591	1.386	kūʻē ke komokina
+PE	PE	1702.800	1704.648	1.848	ʻo... ʻo ʻAkana Akaiko.
+PE	PE	1706.300	1708.228	1.928	"Kēnā kanaka, he kanaka pālauʻōlelo," a... CROSSTALK>
+PE	PE	1709.500	1710.400	0.900	A ʻo ia kāna helu.
+PE	PE	1711.450	1713.750	2.300	Eia naʻe, ka hoʻi ʻana mai, a he kanaka hana nō.
+PE	PE	1714.257	1715.102	0.845	Hele nō i ka hana.
+PE	PE	1715.750	1720.227	4.477	ʻĀ, kākoʻo i loko o kaʻu pepa, ʻo ia kekahi.
+PE	PE	1720.864	1723.659	2.795	A kākoʻo ʻo Wule, kekahi komisina:
+PE	PE	1724.045	1725.182	1.137	"Kēlā kanaka
+PE	PE	1725.909	1728.659	2.750	ʻaʻohe inu lama kēlā kanaka, ʻaʻole puhi paka.
+PE	PE	1729.250	1732.705	3.455	ʻO ia ke... ke ʻano o kona... kāna kānaka e hoʻi ai i kēlā ʻāina.
+PE	PE	1732.795	1734.000	1.205	ʻAʻole poʻe inu lama."
+PE	PE	1735.050	1736.739	1.689	A puka ka inoa o ʻĀpaka.
+PE	PE	1738.600	1739.750	1.150	Mahalo au i ke Akua.
+PE	PE	1758.670	1762.950	4.280	A papekiko ʻia au i... ma ka muliwai o Waiāhole.
+PE	PE	1766.150	1768.450	2.300	ʻEwalu aʻu makahiki a ʻoi i ia manawa.
+PE	PE	1772.613	1773.341	0.728	Aia i Keʻanae.
+PE	PE	1775.350	1775.900	0.550	Keʻanae.
+PE	PE	1776.136	1776.568	0.432	I...
+PE	PE	1777.350	1779.250	1.900	i nā pali hāuliuli o nā Koʻolau.,
+PE	PE	1780.150	1781.300	1.150	ʻĀ... {ʻuhū}
+PE	PE	1781.500	1786.200	4.700	Ka mea nāna i papekiko iaʻu, he mau misiona hou kēia i hōʻea mai, mau misiona Hawaiʻi.
+PE	PE	1787.350	1788.050	0.700	A ʻo...
+PE	PE	1788.800	1790.650	1.850	ʻO Jonah Wahinepeʻe.
+PE	PE	1791.466	1792.100	0.634	ʻO ia kahi...
+PE	PE	1792.500	1794.450	1.950	kekahi misiona kahiko.
+PE	PE	1795.400	1800.534	5.134	He kahuna pule Kalawina kēia i... i... i komo i loko o ka ʻekalesia
+PE	PE	1800.650	1801.600	0.950	i kēia mau lā.
+PE	PE	1806.364	1807.057	0.693	Ō, ō.
+PE	PE	1807.700	1812.350	4.650	Ma muli o ka ʻeha ʻana o kona wāwae. A na kekahi luna kaʻahele,
+PE	PE	1812.800	1814.250	1.450	ʻo ia ʻo Kalama,
+PE	PE	1815.400	1816.350	0.950	ma Mōʻiliʻili.
+PE	PE	1819.650	1821.000	1.350	A ʻo kēia Kalama,
+PE	PE	1821.650	1826.100	4.450	kona ʻāina e noho ana i ia manawa, aia i uka aku o... o... o Mea, o Mānoa.
+PE	PE	1826.966	1828.650	1.684	Mai hea mai lā ʻo ia i hele mai ai?
+PE	PE	1829.450	1831.150	1.700	A kona, a... wahi i noho ʻia,
+PE	PE	1832.203	1832.999	0.796	<CROSSTALK uka o Mānoa.
+PE	PE	1833.400	1833.800	0.400	ʻĀ,
+PE	PE	1834.550	1836.159	1.609	hele nō hoʻi ʻo ia i ke komo ʻāpana.
+PE	PE	1836.182	1841.750	5.568	A hōʻea mai nei i kahi... kauhale o kēia e kūō ana kēia kanaka i... i ka ʻeha o kona wāwae.
+PE	PE	1841.900	1844.650	2.750	A ʻo ia ʻo... ʻo Wahinepeʻe.
+PE	PE	1846.852	1849.909	3.057	ʻO... ʻo ia ke kahuna pule o ke Kalawina o Mōʻiliʻili i ia manawa.
+PE	PE	1850.800	1852.000	1.200	Ke ʻekalesia Kalawina.
+PE	PE	1853.250	1855.591	2.341	ʻĀ, a komo i loko. ʻĀ, aloha, aloha.
+PE	PE	1855.659	1858.100	2.441	A ke kūō nei kēia kanaka i ke ʻeha o ka wāwae.
+PE	PE	1858.750	1860.500	1.750	ʻĀ, a mea aku nei ʻo ia:
+PE	PE	1861.216	1864.050	2.834	"He mau luna māua o ka ʻekalesia o Nā Lā Hope Nei.
+PE	PE	1865.150	1866.150	1.000	Hoʻomana Molamona.
+PE	PE	1867.600	1872.100	4.500	A inā ʻoe manaʻoʻiʻo i ke Akua, ola wale nō kou wāwae."
+PE	PE	1873.900	1876.750	2.850	"Āhea aʻe nei ka mea e hiki iaʻu ke ʻalo aʻe?"
+PE	PE	1877.636	1883.050	5.414	ʻĒ? Inā paha au e... e hōʻole aku iā ʻolua a e make ana nō wau ʻē, ē?
+PE	PE	1883.650	1884.550	0.900	Me ka...
+PE	PE	1885.930	1889.591	3.661	No ka mea, ua hiki mai nō koʻu manawa paha e... e... e hele ai ma kēlā ʻaoʻao."
+PE	PE	1890.352	1891.580	1.228	"ʻĀ, ʻaʻole ʻoe e make."
+PE	PE	1891.670	1893.057	1.387	"A pehea au e hana ai?"
+PE	PE	1893.170	1896.954	3.784	"ʻĀ, inā pēlā, koʻu manaʻoʻiʻo inā ʻoe papekiko ʻia,
+PE	PE	1897.150	1900.159	3.009	i kēia lā, na ke Akua e hoʻōla iā ʻoe."
+PE	PE	1901.100	1907.700	6.600	"Inā kēlā, pehea e hiki ai iaʻu ke hele aku i... i... e papekiko iaʻu? Ua ʻeha koʻu wāwae. ʻAʻohe hiki iaʻu ke hele." A,
+PE	PE	1908.700	1910.284	1.584	"Kiʻi aku i nā kānaka e hāpai iā ʻoe."
+PE	PE	1910.340	1911.977	1.637	Halihali ʻia ʻo ia i ka muliwai.
+PE	PE	1913.159	1914.011	0.852	ʻĒ, ia mea...
+PE	PE	1914.386	1917.307	2.921	Ma kahi paha o ke ʻelua haneli kapuaʻi mai ka hale aku?
+PE	PE	1917.897	1920.350	2.453	I lalo o kahi owāwa ka... a... he muliwai.
+PE	PE	1920.950	1924.682	3.732	Mai i... Mānoa, a Mea, Pālolo mai ke kahe ʻana ko ia wai.
+PE	PE	1925.059	1925.375	0.316	ʻĀ.
+PE	PE	1926.750	1929.308	2.558	ʻEono kanaka i hāpai iā ia ā hōʻea i ke kahawai. CROSSTALK>
+PE	PE	1932.112	1933.250	1.138	<CROSSTALK Aia ʻo ia ma kahi o ka...
+PE	PE	1934.943	1935.409	0.466	Yeah.
+PE	PE	1935.550	1940.614	5.064	Aia ʻo ia ma kahi o kokoke paha e piha ʻeono kapuaʻi paha, ʻehiku ʻīniha.
+PE	PE	1942.067	1943.196	1.129	<CROSSTALK Aia ma kahi o ka ʻekolu haneli pauna.
+PE	PE	1943.988	1945.466	1.478	Kanaka nui, i ia manawa.
+PE	PE	1947.602	1948.079	0.477	ʻĒ?
+PE	PE	1949.216	1950.841	1.625	He ʻano keʻokeʻo nō, e like pū me kē... ko kāua keʻokeʻo nō. CROSSTALK>
+PE	PE	1951.111	1952.352	1.241	<CROSSTALK He ʻano keʻokeʻo nō, e like pū me kē... ko kāua keʻokeʻo nō.
+PE	PE	1953.136	1954.149	1.013	He ʻano ʻehuʻehu kēia mea. CROSSTALK>
+PE	PE	1959.182	1959.750	0.568	Aha.
+PE	PE	1962.000	1967.750	5.750	I ka manawa i kaʻikaʻi ʻia ai kēia kanaka, kūkulu i loko o ka wai, a papekiko ʻia. Ka pau ʻana o ka papekiko ʻana,
+PE	PE	1969.681	1970.943	1.262	Pau kēlā ʻeha!
+PE	PE	1971.250	1972.450	1.200	ʻAʻole huʻi hou ka wāwae.
+PE	PE	1972.650	1974.773	2.123	A nāna nō i hoʻi hou i tau... i kauhale.
+PE	PE	1974.795	1976.114	1.319	ʻAʻole hāpai kanaka ʻia.
+PE	PE	1976.875	1977.943	1.068	A ʻo ia kona moʻolelo.
+PE	PE	1978.011	1979.738	1.727	A hahaʻi mai ʻo ia i kona moʻolelo iaʻu
+PE	PE	1979.851	1982.351	2.500	i ka makahiki ʻumi kūmāiwa ʻumi kūmākolu.
+PE	PE	1983.989	1986.400	2.411	A ua nui au, e noho ana au i Kaimukī i ia manawa.
+PE	PE	1987.250	1988.830	1.580	A ua komo ʻia i ka ʻekalesia
+PE	PE	1989.600	1992.477	2.877	i koʻu wā liʻiliʻi, a nāna i hele mai iaʻu a papekiko.
+PE	PE	1993.328	1993.843	0.515	<CROSSTALK ʻO wau a me koʻu kupuna wahine.
+PE	PE	2001.943	2002.931	0.988	Kanaka ʻoia...
+PE	PE	2008.749	2008.989	0.240	<CROSSTALK Kuleana...
+PE	PE	2010.489	2011.664	1.175	La... Nā hana lawelawe. CROSSTALK>
+PE	PE	2013.363	2014.352	0.989	I nā maʻi, ʻae.
+PE	PE	2015.650	2016.966	1.316	Loaʻa iā ia kēlā haʻawina.
+PE	PE	2017.431	2018.200	0.769	Haʻawina hoʻōla.
+PE	PE	2021.125	2021.784	0.659	Poeko.
+PE	PE	2023.350	2027.409	4.059	Kamaʻāina nō i ka palapala hemolele. Ia, he kanaka naʻauao.
+PE	PE	2029.300	2031.488	2.188	A nāna wau i papekiko. Na kēia kanaka.
+PE	PE	2032.432	2034.900	2.468	A, i kona... hāʻule ʻana,
+PE	PE	2035.700	2037.300	1.600	ʻinoʻino nō hoʻi kona hāʻule ʻana.
+PE	PE	2051.943	2052.295	0.352	A...
+PE	PE	2052.341	2053.161	0.820	ʻI... ʻike au iā
+PE	PE	2054.204	2055.450	1.246	i ka makahiki...
+PE	PE	2057.080	2059.091	2.011	ʻumi kūmāiwa...
+PE	PE	2060.750	2061.250	0.500	ʻumi!
+PE	PE	2062.350	2064.150	1.800	Koʻu hoʻi loa ʻana i Honolulu e noho,
+PE	PE	2064.409	2066.000	1.591	a hele i ka hana i Honolulu, i ka
+PE	PE	2068.386	2068.841	0.455	ʻO Mea.
+PE	PE	2070.432	2073.300	2.868	A ʻike iā lākou ka hele nō hoʻi i ka pule i ʻAuwaiolimu.
+PE	PE	2073.909	2074.217	0.308	ʻOia... CROSSTALK>
+PE	PE	2076.568	2077.117	0.549	hoʻi, kēia mau lā. CROSSTALK>
+PE	PE	2077.977	2078.568	0.591	Āhā.
+PE	PE	2079.150	2080.305	1.155	Aia i hea lā ua keiki nei?
+PE	PE	2081.307	2081.943	0.636	ʻOia nō.
+PE	PE	2085.068	2086.124	1.056	ʻOia? Aia aku ma luna.
+PE	PE	2086.977	2087.784	0.807	Mau nō.
+PE	PE	2092.700	2096.023	3.323	ʻĀ, ʻo ia ʻo Mea mā, Makanani mā, ā?
+PE	PE	2096.950	2099.909	2.959	ʻO ʻAuwaiolimu, a ʻo Mea... ʻo...
+PE	PE	2102.300	2103.050	0.750	Kanē mā.
+PE	PE	2103.557	2104.136	0.579	Pololei.
+PE	PE	2104.900	2107.400	2.500	Naʻu i kōkua iā lāua, hoʻokomo iā lāua i ka hale laʻa.
+PE	PE	2108.750	2109.444	0.694	Paipai iā lāua. CROSSTALK>
+PE	PE	2110.500	2115.400	4.900	Kauliʻa mā, a koʻu hoʻokūkā ʻekahi kēlā a mākou nā pap... papa pelekikena o Mea, o Keʻalae.
+PE	PE	2115.550	2116.456	0.906	Ka ʻāpana o Waiʻalae. CROSSTALK>
+PE	PE	2125.350	2126.250	0.900	ʻO ia ʻo Kauliʻa.
+PE	PE	2126.972	2128.800	1.828	A ʻo Kawai, Joseph Kawai.
+PE	PE	2145.180	2151.455	6.275	<CROSSTALK A, i ke nānā ʻaku, a... i ke... ko kākou o kēia mau lā, {mūhā} ʻano maʻalahi.
+PE	PE	2151.800	2154.600	2.800	ʻAno, a... kamaliʻi nō.
+PE	PE	2155.050	2158.364	3.314	ʻAʻole koʻikoʻi i ka hana a ke Akua e like pū me ko lākou mau lā.
+PE	PE	2159.672	2163.042	3.370	Koʻikoʻi ka hana a ke Akua iā lākou. A hoʻokēʻai, pule...
+PE	PE	2164.191	2165.016	0.825	<CROSSTALK ʻIhiʻihi nā hana a pau loa.
+PE	PE	2165.300	2167.739	2.439	ʻO... ʻo ka Lāpule, ʻo ia aku ka lā ʻihiʻihi loa.
+PE	PE	2167.897	2170.011	2.114	ʻAʻole lākou e kuke i ka Lāpule.
+PE	PE	2170.900	2171.600	0.700	Kapu loa!
+PE	PE	2172.700	2174.950	2.250	Hoʻomākaukau ka mea ʻai o ka Lāpule i ke Pōʻaono!
+PE	PE	2177.150	2178.682	1.532	He ʻai wale nō ko ka Lāpule.
+PE	PE	2178.900	2180.466	1.566	ʻAʻole kuke, ʻaʻole ʻā ke ahi.
+PE	PE	2181.150	2182.931	1.781	ʻO ia manawa, e hele i waho ai e kuke. {ʻakaʻaka}
+PE	PE	2182.954	2186.762	3.808	I kēia hana.... A ahiahi, e kuke, me ka wahie e kuke ai i waho.
+PE	PE	2194.725	2195.852	1.127	<CROSSTALK Yeah, piha.
+PE	PE	2195.977	2196.376	0.399	Piha nō i ka wā kahiko. CROSSTALK>
+PE	PE	2202.283	2202.909	0.626	<CROSSTALK ʻĒ.
+PE	PE	2203.125	2204.068	0.943	ʻAe, pololei.
+PE	PE	2205.089	2205.512	0.423	<CROSSTALK He kī... kīkoʻolā kēnā ʻōlelo o... o... CROSSTALK>
+PE	PE	2208.200	2211.864	3.664	Hoʻo... hoʻopaʻi ʻia ana i ke ʻano o nā... o ka noho ʻana no nā kānaka.
+PE	PE	2212.374	2212.774	0.400	ʻAʻole lākou... CROSSTALK>
+PE	PE	2218.114	2219.272	1.158	Ka hana a ke Akua.
+PE	PE	2220.250	2224.727	4.477	Kēia poʻe kāhiko o... o Kula i ia manawa aʻu i noho aku ai,
+PE	PE	2225.500	2226.600	1.100	ʻo ia ʻo Mākau mā,
+PE	PE	2227.050	2228.000	0.950	Kamakau mā,
+PE	PE	2228.421	2229.761	1.340	nā poʻe kāhiko.
+PE	PE	2230.350	2231.841	1.491	ʻĀ, a... ko...
+PE	PE	2232.818	2235.477	2.659	ʻO... Manokalā.
+PE	PE	2236.602	2237.670	1.068	ʻO kēia Kalā,
+PE	PE	2237.900	2239.600	1.700	kona kupuna kāne, ʻo Palē.
+PE	PE	2239.950	2243.250	3.300	A ʻo ia ke kanaka mua i papekiko ʻia i loko o ke ʻekalesia ma Kula.
+PE	PE	2245.816	2246.410	0.594	<CROSSTALK Yeah, i... i... i hea i... CROSSTALK>
+PE	PE	2248.487	2249.170	0.683	<CROSSTALK ʻAʻohe wai i ia manawa, ʻē. CROSSTALK>
+PE	PE	2252.650	2253.217	0.567	ʻĀ ʻoia. Ua ʻike like kāua. CROSSTALK>
+PE	PE	2253.907	2254.272	0.365	<CROSSTALK ʻĀ ʻoia. Ua ʻike like kāua.
+PE	PE	2254.355	2255.441	1.086	Ua hele like kāua i laila e ʻike ai. CROSSTALK>
+PE	PE	2255.770	2256.135	0.365	<CROSSTALK Ua hele like kāua i laila e ʻike ai.
+PE	PE	2257.150	2257.806	0.656	Aha...
+PE	PE	2258.050	2258.909	0.859	ʻO lākou.
+PE	PE	2258.977	2260.399	1.422	A ka makuahine o... o... o Pia
+PE	PE	2261.750	2263.772	2.022	ʻO lākou akula ka poʻe kahiko e ola ana i ia manawa.
+PE	PE	2263.818	2265.249	1.431	A pau nō hoʻi ia i ke make.
+PE	PE	2266.125	2268.585	2.460	ʻO wau kekahi i kōkua ai e kanu i... i ka māmā o
+PE	PE	2273.101	2273.704	0.603	Kealakaʻihonua!
+PE	PE	2273.726	2274.896	1.170	ʻAe, ua ʻike au iā ia.
+PE	PE	2275.407	2278.750	3.343	<CROSSTALK ʻĀ, ua ʻōlelo ʻia, Kealakaʻihonua, no... no Molokaʻi nei kēia kanaka.
+PE	PE	2280.150	2281.022	0.872	Kealakaʻihonua.
+PE	PE	2285.420	2286.444	1.024	A... ʻo ia ko... CROSSTALK>
+PE	PE	2289.192	2290.351	1.159	ʻO Kealakaʻihonua,
+PE	PE	2290.700	2293.250	2.550	ʻo ia kekahi misiona e kaʻahele ana ma Hawaiʻi.
+PE	PE	2294.159	2295.000	0.841	Nā pali kū.
+PE	PE	2295.400	2297.400	2.000	E hele ana lākou i... no ia Hamakua.
+PE	PE	2298.250	2300.795	2.545	A, hōʻea aku nei lākou i kekahi owāwa.
+PE	PE	2300.931	2303.850	2.919	Aia ia i ia... Poina ihola iaʻu ke inoa.
+PE	PE	2304.800	2305.534	0.734	A...
+PE	PE	2307.100	2308.545	1.445	ma ʻō aku nō ʻo Mea....
+PE	PE	2310.579	2311.625	1.046	a, ʻo Hilo.
+PE	PE	2312.900	2313.636	0.736	Hilo kaona.
+PE	PE	2313.772	2315.443	1.671	A ma ʻō iki aku nō.
+PE	PE	2319.670	2321.150	1.480	ʻĒ, kokoke paha i ia mau mea.
+PE	PE	2322.099	2322.556	0.457	Āhā.
+PE	PE	2323.250	2328.550	5.300	A kēia owāwa, a aia i lalo nō hoʻi o nā kānaka, a mālama lākou i ka hālāwai i ka... ma kēia owāwa.
+PE	PE	2328.636	2330.300	1.664	A, kekahi owāwa aku,
+PE	PE	2330.650	2334.034	3.384	a, aia hoʻi a pau kēia hālāwai i... i... i ka hola ʻumi kūmālua
+PE	PE	2334.102	2336.341	2.239	A ʻauinalā, a hōʻea lākou ma kēlā.
+PE	PE	2336.466	2338.477	2.011	Hele aku nō i... i... ma kēlā ʻaoʻao.
+PE	PE	2338.884	2341.117	2.233	<CROSSTALK A m... mālama i ka hālāwai mai i ka ʻauinalā.
+PE	PE	2341.400	2344.900	3.500	A ma kahi o hola ʻehā paha, hola ʻekolu, a hōʻea lākou i laila.
+PE	PE	2345.400	2346.400	1.000	A noho lākou.
+PE	PE	2346.550	2348.450	1.900	Ke hoʻomaka nei lākou i kēia...
+PE	PE	2349.250	2350.550	1.300	kēia owāwa e noho.
+PE	PE	2351.000	2351.738	0.738	Mālama i ka hālāwai.
+PE	PE	2351.783	2352.033	0.250	{kani}
+PE	PE	2352.350	2354.200	1.850	Iā lākou nei e hālāwai nei,
+PE	PE	2354.550	2356.261	1.711	hoʻomaka mai nei e ua i kuahiwi,
+PE	PE	2357.045	2358.101	1.056	ʻaʻole ua o lākou!
+PE	PE	2358.249	2359.294	1.045	Aia i kuahiwi ka ua.
+PE	PE	2359.508	2361.950	2.442	<CROSSTALK Kahe mai nei ka kahawai, a hiki ʻole e...
+PE	PE	2363.204	2363.658	0.454	ʻā...
+PE	PE	2365.125	2366.829	1.704	Ke kakahe nei ka wai, a lele i ka pali.
+PE	PE	2367.602	2368.647	1.045	Ke kahe nei e lele i ka pali.
+PE	PE	2368.954	2371.966	3.012	A pau kā lākou nei pule hoʻi, a hoʻomaka nei lākou e hele.
+PE	PE	2372.147	2373.942	1.795	A hōʻea mai nei i kahawai, ʻaʻohe hiki ke hele.
+PE	PE	2375.363	2377.693	2.330	Piha! Ke kahe nei ka wai, ʻaʻohe hiki ke hele ma kahi ʻaoʻao.
+PE	PE	2378.450	2380.900	2.450	A ua hele maila kēlā poʻe ma kēlā ʻaoʻao mai.
+PE	PE	2381.450	2384.100	2.650	Ka poʻe o ka... o... o kēlā owāwa, e kali ana iā lākou nei
+PE	PE	2384.300	2386.897	2.597	ke hele mai iā... ma kēlā ʻaoʻao o... o... o ka kahawai, a noho.
+PE	PE	2387.100	2389.600	2.500	A hele aku nei lākou nei ma kēia ʻaoʻao, a kū.
+PE	PE	2390.079	2392.284	2.205	Aia ka hana o kēia kanaka o... o Keʻalakaʻihonua.
+PE	PE	2392.352	2396.193	3.841	A kau ka lima i luna, a: "Ma ka inoa o... o... o ke Keiki,
+PE	PE	2397.397	2398.795	1.398	o Iesū Kaliko, a
+PE	PE	2399.300	2400.409	1.109	paʻa aku ʻoe i kēia wai!
+PE	PE	2401.250	2402.500	1.250	A kau hoʻi mākou ma ʻō.
+PE	PE	2403.931	2405.760	1.829	ʻŌlelo mai kānaka, ʻike maka lākou.
+PE	PE	2405.919	2407.647	1.728	Kohu mea, ua pāpōhaku ʻia ka wai.
+PE	PE	2407.693	2409.850	2.157	ʻĀ, a hoʻomaka ka wai e paila, paila.
+PE	PE	2410.050	2411.011	0.961	Maloʻo kēia wahi.
+PE	PE	2411.895	2412.650	0.755	<CROSSTALK A kau lākou ma ʻō.
+PE	PE	2412.900	2414.409	1.509	ʻIke kēlā poʻe o kēlā ʻaoʻao ʻō.
+PE	PE	2414.465	2417.295	2.830	ʻIke kēia poʻe o kēia ʻaoʻao i nā hana mana i... i hana ʻia i kēlā wahi.
+PE	PE	2420.317	2421.135	0.818	Ka poʻe Hawaiʻi.
+PE	PE	2427.487	2428.101	0.614	ʻO Kealoha.
+PE	PE	2442.829	2443.295	0.466	ʻO ia.
+PE	PE	2445.871	2446.363	0.492	<CROSSTALK Auē!
+PE	PE	2446.488	2449.238	2.750	Kēia ʻike ʻana i nā... nā ʻaoʻao elua, ʻike maka lāua.
+PE	PE	2449.279	2452.408	3.129	Kohu mea, ua pākū ʻia kēia wai. Ke paila nei kēia wai i luna
+PE	PE	2453.214	2453.750	0.536	<CROSSTALK o ka muliwai.
+PE	PE	2454.067	2455.865	1.798	A hele lākou a kau ma kēlā ʻaoʻao.
+PE	PE	2456.027	2456.230	0.203	A.
+PE	PE	2456.749	2457.237	0.488	Ka...
+PE	PE	2458.806	2459.795	0.989	ʻo... ʻo Kealakaʻihonua.
+PE	PE	2461.636	2462.284	0.648	ʻIke maoli ʻoe.
+PE	PE	2462.941	2465.409	2.468	<CROSSTALK "Pili pū noʻu naʻau e like pū nō me ka poʻe a pau e manaʻoʻiʻo mai nei iaʻu.
+PE	PE	2465.522	2467.602	2.080	A ma koʻu inoa a lākou nō e hiki aku ai."
+PE	PE	2472.674	2473.225	0.551	ʻo ia kekahi.
+PE	PE	2479.551	2480.126	0.575	Pololei.
+PE	PE	2502.840	2503.226	0.386	ʻOia nō.
+PE	PE	2585.022	2585.408	0.386	Hip...
+PE	PE	2589.255	2589.510	0.255	<CROSSTALK ʻĒ, ʻike maka kēlā. CROSSTALK>
+PE	PE	2593.532	2596.148	2.616	<CROSSTALK Nui kēlā kanaka, ʻaʻole ʻo ia walaʻau wale e... i... i... i ia mau mea. CROSSTALK>
+PE	PE	2596.445	2597.419	0.974	<CROSSTALK Nui kēlā kanaka, ʻaʻole ʻo ia walaʻau wale e... i... i... i ia mau mea.
+PE	PE	2598.350	2599.591	1.241	Nui ma laila nō.
+PE	PE	2614.352	2614.919	0.567	Kalani Wili...
+PE	PE	2633.431	2634.090	0.659	ʻOia, ē.
+PE	PE	2634.400	2635.466	1.066	ʻO ia i loko o nā mea...
+PE	PE	2662.635	2663.011	0.376	<CROSSTALK ʻO ia nō.
+PE	PE	2689.595	2689.872	0.277	Pule oʻo. CROSSTALK>
+PE	PE	2842.300	2843.365	1.065	ʻO... Iaʻu i hoʻi mai nō hoʻi ai i kēia ʻāina, a ʻo CROSSTALK>
+PE	PE	2843.672	2844.526	0.854	<CROSSTALK ʻO... Iaʻu i hoʻi mai nō hoʻi ai i kēia ʻāina, a ʻo
+PE	PE	2844.941	2846.085	1.144	ke... ke keiki hoʻi o kēia waha...
+PE	PE	2846.664	2847.919	1.255	<CROSSTALK Kahuna pule ʻo... ʻo Mea, ʻo Kaluaʻaha.
+PE	PE	2848.750	2850.647	1.897	A hahaʻi mai ʻo ia i ka moʻolelo, ʻike maka ʻo ia.
+PE	PE	2852.956	2853.320	0.364	I hana ʻia mai i neʻi nei i... i... i Mea. CROSSTALK>
+PE	PE	2853.914	2855.088	1.174	<CROSSTALK I hana ʻia mai i neʻi nei i... i... i Mea.
+PE	PE	2855.184	2856.309	1.125	Ma kahi o... o... o...
+PE	PE	2857.100	2857.978	0.878	Ma Pūlehu.
+PE	PE	2858.200	2859.735	1.535	E noho ana kekahi kanaka i laila.
+PE	PE	2860.919	2863.221	2.302	ʻO ia... ʻo ia ke kahuna poʻo o... o Molokaʻi nei.
+PE	PE	2865.007	2865.625	0.618	Ma ʻaneʻi nei.
+PE	PE	2866.324	2868.550	2.226	A hele ʻo ia e... e... e walaʻau i... i kēia kahuna. CROSSTALK>
+PE	PE	2869.794	2870.923	1.129	Yeah. Ke keiki a kēia CROSSTALK>
+PE	PE	2872.397	2873.250	0.853	ʻO ke kahuna pule.
+PE	PE	2876.235	2877.800	1.565	ʻO ia, i ia manawa, he, a...
+PE	PE	2878.300	2880.450	2.150	he ilāmuku no... no Honolulu.
+PE	PE	2881.331	2882.450	1.119	He mākaʻi nui no Honolulu.
+PE	PE	2883.054	2884.050	0.996	<CROSSTALK ʻO ia kāna hana i ia manawa.
+PE	PE	2884.800	2887.637	2.837	A, hoʻopukapuka nā kānaka o Oʻahu
+PE	PE	2887.647	2888.450	0.803	i ke kahuna.
+PE	PE	2888.650	2890.647	1.997	A noʻonoʻo ʻo ia i kēia i Molokaʻi nei.
+PE	PE	2890.757	2891.978	1.221	Aia ka kahuna poʻo.
+PE	PE	2892.000	2893.854	1.854	A hoʻomaka ʻo ia e hoʻi mai i... i Molokaʻi nei, ē?
+PE	PE	2893.868	2897.100	3.232	ʻAʻole ʻo ia i ʻikeʻike. Ua ʻike nō ʻo ia i kēlā kanaka, paʻ, ʻaʻole ʻo ia i ʻike i ka hana mana.
+PE	PE	2898.199	2899.971	1.772	A hoʻi mai ʻo ia, hele ʻo ia i laila.
+PE	PE	2900.000	2901.107	1.107	A nīnau aku iā iā:
+PE	PE	2901.266	2901.742	0.476	"ʻĀ,
+PE	PE	2903.000	2904.200	1.200	ua lohe nō hoʻi au, a
+PE	PE	2904.350	2907.150	2.800	ʻo ʻoe ke kahuna poʻo o Molokaʻi nei, kēia manawa."
+PE	PE	2908.500	2909.730	1.230	"A he aha kāu mea e makemake ai?"
+PE	PE	2909.737	2911.246	1.509	"Mamake au e ʻike i kāu mana."
+PE	PE	2912.950	2915.191	2.241	A lawe akula me ʻo ia i kekahi poʻe haole, me ia.
+PE	PE	2915.850	2918.787	2.937	ʻĀ, a ka hōʻea ʻana, a mea mai nei ʻo ia kahuna nei:
+PE	PE	2918.844	2921.463	2.619	"A hoʻi ʻoe. Kiʻi ʻoe he pōhuli maiʻa.
+PE	PE	2921.836	2922.616	0.780	{mūʻū}
+PE	PE	2923.581	2924.625	1.044	Lawe mai ʻoe he keiki,
+PE	PE	2925.100	2925.890	0.790	a i...
+PE	PE	2926.050	2927.324	1.274	a i ʻole he ʻīlio paha.
+PE	PE	2927.897	2929.706	1.809	Ka mea e loaʻa ana iā ʻoe."
+PE	PE	2930.250	2934.772	4.522	A loaʻa iā ia he ʻīlio. Hopu ihola ʻo ia i ia ʻīlio o kekahi poʻe ma ke alanui, a lawe mai ʻo ia, ā.
+PE	PE	2935.272	2935.603	0.331	{amū}
+PE	PE	2935.779	2936.235	0.456	{mūhū}
+PE	PE	2936.272	2936.800	0.528	ʻŌlelo mai.
+PE	PE	2937.000	2939.000	2.000	ʻŌlelo maila ka mea... ka...
+PE	PE	2939.350	2940.838	1.488	ke kahuna: "Hoʻokuʻu, hoʻokuʻu ka ʻīlio."
+PE	PE	2941.036	2942.543	1.507	A mea aku nei, "Ma hope, holo."
+PE	PE	2942.850	2943.831	0.981	"ʻAʻole holo."
+PE	PE	2943.900	2947.669	3.769	A kū nō ka ʻīlio ma laila. Pule maila ke kahuna, a hāʻule i lalo, make.
+PE	PE	2949.300	2950.831	1.531	A hoʻomaka ʻo ia e hoʻi.
+PE	PE	2951.200	2953.500	2.300	Hele ʻo ia e huli i pōhuli maiʻa, a loaʻa ka maiʻa.
+PE	PE	2953.800	2957.640	3.840	Lawe mai ʻo ia i kekahi lā me kekahi poʻe haole i hele mai e ʻike maka lākou.
+PE	PE	2958.450	2961.300	2.850	A hoʻomaka kēia kanaka e... e pule.
+PE	PE	2962.000	2971.400	9.400	Kona pule ʻana, a ka hoʻomaka e ulu ā, a lau ā, a puka mai ka ʻōkaʻi hua ā, a lewalewa mai nā hua, a oʻo ā palahe, heleleʻi.
+PE	PE	2972.050	2973.250	1.200	A eia ka ʻōlelo o kēia kahuna:
+PE	PE	2973.286	2975.477	2.191	"ʻĀ, e ola ʻoe, a ʻai maiʻa ana kākou i kēia lā."
+PE	PE	2977.220	2978.852	1.632	A nīnau aku nei kēia haole:
+PE	PE	2978.949	2984.250	5.301	"He aha ka lōʻihi o kou kali ʻana ā, a hoʻomaka kēia poʻe niu... maiʻa āu hua ā hua, a pala, a ʻai ʻoukou i kēia maiʻa?"
+PE	PE	2985.082	2986.050	0.968	"Mau hola wale nō."
+PE	PE	2987.700	2992.050	4.350	No laila, ʻōlelo ʻia e kānaka o Hawaiʻi nei, ʻaʻole lākou make i ke pōloli.
+PE	PE	2992.600	2994.904	2.304	Poʻe palaualelo wale nō ka poʻe make i ka pōloli.
+PE	PE	2994.948	2996.485	1.537	ʻĀ, e like pū ihola nō ma kēia.
+PE	PE	2996.950	2999.103	2.153	ʻO kēia kanaka hoʻokahi nō, kāhea i kēia iʻa.
+PE	PE	2999.221	3001.816	2.595	A piʻi ka iʻa a kapalili i ke one.
+PE	PE	3004.050	3006.100	2.050	A ua ʻike maka ke kānaka i ka iʻa.
+PE	PE	3007.988	3008.647	0.659	<CROSSTALK No Molokaʻi nei.
+PE	PE	3009.375	3012.700	3.325	Ua kaʻapuni au a puni i nā ʻāina o... o... o Mo... o Hawaiʻi nei.
+PE	PE	3013.065	3015.293	2.228	ʻAʻole wau i lohe i kekahi moʻolelo e like pū me kēia.
+PE	PE	3015.463	3017.500	2.037	Hele nō ka iʻa a pae, a pae i uka o ka maloʻo.
+PE	PE	3017.750	3021.600	3.850	A ʻo nā keiki, ʻo ia ka mea, a, i ke... makemake o kēia ʻelemakule.
+PE	PE	3021.850	3022.772	0.922	I nā kamaliʻi.
+PE	PE	3023.100	3027.088	3.988	ʻO lākou ka mea e hiki ʻole ke hele i ka... i ka lawaiʻa, a ʻo lākou ke hele maila e noi:
+PE	PE	3027.257	3029.271	2.014	"E tūtū, e tūtū, iʻa na kākou."
+PE	PE	3029.943	3031.640	1.697	<CROSSTALK A nā mākua e hōʻuna i nā keiki.
+PE	PE	3031.706	3036.853	5.147	ke ʻike i ke hele i kahakai i ke kai a maloʻo, i loko o nā lālā o kauna mahina, ē?
+PE	PE	3037.319	3038.573	1.254	<CROSSTALK ʻO... ʻoi aku o nā Kū,
+PE	PE	3038.899	3041.492	2.593	<CROSSTALK a ʻo ia mau ʻano, a maloʻo ke kaha...maloʻo ke kai i ke kakahiaka nui.
+PE	PE	3041.537	3043.550	2.013	A hele kēia ʻelemakule i kēia... i kahakai,
+PE	PE	3044.400	3046.199	1.799	nānā iʻa nō hoʻi, a...
+PE	PE	3046.478	3050.206	3.728	A, hoʻouna akula nā mākua i keiki, e ōlelo ʻia: "Kūkū, i iʻa na kākou."
+PE	PE	3050.950	3054.647	3.697	Aʻoʻao nā... nā mākua i nā keiki. Ke hopu i ka iʻa,
+PE	PE	3054.684	3056.589	1.905	ke piha nō kou lima i ka iʻa, pau.
+PE	PE	3057.000	3059.110	2.110	Hōʻoio i ko ʻoukou mea, ʻo ia wale ihola nō kau.
+PE	PE	3059.198	3060.669	1.471	A hoʻopaʻa i ka hiʻu ma ʻaneʻi nei.
+PE	PE	3060.713	3062.963	2.250	A ma ʻaneʻi nei, a ma ʻaneʻi nei, a ma ʻaneʻi nei, ā.
+PE	PE	3063.162	3066.000	2.838	ʻEhia āu iʻa? A, ʻehā ma ʻaneʻi nei, ʻehā ma ʻaneʻi.
+PE	PE	3066.279	3066.750	0.471	A pau.
+PE	PE	3067.700	3072.100	4.400	A inā nunui ka iʻa, well, hoʻokahi nō iʻa nunui, a ʻo ia ʻōʻio nunui, a ʻo ia mau ʻano.
+PE	PE	3073.100	3074.140	1.040	ʻO nā iʻa kū,
+PE	PE	3074.400	3075.700	1.300	a ʻo ia ka hana a kēia ʻelemakule.
+PE	PE	3076.100	3079.743	3.643	Kāhea nō i ka iʻa, a ʻo ia kāna ʻōlelo kaulana i... i kēia poʻe kamaliʻi.
+PE	PE	3079.765	3082.831	3.066	"ʻAe, he ʻai iʻa ana kahi kākou iā ʻoe, iā ʻoukou."
+PE	PE	3084.824	3085.191	0.367	Pehea?
+PE	PE	3085.803	3086.360	0.557	<CROSSTALK Kahimakaʻū.
+PE	PE	3087.563	3088.350	0.787	Kahimakaʻū.
+PE	PE	3092.157	3092.397	0.240	<CROSSTALK ʻAʻole.
+PE	PE	3092.422	3093.312	0.890	No... ʻo... ʻo... ʻo Mea...
+PE	PE	3093.950	3094.647	0.697	No Pūlehu.
+PE	PE	3096.385	3096.713	0.328	<CROSSTALK Ma uka o ia wahi.
+PE	PE	3097.250	3097.482	0.232	Kokoke aku i Mea, i... CROSSTALK>
+PE	PE	3097.892	3099.213	1.321	<CROSSTALK Kokoke aku i Mea, i...
+PE	PE	3100.515	3101.550	1.035	kahi puʻu...
+PE	PE	3104.700	3106.350	1.650	ʻO ia ʻano hāʻawi hoʻokahi nō.
+PE	PE	3106.860	3109.014	2.154	ʻO koʻu kupuna kāne, e like pū ihola me ia.
+PE	PE	3110.573	3111.551	0.978	ʻO... ʻo Malailua.
+PE	PE	3113.059	3113.492	0.433	ʻĀ...
+PE	PE	3113.650	3115.050	1.400	He maʻauʻauwā kāna hana.
+PE	PE	3115.700	3118.507	2.807	Hele nō hoʻi i kona ʻāina hānau i Kona.
+PE	PE	3118.963	3120.050	1.087	ʻO ia kona ʻāina hānau.
+PE	PE	3120.450	3124.550	4.100	A ma muli aku o ka hoʻomaka ʻana e kaua o Kamehameha me...
+PE	PE	3125.050	3126.050	1.000	me Keōua mā,
+PE	PE	3126.456	3127.150	0.694	ʻo Kona,
+PE	PE	3127.235	3128.550	1.315	a hoʻomaka ʻano ʻē.
+PE	PE	3128.802	3134.434	5.632	A kīpoku nā mākua iā lākou e hele, i... i... i loaʻa ke ola i nā keiki.
+PE	PE	3134.443	3137.353	2.910	A ka poʻe i noho i ka ʻāina, pau aku ana lākou i ka make.
+PE	PE	3138.341	3140.816	2.475	<CROSSTALK A ʻo ia ko lākou hele ʻana mai, mai Kona mai ā iā Kōhala, ā.
+PE	PE	3140.875	3142.919	2.044	A hōʻea i... i... i kahi, i Koʻolau.
+PE	PE	3144.007	3146.022	2.015	A loaʻa ana... a male i nā wāhine o Koʻolau.
+PE	PE	3146.059	3148.066	2.007	A puka mai nā mākua.
+PE	PE	3148.272	3149.200	0.928	A pēlā ihola.
+PE	PE	3149.350	3153.074	3.724	A aia iā lākou i kēia, a, haʻawina hoʻokahi nō.
+PE	PE	3157.286	3157.940	0.654	Ō.
+PE	PE	3158.150	3161.700	3.550	Nā hana mana āna i hana ai, a ʻo ia nō kēia, ʻo ka mea...
+PE	PE	3163.162	3164.100	0.938	kālua puaʻa.
+PE	PE	3165.154	3165.950	0.796	ʻAʻohe pahu o pahi.
+PE	PE	3166.400	3167.971	1.571	Ka mea nō, pule ihola nō.
+PE	PE	3169.617	3170.345	0.728	Make ka puaʻa.
+PE	PE	3172.000	3173.382	1.382	Pule wale nō, make ka puaʻa.
+PE	PE	3176.171	3177.150	0.979	<CROSSTALK ʻAʻole, ʻaʻole, ʻē... ʻē... ʻē... me ka pahi, ʻaʻole.
+PE	PE	3179.774	3182.750	2.976	<CROSSTALK A kaʻu wahine mua, a kona... kona makua kāne, a pēlā ihola.
+PE	PE	3185.300	3186.478	1.178	Nā kānaka o ia manawa.
+PE	PE	3187.819	3188.647	0.828	<CROSSTALK Pule wale nō, a make ka puaʻa.
+PE	PE	3191.950	3193.400	1.450	Aia iā lākou kēlā haʻawina.
+PE	PE	3194.348	3194.588	0.240	Pe...
+PE	PE	3195.450	3199.100	3.650	Nā loina lawaiʻa, aʻu i kamaʻāina ai, i lohe ai mai nā kūpuna mai.
+PE	PE	3199.550	3202.250	2.700	A inā ʻoe hele i kahakai, he ʻāina kai malihini,
+PE	PE	3203.000	3206.050	3.050	āhā, kuʻi paha ʻo ia i ka ʻōpihi,
+PE	PE	3206.441	3207.632	1.191	a ʻohi i ka limu,
+PE	PE	3207.740	3208.372	0.632	ʻaʻole ʻai!
+PE	PE	3210.375	3211.050	0.675	Mai ʻai ʻoe!
+PE	PE	3211.900	3213.522	1.622	A, ʻo ka...
+PE	PE	3213.735	3217.700	3.965	ka pōlima e loaʻa ana iā ʻoe, e... e kai... kuʻi nei ʻoe i ka ʻōpihi, a piha ka pōlima,
+PE	PE	3217.993	3218.900	0.907	a hoʻolei i kahakai.
+PE	PE	3219.618	3220.706	1.088	A kāhea aku ʻoe i ke kai.
+PE	PE	3220.772	3222.750	1.978	"I ke kai ē, a ʻai aku nō hoʻi i kāu.
+PE	PE	3223.154	3224.750	1.596	Ke kai ʻino, lawe i ka ʻino o ke kai.
+PE	PE	3225.096	3228.200	3.104	A kai, a, kala, a kala ana, i nā hemahema.
+PE	PE	3228.728	3232.200	3.472	A kai hoʻopōmaikaʻi, a ʻo ia kāu e hoʻopōmaikaʻi mai iaʻu i kēia lā."
+PE	PE	3232.800	3234.677	1.877	A pēlā ʻoe e kaukau ai i ke kai.
+PE	PE	3235.434	3237.250	1.816	ʻAʻole ʻoe ʻai kekahi mea.
+PE	PE	3237.785	3239.600	1.815	<CROSSTALK Aia a pau kāu lawaiʻa ʻana,
+PE	PE	3239.662	3243.228	3.566	a... a laila ʻoe ʻai, a hoʻi mai ʻoe a ʻai.
+PE	PE	3244.450	3245.550	1.100	A ua ʻike au i kēlā.
+PE	PE	3246.350	3247.544	1.194	Hele... hele wau me...
+PE	PE	3247.700	3249.050	1.350	me Helela.
+PE	PE	3249.890	3250.900	1.010	Kēia hele ʻana,
+PE	PE	3251.493	3254.050	2.557	ke ʻano nō hoʻi o kānaka, a ʻakahi nō e hele i kahakai,
+PE	PE	3254.573	3254.963	0.390	{ʻuhū}
+PE	PE	3255.022	3256.772	1.750	kuʻi ka ʻōpihi, ka hāʻukeʻuke.
+PE	PE	3257.022	3259.047	2.025	A kōhi nō, a ke ʻai nei. 
+PE	PE	3259.070	3260.046	0.976	Mālie ke kai.
+PE	PE	3260.800	3266.956	6.156	Ka mea ʻāpiki, piʻi mai ke kai, a luhiluhi ua wahi kanaka nei i loko o kai. ʻAkahi heʻe nalu, a ʻalua nalu, ʻakolu nō.
+PE	PE	3267.021	3268.823	1.802	Kokoke ia a make pēia ua kanaka nei.
+PE	PE	3270.125	3271.566	1.441	A pae i uka o ke kula.
+PE	PE	3272.300	3274.831	2.531	Aia ka mālie o ke kai, ma muli o kēlā ʻai,
+PE	PE	3275.473	3277.294	1.821	<CROSSTALK a ʻo ia ihola ke kanawai o ka poʻe hele lawaiʻa.
+PE	PE	3278.050	3280.100	2.050	ʻAʻole ʻōlelo aʻe, "E... e hele kākou i kahakai."
+PE	PE	3281.900	3283.884	1.984	"Hele kākou i ka ʻauana." A ʻo ia ka ʻōlelo o...
+PE	PE	3284.000	3284.350	0.350	o ke kāhiko nei. CROSSTALK>
+PE	PE	3285.639	3286.581	0.942	A holoholo.
+PE	PE	3287.000	3287.985	0.985	A hele i ka ʻauana.
+PE	PE	3293.958	3294.455	0.497	<CROSSTALK ʻĀ...
+PE	PE	3295.191	3295.713	0.522	ʻAe.
+PE	PE	3296.150	3297.434	1.284	Pakalaki. {ʻakaʻaka}
+PE	PE	3298.191	3299.985	1.794	Pēia aku, pēia lākou e ʻōlelo...
+PE	PE	3301.200	3302.794	1.594	ʻAe, no ia mau lā ia.
+PE	PE	3312.250	3313.081	0.831	Kaʻuakea.
+PE-crosstalk	PE-crosstalk	201.910	202.157	0.247	<CROSSTALK Ka ʻāpana mua o... o ke ʻekalesia, CROSSTALK>
+PE-crosstalk	PE-crosstalk	250.617	250.921	0.304	<CROSSTALK Iā lā... Pūlehu. CROSSTALK>
+PE-crosstalk	PE-crosstalk	252.746	252.975	0.229	<CROSSTALK Ia helu... CROSSTALK>
+PE-crosstalk	PE-crosstalk	331.231	331.459	0.228	<CROSSTALK Keoki Pūkuniahi kēia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	334.966	335.489	0.523	<CROSSTALK Ka manawa e unuhi ana ʻo ia i... i ka Puke Molamona ma ka ʻōlelo Hawaiʻi. CROSSTALK>
+PE-crosstalk	PE-crosstalk	335.693	336.091	0.398	<CROSSTALK ʻŌlelo makua. CROSSTALK>
+PE-crosstalk	PE-crosstalk	354.409	355.881	1.472	<CROSSTALK ʻĀ ʻoia, yeah, yeah, yeah, ka... CROSSTALK>
+PE-crosstalk	PE-crosstalk	360.852	361.318	0.466	<CROSSTALK No, make ʻo ia i ka makahiki ʻumi kūmāiwa me ʻeiwa. CROSSTALK>
+PE-crosstalk	PE	374.797	375.551	0.754	<CROSSTALK ʻIke pū i kā lākou... CROSSTALK>
+PE-crosstalk	PE-crosstalk	401.076	401.567	0.491	<CROSSTALK ʻĀ ʻoia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	409.122	410.146	1.024	<CROSSTALK ...i kēia mea. CROSSTALK>
+PE-crosstalk	PE-crosstalk	415.188	415.467	0.279	<CROSSTALK {ʻuhū} CROSSTALK>
+PE-crosstalk	PE-crosstalk	529.817	530.067	0.250	<CROSSTALK ʻO ia nā wahi ʻauʻau o nā aliʻi i ia manawa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	610.308	610.680	0.372	<CROSSTALK puka mai nei. CROSSTALK>
+PE-crosstalk	PE-crosstalk	655.855	656.874	1.019	<CROSSTALK ʻO... ʻo... ʻo Keʻanae. CROSSTALK>
+PE-crosstalk	PE-crosstalk	754.713	755.526	0.813	<CROSSTALK Keoki Pūkuniahi me CROSSTALK>
+PE-crosstalk	PE-crosstalk	761.442	761.827	0.385	<CROSSTALK He... he... poʻe ukali i hele like me lākou mai Kula mai. CROSSTALK>
+PE-crosstalk	PE-crosstalk	800.423	800.864	0.441	<CROSSTALK Loaʻa iā ia kēia haʻawina. CROSSTALK>
+PE-crosstalk	PE-crosstalk	863.894	864.173	0.279	<CROSSTALK ʻO... ʻo ia mau wahi like ʻole... CROSSTALK>
+PE-crosstalk	PE-crosstalk	864.922	865.336	0.414	<CROSSTALK Nui loa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	871.048	871.586	0.538	<CROSSTALK o ke ʻekalesia! CROSSTALK>
+PE-crosstalk	PE-crosstalk	880.961	881.384	0.423	<CROSSTALK ʻEʻole... i... Ma kahi wale nō, no ka mea, e... he wahi ʻewalu paha? ʻohana, a, so... {ʻakaʻaka} CROSSTALK>
+PE-crosstalk	PE-crosstalk	888.336	889.067	0.731	<CROSSTALK ʻEkolu haneli ka poʻe i komo ai i ke ʻekalesia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	889.750	889.962	0.212	<CROSSTALK ʻEkolu haneli ka poʻe i komo ai i ke ʻekalesia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	891.009	891.356	0.347	<CROSSTALK Nui ka poʻe o ia, o ʻō. CROSSTALK>
+PE-crosstalk	PE-crosstalk	891.668	892.452	0.784	<CROSSTALK Nui ka poʻe o ia, o ʻō. CROSSTALK>
+PE-crosstalk	PE-crosstalk	909.240	909.894	0.654	<CROSSTALK Kēlā ʻiliʻili ʻo... ʻo Mea, ʻo Waiahole, a ua nemonemo kēlā eia o ka kahawai. CROSSTALK>
+PE-crosstalk	PE-crosstalk	910.711	911.144	0.433	<CROSSTALK Kēlā ʻiliʻili ʻo... ʻo Mea, ʻo Waiahole, a ua nemonemo kēlā eia o ka kahawai. CROSSTALK>
+PE-crosstalk	PE-crosstalk	921.924	922.302	0.378	<CROSSTALK Mālie. CROSSTALK>
+PE-crosstalk	PE-crosstalk	971.019	971.577	0.558	<CROSSTALK Piha ka manaʻoʻiʻo. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1005.625	1005.875	0.250	<CROSSTALK ʻĀ, ʻumi kūmāiwa haneli, yeah, yeah. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1007.124	1007.602	0.478	<CROSSTALK Kanalima makahiki. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1010.704	1010.977	0.273	<CROSSTALK ʻAʻole wau i hui me ia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1015.284	1015.840	0.556	<CROSSTALK A i Keʻanae nō wau, a aia i mea lākou, i... Honolulu. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1025.011	1025.244	0.233	<CROSSTALK Ke au kahiko. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1033.841	1034.260	0.419	<CROSSTALK ʻO wau kekahi i... ʻē... o kēlā... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1035.290	1035.705	0.415	<CROSSTALK ʻO wau kekahi i... ʻē... o kēlā... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1039.080	1039.348	0.268	<CROSSTALK i kēlā hoʻolaʻa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1045.965	1046.886	0.921	<CROSSTALK ʻĀ, ʻo wau. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1115.557	1116.193	0.636	<CROSSTALK Lāʻie... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1155.693	1155.897	0.204	<CROSSTALK ʻĒa, hoa kūkā i noho... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1156.499	1156.988	0.489	<CROSSTALK ʻĒa, hoa kūkā i noho... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1240.057	1240.397	0.340	<CROSSTALK I ia manawa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1308.705	1309.200	0.495	<CROSSTALK kāhiko. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1314.162	1314.449	0.287	<CROSSTALK A hoʻi aku ʻo ia i ia, pa... hoʻopau kona misiona, ā. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1460.670	1461.261	0.591	<CROSSTALK ʻElua māmā. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1531.420	1531.783	0.363	<CROSSTALK ʻĀ! CROSSTALK>
+PE-crosstalk	PE-crosstalk	1539.551	1540.136	0.585	<CROSSTALK Kula wai, ku... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1564.625	1565.363	0.738	<CROSSTALK palela, a haʻa... a hele i uka o laila, hoʻopiha i ka wai, a pau, a hoʻihoʻi mai. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1572.091	1572.454	0.363	<CROSSTALK Kūpilikiʻi ia noho ʻana o ia manawa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1575.625	1576.034	0.409	<CROSSTALK Naʻu... Naʻu nō i kūkulu koʻu hale. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1592.636	1592.976	0.340	<CROSSTALK ʻO ia, he kamanā nō, a... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1593.806	1594.363	0.557	<CROSSTALK ʻO ia, he kamanā nō, a... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1594.760	1595.067	0.307	<CROSSTALK He... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1597.386	1597.795	0.409	<CROSSTALK Hele nō i ka hana a ke Akua nō hoʻi, ā... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1628.695	1629.027	0.332	<CROSSTALK I... i ia n... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1629.392	1629.824	0.432	<CROSSTALK ʻĒ. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1630.511	1630.886	0.375	<CROSSTALK ʻO... ʻo... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1632.229	1632.492	0.263	<CROSSTALK Nā hōʻano o nā hā... lā hope. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1654.579	1655.124	0.545	<CROSSTALK Iā haʻi... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1655.920	1656.390	0.470	<CROSSTALK No, iā... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1658.749	1659.067	0.318	<CROSSTALK ʻO ia ka p... mea... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1659.920	1660.261	0.341	<CROSSTALK ka pahu leka i ia manawa, ē? CROSSTALK>
+PE-crosstalk	PE-crosstalk	1661.704	1662.170	0.466	<CROSSTALK Ka pahu o... poʻo o ka hale leka nui. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1663.511	1663.841	0.330	<CROSSTALK Ka pahu o... poʻo o ka hale leka nui. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1708.238	1708.650	0.412	<CROSSTALK "Kēnā kanaka, he kanaka pālauʻōlelo," a... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1740.166	1740.870	0.704	<CROSSTALK ^^^ CROSSTALK>
+PE-crosstalk	PE-crosstalk	1831.990	1832.193	0.203	<CROSSTALK uka o Mānoa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1929.318	1929.625	0.307	<CROSSTALK ʻEono kanaka i hāpai iā ia ā hōʻea i ke kahawai. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1931.011	1931.364	0.353	<CROSSTALK Yes. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1931.568	1932.102	0.534	<CROSSTALK Aia ʻo ia ma kahi o ka... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1941.386	1942.057	0.671	<CROSSTALK Aia ma kahi o ka ʻekolu haneli pauna. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1946.284	1946.739	0.455	<CROSSTALK ʻĀ... CROSSTALK>
+PE-crosstalk	PE-crosstalk	1950.851	1951.101	0.250	<CROSSTALK He ʻano keʻokeʻo nō, e like pū me kē... ko kāua keʻokeʻo nō. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1954.159	1954.545	0.386	<CROSSTALK He ʻano ʻehuʻehu kēia mea. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1955.142	1955.415	0.273	<CROSSTALK ʻĒ. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1956.023	1956.375	0.352	<CROSSTALK ʻĒ. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1992.761	1993.318	0.557	<CROSSTALK ʻO wau a me koʻu kupuna wahine. CROSSTALK>
+PE-crosstalk	PE-crosstalk	1996.942	1997.209	0.267	<CROSSTALK Yeah. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2008.423	2008.739	0.316	<CROSSTALK Kuleana... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2012.278	2012.743	0.465	<CROSSTALK ʻĒ, ʻē. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2018.658	2019.124	0.466	<CROSSTALK {mū} CROSSTALK>
+PE-crosstalk	PE-crosstalk	2020.375	2021.045	0.670	<CROSSTALK Poeko. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2022.363	2022.761	0.398	<CROSSTALK ʻOia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2040.259	2040.861	0.602	<CROSSTALK Ma kēia... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2051.091	2051.466	0.375	<CROSSTALK ʻĀ... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2074.227	2074.579	0.352	<CROSSTALK ʻOia... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2080.374	2081.216	0.842	<CROSSTALK ʻAʻole nō... ʻaʻole nō... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2119.886	2121.908	2.022	<CROSSTALK Yeah, ʻo ʻEma mā nō hoʻi. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2135.045	2135.500	0.455	<CROSSTALK ʻĒ. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2143.810	2145.017	1.207	<CROSSTALK Auē, auē. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2163.068	2164.181	1.113	<CROSSTALK ʻIhiʻihi nā hana a pau loa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2196.386	2196.682	0.296	<CROSSTALK Piha nō i ka wā kahiko. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2204.147	2205.079	0.932	<CROSSTALK He kī... kīkoʻolā kēnā ʻōlelo o... o... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2205.522	2206.450	0.928	<CROSSTALK He kī... kīkoʻolā kēnā ʻōlelo o... o... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2212.784	2213.340	0.556	<CROSSTALK ʻAʻole lākou... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2213.890	2214.512	0.622	<CROSSTALK ʻĀ ʻoia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2215.807	2216.329	0.522	<CROSSTALK Pololei. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2217.329	2217.840	0.511	<CROSSTALK Pololei. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2243.761	2244.193	0.432	<CROSSTALK Yes... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2245.318	2245.806	0.488	<CROSSTALK Yeah, i... i... i hea i... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2246.420	2246.636	0.216	<CROSSTALK Yeah, i... i... i hea i... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2246.795	2247.931	1.136	<CROSSTALK He kiʻo wai ma laila. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2248.180	2248.477	0.297	<CROSSTALK ʻAʻohe wai i ia manawa, ʻē. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2249.180	2249.726	0.546	<CROSSTALK ʻAʻohe wai i ia manawa, ʻē. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2250.146	2250.396	0.250	<CROSSTALK ʻAʻole... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2250.442	2250.840	0.398	<CROSSTALK ʻAʻole... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2251.703	2252.215	0.512	<CROSSTALK I ia... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2253.227	2253.897	0.670	<CROSSTALK ʻĀ ʻoia. Ua ʻike like kāua. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2255.451	2255.760	0.309	<CROSSTALK Ua hele like kāua i laila e ʻike ai. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2282.248	2282.748	0.500	<CROSSTALK ʻO ia... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2286.454	2286.875	0.421	<CROSSTALK A... ʻo ia ko... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2287.600	2287.868	0.268	<CROSSTALK ʻO ke... CROSSTALK>
+PE-crosstalk	PE-crosstalk	2318.187	2318.596	0.409	<CROSSTALK ʻĀ ʻoia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2338.601	2338.874	0.273	<CROSSTALK A m... mālama i ka hālāwai mai i ka ʻauinalā. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2396.760	2397.328	0.568	<CROSSTALK o Iēhowa, CROSSTALK>
+PE-crosstalk	PE-crosstalk	2411.659	2411.885	0.226	<CROSSTALK A kau lākou ma ʻō. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2419.351	2420.237	0.886	<CROSSTALK Hu-ui! CROSSTALK>
+PE-crosstalk	PE-crosstalk	2445.582	2445.861	0.279	<CROSSTALK Auē! CROSSTALK>
+PE-crosstalk	PE-crosstalk	2458.026	2458.772	0.746	<CROSSTALK ʻĀ, na kēia kanaka, CROSSTALK>
+PE-crosstalk	PE-crosstalk	2462.500	2462.931	0.431	<CROSSTALK "Pili pū noʻu naʻau e like pū nō me ka poʻe a pau e manaʻoʻiʻo mai nei iaʻu. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2537.636	2538.509	0.873	<CROSSTALK ʻĒ, ʻo ia nō. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2589.036	2589.245	0.209	<CROSSTALK ʻĒ, ʻike maka kēlā. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2589.520	2590.003	0.483	<CROSSTALK ʻĒ, ʻike maka kēlā. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2593.146	2593.522	0.376	<CROSSTALK Nui kēlā kanaka, ʻaʻole ʻo ia walaʻau wale e... i... i... i ia mau mea. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2596.158	2596.435	0.277	<CROSSTALK Nui kēlā kanaka, ʻaʻole ʻo ia walaʻau wale e... i... i... i ia mau mea. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2613.135	2613.795	0.660	<CROSSTALK Yeah, yeah. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2843.375	2843.662	0.287	<CROSSTALK ʻO... Iaʻu i hoʻi mai nō hoʻi ai i kēia ʻāina, a ʻo CROSSTALK>
+PE-crosstalk	PE-crosstalk	2846.352	2846.654	0.302	<CROSSTALK Kahuna pule ʻo... ʻo Mea, ʻo Kaluaʻaha. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2853.330	2853.904	0.574	<CROSSTALK I hana ʻia mai i neʻi nei i... i... i Mea. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2868.560	2868.787	0.227	<CROSSTALK A hele ʻo ia e... e... e walaʻau i... i kēia kahuna. CROSSTALK>
+PE-crosstalk	PE-crosstalk	2875.780	2876.102	0.322	<CROSSTALK ʻAʻole. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3007.757	3007.978	0.221	<CROSSTALK No Molokaʻi nei. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3029.661	3029.933	0.272	<CROSSTALK A nā mākua e hōʻuna i nā keiki. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3038.595	3038.889	0.294	<CROSSTALK a ʻo ia mau ʻano, a maloʻo ke kaha...maloʻo ke kai i ke kakahiaka nui. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3095.308	3095.617	0.309	<CROSSTALK ʻOia. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3095.757	3096.375	0.618	<CROSSTALK Ma uka o ia wahi. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3097.492	3097.882	0.390	<CROSSTALK Kokoke aku i Mea, i... CROSSTALK>
+PE-crosstalk	PE-crosstalk	3137.912	3138.331	0.419	<CROSSTALK A ʻo ia ko lākou hele ʻana mai, mai Kona mai ā iā Kōhala, ā. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3174.507	3176.161	1.654	<CROSSTALK ʻAʻole, ʻaʻole, ʻē... ʻē... ʻē... me ka pahi, ʻaʻole. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3179.515	3179.764	0.249	<CROSSTALK A kaʻu wahine mua, a kona... kona makua kāne, a pēlā ihola. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3187.375	3187.809	0.434	<CROSSTALK Pule wale nō, a make ka puaʻa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3275.198	3275.463	0.265	<CROSSTALK a ʻo ia ihola ke kanawai o ka poʻe hele lawaiʻa. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3284.360	3284.999	0.639	<CROSSTALK o ke kāhiko nei. CROSSTALK>
+PE-crosstalk	PE-crosstalk	3293.595	3293.948	0.353	<CROSSTALK ʻĀ... CROSSTALK>
+PE-loanword		132.726	133.190	0.464	plantation
+PE-loanword		228.260	228.616	0.356	uncle
+PE-loanword		419.475	420.546	1.071	Doctor Mea...
+PE-loanword		421.300	421.875	0.575	Cannon.
+PE-loanword		423.907	424.458	0.551	overseer
+PE-loanword		488.193	489.092	0.899	o December
+PE-loanword		494.577	495.738	1.161	On December the twelfth.
+PE-loanword		518.150	519.126	0.976	ʻo River Street.
+PE-loanword		573.988	575.081	1.093	ʻo Hiram Clark,
+PE-loanword		611.519	612.048	0.529	ʻO Keeler.
+PE-loanword		755.542	755.830	0.288	Keeler.
+PE-loanword		968.024	968.572	0.548	Right.
+PE-loanword		1019.811	1021.093	1.282	theater, ʻo Princess Theater
+PE-loanword		1023.961	1024.597	0.636	Orpheum.
+PE-loanword		1048.807	1050.284	1.477	ʻO Abbie Merseberg. 
+PE-loanword		1056.432	1056.958	0.526	Fieldgrove.
+PE-loanword		1065.568	1066.127	0.559	ʻo Lydia.
+PE-loanword		1068.466	1068.966	0.500	ʻO Cummings ia hoʻi, i ia manawa. CROSSTALK>
+PE-loanword		1070.489	1070.932	0.443	Colburn.
+PE-loanword		1073.051	1074.100	1.049	a Hattie McFarland.
+PE-loanword		1075.348	1076.153	0.805	George Mossman.
+PE-loanword		1088.600	1089.307	0.707	Frank Woolley!
+PE-loanword		1094.305	1094.603	0.298	Ivy, me... me kēia aku... me... me... me ka CROSSTALK>
+PE-loanword		1095.384	1096.009	0.625	<CROSSTALK Ivy, me... me kēia aku... me... me... me ka
+PE-loanword		1096.034	1096.431	0.397	sister.
+PE-loanword		1098.125	1099.239	1.114	Violet Meyer, ʻā ʻoia, Violet Meyer, CROSSTALK>
+PE-loanword		1100.050	1100.950	0.900	Rudolph Meyer.
+PE-loanword		1132.989	1134.797	1.808	ʻĒ, Ce... No, i kēlā assembly,
+PE-loanword		1135.882	1136.941	1.059	go through the mea,
+PE-loanword		1144.614	1145.670	1.056	President Heber J Grant.
+PE-loanword		1150.867	1151.140	0.273	<CROSSTALK Grant them... CROSSTALK>
+PE-loanword		1152.034	1152.421	0.387	Yeah, Anthony... Lu... Lund kēia. CROSSTALK>
+PE-loanword		1158.034	1158.670	0.636	President Grant.
+PE-loanword		1190.546	1191.428	0.882	Heber J. Grant.
+PE-loanword		1210.557	1211.193	0.636	credential
+PE-loanword		1234.745	1235.523	0.778	Clarence Kinney.
+PE-loanword		1238.545	1239.221	0.676	elders' quorum
+PE-loanword		1254.809	1255.241	0.432	credential
+PE-loanword		1268.309	1269.733	1.424	U.S. Engineers' Department.
+PE-loanword		1270.338	1270.940	0.602	overseer.
+PE-loanword		1273.246	1273.856	0.610	Pearl City.
+PE-loanword		1274.672	1274.960	0.288	So,
+PE-loanword		1276.814	1277.771	0.957	 Ford Island. {ʻakaʻaka}
+PE-loanword		1277.932	1279.400	1.468	That small little island.
+PE-loanword		1282.487	1284.131	1.644	Pearl City me Navy Yard.
+PE-loanword		1298.200	1300.057	1.857	our senior elder, Elder Bliss,
+PE-loanword		1537.791	1538.512	0.721	tank water.
+PE-loanword		1605.713	1606.645	0.932	E. Wesley Smith.
+PE-loanword		1614.483	1614.898	0.415	guest.
+PE-loanword		1656.522	1657.073	0.551	Frank Woolley.
+PE-loanword		1675.457	1675.847	0.390	chairman:
+PE-loanword		1845.795	1846.749	0.954	Jonah Wahinepeʻe.
+PE-loanword		2053.174	2054.191	1.017	Abraham Fernandez
+PE-loanword		2066.011	2066.587	0.576	Navy Yard.
+PE-loanword		2069.443	2069.932	0.489	ʻO Minerva.
+PE-loanword		2075.945	2076.558	0.613	<CROSSTALK ʻĀ, Eddie Fernandez
+PE-loanword		2158.896	2159.345	0.449	That...
+PE-loanword		2260.407	2260.728	0.321	Cockett.
+PE-loanword		2268.613	2269.172	0.559	Pia Cockett.
+PE-loanword		2269.511	2270.149	0.638	[Victor Reyes]... CROSSTALK>
+PE-loanword		2434.260	2434.619	0.359	<CROSSTALK ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah. CROSSTALK>
+PE-loanword		2435.616	2436.012	0.396	<CROSSTALK ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah. CROSSTALK>
+PE-loanword		2436.418	2436.635	0.217	<CROSSTALK ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah.
+PE-loanword		2471.716	2472.661	0.945	ʻO Kim Fah Chong,
+PE-loanword		2788.574	2788.931	0.357	Joseph Moa. CROSSTALK>
+PE-loanword		2799.649	2799.875	0.226	<CROSSTALK Ben ʻŌhai.
+PE-loanword		2844.534	2844.898	0.364	Hitchcock
+PE-loanword		3101.588	3102.662	1.074	That, uh, hospital.
+PE-loanword		3304.993	3306.375	1.382	Oh yeah, that's a good one.
+PE-loanword-crosstalk	PE-loanword-crosstalk	1068.976	1069.636	0.660	<CROSSTALK ʻO Cummings ia hoʻi, i ia manawa. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1094.613	1095.374	0.761	<CROSSTALK Ivy, me... me kēia aku... me... me... me ka CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1097.284	1097.739	0.455	<CROSSTALK Violet. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1099.249	1099.863	0.614	<CROSSTALK Violet Meyer, ʻā ʻoia, Violet Meyer, CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1118.091	1118.625	0.534	<CROSSTALK John Broad. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1132.136	1132.458	0.322	<CROSSTALK assembly. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1152.431	1153.192	0.761	<CROSSTALK Yeah, Anthony... Lu... Lund kēia. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	1153.375	1153.898	0.523	<CROSSTALK Yeah, Anthony... Lu... Lund kēia. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2119.886	2121.908	2.022	<CROSSTALK /ʻEma/ for /Emma/ CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2433.681	2434.250	0.569	<CROSSTALK ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2434.629	2435.606	0.977	<CROSSTALK ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2436.022	2436.408	0.386	<CROSSTALK ʻŌ, ʻō, yeah, yeah, yeah, ʻē, ʻē, ʻē, yeah, i kēnā wahi. Yeah, yeah, yeah, yeah. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2436.720	2437.228	0.508	<CROSSTALK That's right. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2788.941	2789.257	0.316	<CROSSTALK Joseph Moa. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2799.331	2799.639	0.308	<CROSSTALK Ben ʻŌhai. CROSSTALK>
+PE-loanword-crosstalk	PE-loanword-crosstalk	2871.000	2871.249	0.249	<CROSSTALK Hitchcock. CROSSTALK>
+PE-notes	PE	47.900	52.720	4.820	<CROSSTALK Variant [tūmāwalu] for /kūmāwalu/; variant /kumāmāiwa/ for /kūmāiwa/ CROSSTALK>
+PE-notes	PE	55.840	59.600	3.760	<CROSSTALK Variant /kumāmāwalu/ for /kūmāwalu/ CROSSTALK>
+PE-notes	PE	104.651	112.431	7.780	<CROSSTALK Variant [makahiti] for /makahiki/ CROSSTALK>
+PE-notes	PE	112.646	118.685	6.039	<CROSSTALK Variant [kura] for /kula/; [ʻankala] for /ʻanakala/ CROSSTALK>
+PE-notes	PE	134.471	135.314	0.843	<CROSSTALK Variant [kahito] for /kahiko/ CROSSTALK>
+PE-notes	PE	226.660	228.237	1.577	<CROSSTALK Check last part. CROSSTALK>
+PE-notes	PE	228.627	231.607	2.980	<CROSSTALK Check last part. CROSSTALK>
+PE-notes	PE	231.690	235.400	3.710	<CROSSTALK Variant [kūmamākolu] for /kūmākolu/ CROSSTALK>
+PE-notes	PE	236.600	240.143	3.543	<CROSSTALK [ʻante] for /auntie/ CROSSTALK>
+PE-notes	PE	284.666	288.092	3.426	<CROSSTALK [ʻante] for /auntie/ CROSSTALK>
+PE-notes	PE	301.200	302.950	1.750	<CROSSTALK [en] for /and/ CROSSTALK>
+PE-notes	PE	316.017	318.170	2.153	<CROSSTALK [paʻ] for /but/ CROSSTALK>
+PE-notes	PE	337.634	340.918	3.284	<CROSSTALK [ʻante] for /auntie/ CROSSTALK>
+PE-notes	PE	369.280	369.788	0.508	<CROSSTALK Check; hard to hear CROSSTALK>
+PE-notes	PE	445.850	447.667	1.817	<CROSSTALK PEPEKE-SVC -- good instance of serial verb with [hele lawe] CROSSTALK>
+PE-notes	PE	501.150	502.846	1.696	<CROSSTALK Is it really variant [nākou] for /lākou/? CROSSTALK>
+PE-notes	PE	503.000	506.740	3.740	<CROSSTALK PEPEKE-UA -- good example of experiential perfect! CROSSTALK>
+PE-notes	PE	507.150	511.577	4.427	<CROSSTALK Really good token in variant [ta] for /ka/, but sounds extremely palatalized. CROSSTALK>
+PE-notes	PE	538.837	542.400	3.563	<CROSSTALK PEPEKE-SEM -- interesting distributive construction about each X holding a stone CROSSTALK>
+PE-notes	PE	617.800	620.087	2.287	<CROSSTALK PEPEKE-ARG -- interesting placement of /lāua/ here CROSSTALK>
+PE-notes	PE	678.200	682.952	4.752	<CROSSTALK [in ʻen] for /and then/ CROSSTALK>
+PE-notes	PE	716.950	720.423	3.473	<CROSSTALK Last vowel in /aku/ is devoiced, but clearly audible CROSSTALK>
+PE-notes	PE	724.650	727.077	2.427	<CROSSTALK Devoiced /aku/, but burst audible CROSSTALK>
+PE-notes	PE	779.413	789.096	9.683	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+PE-notes	PE	796.250	797.231	0.981	<CROSSTALK Unattested variant here for /poeko/, check CROSSTALK>
+PE-notes	PE	818.700	820.325	1.625	<CROSSTALK Peculiar variant [kuʻu] for /kū/ (confirmed in Praat), where voicing stops (maybe emphatic??), but CK writes <ku> in transcript -- check CROSSTALK>
+PE-notes	PE	821.163	822.192	1.029	<CROSSTALK L-vocalized token obtains variant [iuna] for /luna/ CROSSTALK>
+PE-notes	PE	828.066	829.932	1.866	<CROSSTALK Hard to hear determiner for Kākokila—[te] or [nei] or [nā?], CK writes <ke> CROSSTALK>
+PE-notes	PE	841.150	842.529	1.379	<CROSSTALK CK writes <Pepuweli> CROSSTALK>
+PE-notes	PE	855.600	858.850	3.250	<CROSSTALK <Nāʻaʻailua> CROSSTALK>
+PE-notes	PE	864.922	865.423	0.501	<CROSSTALK Devoicing at end of /loa/ CROSSTALK>
+PE-notes	PE	900.548	902.058	1.510	<CROSSTALK Possible that [i uk] sequence is actually l-vocalized initial /l/ in English 'look', but should check CROSSTALK>
+PE-notes	PE	907.400	911.856	4.456	<CROSSTALK /ka/ is devoiced; unsure what /eia/ sequence is? CROSSTALK>
+PE-notes	PE	925.950	927.050	1.100	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+PE-notes	PE	972.696	973.525	0.829	<CROSSTALK Variant [tēnā] for /kēnā/ is devoiced and whispered but audible CROSSTALK>
+PE-notes	PE	975.650	977.125	1.475	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+PE-notes	PE	995.200	997.308	2.108	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+PE-notes	PE	1061.350	1063.550	2.200	<CROSSTALK CK writes <Awaiolimu> CROSSTALK>
+PE-notes	PE	1076.350	1078.318	1.968	<CROSSTALK CK writes <Awaiolimu> CROSSTALK>
+PE-notes	PE	1137.170	1137.693	0.523	<CROSSTALK <weil> for [veil] CROSSTALK>
+PE-notes	PE	1159.795	1161.500	1.705	<CROSSTALK PEPEKE-LEXICALIZATION -- /ma uka/ as single unit CROSSTALK>
+PE-notes	PE	1175.239	1180.443	5.204	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+PE-notes	PE	1195.364	1197.216	1.852	<CROSSTALK Variant [nuna] for /luna/ CROSSTALK>
+PE-notes	PE	1202.500	1208.450	5.950	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1208.800	1210.102	1.302	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1212.080	1212.950	0.870	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1230.750	1233.761	3.011	<CROSSTALK /kakahiaka nui/ is reduced pretty significantly CROSSTALK>
+PE-notes	PE	1241.700	1246.300	4.600	<CROSSTALK Variant /kupanaha/ for /kupaianaha/ CROSSTALK>
+PE-notes	PE	1252.750	1254.780	2.030	<CROSSTALK PEPEKE-SVC -- unexpected placement of second /mai/ after /ana/ in fashion of high adverb attachment? CROSSTALK>
+PE-notes	PE	1258.807	1261.400	2.593	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1302.625	1305.330	2.705	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1315.330	1318.757	3.427	<CROSSTALK Variant [hoʻoʻea] for /hōʻea/ CROSSTALK>
+PE-notes	PE	1318.757	1321.670	2.913	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1326.909	1329.580	2.671	<CROSSTALK Variant [misiona] for /mikiona/; unknown word [Pāʻāina] (CK writes Paaina) that is translated "Mission President" in this context. CROSSTALK>
+PE-notes	PE	1489.050	1500.579	11.529	<CROSSTALK Variant [tēia] for /kēia/ -- clear variant here! Variant [kumāmāhiku] for /kūmāhiku/ CROSSTALK>
+PE-notes	PE	1509.186	1511.834	2.648	<CROSSTALK Variant [hāneli] for /haneli/ CROSSTALK>
+PE-notes	PE	1520.375	1524.250	3.875	<CROSSTALK Variant [tūmāwalu] for /kūmāwalu/ CROSSTALK>
+PE-notes	PE	1524.550	1528.341	3.791	<CROSSTALK Variant [tūmāhitu] for /kūmāhiku/; variant [tūmāwalu] for /kūmāwalu/ CROSSTALK>
+PE-notes	PE	1532.500	1535.761	3.261	<CROSSTALK Variant [ta] for /ka/ CROSSTALK>
+PE-notes	PE	1540.687	1543.045	2.358	<CROSSTALK PEPEKE-LEXICALIZATION -- here, /kuahiwi/ without a determiner showing replacement of /uka/? CROSSTALK>
+PE-notes	PE	1555.150	1557.150	2.000	<CROSSTALK>
+PE-notes	PE	1559.602	1562.125	2.523	<CROSSTALK>
+PE-notes	PE	1562.300	1565.850	3.550	<CROSSTALK Variant /palela/ for /palele/ CROSSTALK>
+PE-notes	PE	1572.091	1573.602	1.511	<CROSSTALK Variant [kūpilikiʻi] for /kūpilikiʻi/ CROSSTALK>
+PE-notes	PE	1584.000	1584.600	0.600	<CROSSTALK CK writes <no ka mea> but clear [t] token here? CROSSTALK>
+PE-notes	PE	1675.999	1679.750	3.751	<CROSSTALK Variant [komithina] for /komikina/ -- rare interdental variant here, maybe actually a variant /komisina/ from Eng <commission>? CROSSTALK>
+PE-notes	PE	1720.864	1723.659	2.795	<CROSSTALK /Wule/ for /Woolley/ CROSSTALK>
+PE-notes	PE	1758.670	1762.950	4.280	<CROSSTALK>
+PE-notes	PE	1781.500	1786.200	4.700	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1792.500	1794.450	1.950	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	1908.700	1910.284	1.584	<CROSSTALK PEPEKE-ARG -- good example of control predicate CROSSTALK>
+PE-notes	PE	1926.750	1929.625	2.875	<CROSSTALK PEPEKE-LEXICALIZATION - on-plural /kanaka/ with numeral classifier Syntactic variant /ā hōʻea i/ instead of /ā hiki i/ for 'until' CROSSTALK>
+PE-notes	PE	1935.550	1940.614	5.064	<CROSSTALK Variant [ʻehitu] for /ʻehiku/ CROSSTALK>
+PE-notes	PE	1972.650	1974.773	2.123	<CROSSTALK PEPEKE-SOCIO -- corrects himself after beginning to say /tauhale/, adjusting to the /k/ variant CROSSTALK>
+PE-notes	PE	2029.300	2031.488	2.188	<CROSSTALK PEPEKE-ARG -- fascinating Actor-Emphatic construction with interesting argument structure on the verb here CROSSTALK>
+PE-notes	PE	2103.557	2104.136	0.579	<CROSSTALK Variant [pororei] for /pololei/ CROSSTALK>
+PE-notes	PE	2195.977	2196.682	0.705	<CROSSTALK Variant [kahito] for /kahiko/ CROSSTALK>
+PE-notes	PE	2228.421	2229.761	1.340	<CROSSTALK Last syllable in /kāhiko/ is devoiced. CROSSTALK>
+PE-notes	PE	2252.650	2254.272	1.622	<CROSSTALK PEPEKE-UA -- Experiential perfect here, 'We have seen it similarly.' CROSSTALK>
+PE-notes	PE	2254.355	2256.135	1.780	<CROSSTALK PEPEKE-UA -- Experiential perfect CROSSTALK>
+PE-notes	PE	2261.750	2263.772	2.022	<CROSSTALK PEPEKE-SVC -- good example of /akula/ used alongside /ʻo/ to indicate past tense!!! CROSSTALK>
+PE-notes	PE	2290.700	2293.250	2.550	<CROSSTALK Variant [misiona] for /mikiona/ CROSSTALK>
+PE-notes	PE	2313.772	2315.443	1.671	<CROSSTALK Variant [iti] for /iki/ CROSSTALK>
+PE-notes	PE	2323.250	2328.550	5.300	<CROSSTALK Variant [ta] for /ka/ CROSSTALK>
+PE-notes	PE	2330.650	2334.034	3.384	<CROSSTALK Variant [hoʻa] for /hola/ CROSSTALK>
+PE-notes	PE	2846.162	2847.919	1.757	<CROSSTALK Variant [tahuna] for /kahuna/ CROSSTALK>
+PE-notes	PE	2890.757	2891.978	1.221	<CROSSTALK Variant [ta] for /ka/, realized as alveolar affricate [ts] CROSSTALK>
+PE-notes	PE	2893.868	2897.100	3.232	<CROSSTALK [paʻ] for /but/ CROSSTALK>
+PE-notes	PE	2912.950	2915.191	2.241	<CROSSTALK PEPEKE-ARG -- fascinating ordering of the directionals and arguments here CROSSTALK>
+PE-notes	PE	2953.800	2957.640	3.840	<CROSSTALK Variant [tekahi] for /kekahi/; PEPEKE-ARG -- interesting ordering of adjuncts after subject with dropped object CROSSTALK>
+PE-notes	PE	2962.000	2971.400	9.400	<CROSSTALK Check and decide how to write so many sequences of /a/~/ā/; PEPEKE-SVC -- great example of sequential ordering in potentailly one clause? Definitely one utterance. CROSSTALK>
+PE-notes	PE	2973.286	2975.477	2.191	<CROSSTALK Variant [tēia] for /kēia/ CROSSTALK>
+PE-notes	PE	2978.949	2984.250	5.301	<CROSSTALK Variant [tēia] for /kēia/ CROSSTALK>
+PE-notes	PE	2985.082	2986.050	0.968	<CROSSTALK Sounds like [x] instead of [h] in /hola/, possibly as variant [xola] CROSSTALK>
+PE-notes	PE	2987.700	2992.050	4.350	<CROSSTALK Variant [te] for /ke/ (expected: /ka/); PEPEKE-ARG -- possibly the case that /ʻōlelo/ takes CP complement (CK writes <olelo ia o na kanaka o Hawaii nei>), or that /kānaka/ has no determiner CROSSTALK>
+PE-notes	PE	3004.050	3006.100	2.050	<CROSSTALK Reduction of /ke/ to /k/? CROSSTALK>
+PE-notes	PE	3023.100	3027.088	3.988	<CROSSTALK Variant [hiʻi] for /hiki/; variant [ta] for /ka/ in speech error; PEPEKE-ARG -- /ke...maila/ as an adverbial clause modifying the subject of the coordinated clause CROSSTALK>
+PE-notes	PE	3059.198	3060.669	1.471	<CROSSTALK Variant [ta] for /ka/ CROSSTALK>
+PE-notes	PE	3079.765	3082.831	3.066	<CROSSTALK Variant [tākou] for /kākou/ CROSSTALK>
+PE-notes	PE	3140.875	3142.919	2.044	<CROSSTALK Variant [tahi] for /kahi/ CROSSTALK>
+PE-notes	PE	3199.550	3202.250	2.700	<CROSSTALK Variant [tahakai] for /kahakai/ CROSSTALK>
+PE-notes	PE	3203.000	3206.050	3.050	<CROSSTALK Variant [ta] for /ka/ CROSSTALK>
+PE-notes	PE	3217.993	3218.900	0.907	<CROSSTALK Palatalized variant [ta] for /ke/ CROSSTALK>
+PE-notes	PE	3219.618	3220.706	1.088	<CROSSTALK Palatalized variant [te] for /ka/ CROSSTALK>
+PE-notes	PE	3232.800	3234.677	1.877	<CROSSTALK Palatalized variant [te] for /ke/ CROSSTALK>
+PE-notes	PE	3251.493	3254.050	2.557	<CROSSTALK Variant [tahakai] for /kahakai/ CROSSTALK>
